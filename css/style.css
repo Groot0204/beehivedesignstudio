@@ -14005,3 +14005,217 @@ header.force-header-mobile #mainmenu li ul.mega li ul {
 		padding: 5px;
 	}
 }
+
+/* Project responsive polish */
+img,
+iframe {
+	max-width: 100%;
+}
+
+header div#logo img.logo {
+	max-width: min(230px, 62vw);
+	height: auto !important;
+	max-height: 70px;
+	object-fit: contain;
+}
+
+.jarallax-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.hero-img img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.de-card-room {
+	height: clamp(240px, 28vw, 350px);
+}
+
+.de-card-room .d-image {
+	background-size: cover !important;
+	background-position: center !important;
+}
+
+.map-container,
+.map-container.map-fullwidth iframe {
+	height: clamp(300px, 48vw, 500px);
+}
+
+#contact_form .row {
+	row-gap: 12px;
+}
+
+#contact_form .form-control {
+	min-height: 46px;
+}
+
+#contact_form textarea.form-control {
+	min-height: 150px;
+}
+
+#contact_form .de_form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+}
+
+#contact_form .radio-img {
+	flex: 1 1 140px;
+	max-width: 170px;
+}
+
+#contact_form .radio-img input[type="radio"]+label,
+#contact_form .radio-img input[type="checkbox"]+label {
+	width: 100%;
+}
+
+.g-recaptcha {
+	max-width: 100%;
+	overflow: hidden;
+}
+
+@media only screen and (max-width: 992px) {
+	header {
+		background: rgba(0, 0, 0, .88);
+	}
+
+	header div#logo,
+	header div#logo a {
+		height: 70px;
+	}
+
+	#menu-btn {
+		margin-top: 17px;
+	}
+
+	#mainmenu {
+		max-height: calc(100vh - 80px);
+		overflow-y: auto;
+		padding-bottom: 20px;
+	}
+
+	section {
+		padding: 70px 0;
+	}
+
+	#subheader h1 {
+		font-size: clamp(24px, 7vw, 32px);
+		line-height: 1.2;
+	}
+
+	.de-card-room {
+		height: clamp(230px, 48vw, 320px);
+	}
+
+	footer {
+		padding-top: 55px;
+	}
+
+	footer .logo-small {
+		height: auto !important;
+		max-width: 180px;
+	}
+
+	.subfooter,
+	.subfooter .text-right {
+		text-align: center !important;
+	}
+
+	.subfooter .social-icons {
+		margin-top: 14px;
+	}
+}
+
+@media only screen and (max-width: 767px) {
+	.container {
+		padding-left: 18px;
+		padding-right: 18px;
+	}
+
+	section {
+		padding: 56px 0;
+	}
+
+	#section-slider {
+		padding: 0;
+	}
+
+	#subheader {
+		background-attachment: scroll !important;
+		background-size: cover !important;
+	}
+
+	#subheader h1 {
+		margin: 46px 0 28px 0;
+	}
+
+	.de_tab.tab_steps .de_nav li span {
+		margin-bottom: 22px;
+	}
+
+	.profile {
+		text-align: center;
+		font-size: 24px;
+		margin-top: 14px;
+	}
+
+	.content .title,
+	h1.title,
+	h2.title {
+		font-size: clamp(22px, 7vw, 34px);
+		line-height: 1.25;
+		letter-spacing: 1px;
+	}
+
+	#contact_form .radio-img {
+		flex-basis: calc(50% - 10px);
+		max-width: none;
+	}
+
+	.g-recaptcha {
+		transform: scale(.9);
+		transform-origin: left top;
+	}
+
+	#purchase-now {
+		bottom: 68px;
+		left: 14px;
+	}
+
+	#back-to-top {
+		right: 14px;
+		bottom: 22px;
+	}
+}
+
+@media only screen and (max-width: 480px) {
+	header div#logo img.logo {
+		max-width: 205px;
+		max-height: 58px;
+	}
+
+	#menu-btn {
+		margin-top: 14px;
+	}
+
+	#mainmenu li {
+		letter-spacing: 1.5px;
+	}
+
+	#contact_form .radio-img {
+		flex-basis: 100%;
+	}
+
+	.g-recaptcha {
+		transform: scale(.84);
+		margin-bottom: -12px;
+	}
+
+	.de-card-room {
+		height: 230px;
+	}
+}

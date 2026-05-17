@@ -36,6 +36,36 @@
 }
 
 .slider-items img {
-    width: 12%;
+    flex: 0 0 clamp(110px, 12vw, 170px);
+    width: clamp(110px, 12vw, 170px);
+    max-height: 82px;
+    object-fit: contain;
     margin: 20px;
+}
+
+@media (max-width: 767px) {
+    .slider {
+        border-radius: 8px;
+    }
+
+    .slider-items {
+        justify-content: flex-start;
+        gap: 10px;
+        animation-duration: 28s;
+    }
+
+    .slider-items img {
+        flex-basis: 120px;
+        width: 120px;
+        max-height: 64px;
+        margin: 14px;
+    }
+}
+
+@media (max-width: 420px) {
+    .slider-items img {
+        flex-basis: 104px;
+        width: 104px;
+        margin: 12px;
+    }
 }
