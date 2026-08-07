@@ -65,8 +65,8 @@
                                                 <li><a href="corporate-office-project.html">Corporate-Office</a></li>
                                                 <li><a href="retails-healthcare-project.html">Retails-Healthcare</a>
                                                 </li>
-                                                <li><a href="restaurent-cafe-project.html">Restaurent-Cafe</a></li>
-                                                <li><a href="#">3D-Work</a></li>
+                                                <li><a href="restaurent-cafe-project.html">Restaurant &amp; Cafe</a></li>
+                                                <li><a href="3d-work.html">3D Work</a></li>
                                             </ul>
                                         </li>
                                         <li><a href="contact.html">Contact</a>
@@ -127,7 +127,7 @@
                 <div class="row">
                     <div class="col-md-8">
                         <form name="contactForm" id="contact_form" action="https://api.web3forms.com/submit"
-                            method="POST" onsubmit="return validateCaptcha()">
+                            method="POST">
                             <input type="hidden" name="access_key" value="33eac8f7-d25d-4d63-a58a-5beaf0150107">
                             <div class="row">
                                 <div class="col-md-12 mb10">
@@ -137,26 +137,26 @@
                                     <div id="name_error" class="error">Please enter your name.</div>
                                     <div>
                                         <input type="text" name="name" id="name" class="form-control"
-                                            placeholder="Your Name" required>
+                                            placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
                                     </div>
 
                                     <div id="email_error" class="error">Please enter your valid E-mail ID.</div>
                                     <div>
                                         <input type="email" name="email" id="email" class="form-control"
-                                            placeholder="Your Email" required>
+                                            placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
                                     </div>
 
                                     <div id="phone_error" class="error">Please enter your phone number.</div>
                                     <div>
-                                        <input type="text" name="phone" id="phone" class="form-control"
-                                            placeholder="Your Phone" required>
+                                        <input type="tel" name="phone" id="phone" class="form-control"
+                                            placeholder="Your Phone" aria-label="Your phone number" autocomplete="tel" required>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div id="message_error" class="error">Please enter your message.</div>
                                     <div>
                                         <textarea name="message" id="message" class="form-control"
-                                            placeholder="Your Message" required></textarea>
+                                            placeholder="Your Message" aria-label="Your message" required></textarea>
                                     </div>
                                 </div>
 
@@ -171,11 +171,11 @@
                         </form>
 
                         <!-- Success/Error Messages -->
-                        <div id="success_message" class='success' style="display: none;">
+                        <div id="success_message" class='success' role="status" aria-live="polite" style="display: none;">
                             Your message has been sent successfully. Refresh this page if you want to send more
                             messages.
                         </div>
-                        <div id="error_message" class='error' style="display: none;">
+                        <div id="error_message" class='error' role="alert" style="display: none;">
                             Sorry, there was an error sending your form.
                         </div>
                         <div id="captcha_error" class="error" style="display: none;">
@@ -190,7 +190,7 @@
             <div class="container">
                 <div class="row">
                     <div class="col-lg-3">
-                        <img src="images/BEEHIVE PNG.png" class="logo-small" alt="" height="225px" loading="lazy" decoding="async">
+                        <img src="images/BEEHIVE PNG.png" class="logo-small" alt="Bee Hive Design Studio" width="225" height="225" loading="lazy" decoding="async">
                     </div>
 
                     <div class="col-lg-3">
@@ -235,7 +235,7 @@
                 <div class="container">
                     <div class="row">
                         <div class="col-md-6"> 
-                            &copy; Copyright 2024 - <span class="id-color">BEE</span> HIVE DESIGN STUDIO</span>
+                            &copy; 2026 <span class="id-color">BEE</span> HIVE DESIGN STUDIO
                         </div>
                         <div class="col-md-6 text-right">
                             <div class="social-icons">
@@ -304,11 +304,10 @@
                 message: form.message.value
             };
     
-            // Debug: Log the formData to check correctness
-            console.log("Form Data:", formData);
-    
             // Show loading spinner
-            document.getElementById('send_message').value = "Sending...";
+            const submitButton = document.getElementById('send_message');
+            submitButton.value = "Sending...";
+            submitButton.disabled = true;
     
             fetch(form.action, {
                 method: form.method,
@@ -317,11 +316,9 @@
                 },
                 body: JSON.stringify(formData)  // Send data as JSON
             }).then(response => {
-                document.getElementById('send_message').value = "Submit Form";
-                console.log("Response status:", response.status);  // Debug response status
+                if (!response.ok) throw new Error("Form submission failed");
                 return response.json();
             }).then(data => {
-                console.log("Response data:", data);  // Log response data from API
                 if (data.success) {
                     document.getElementById('success_message').style.display = 'block';
                     document.getElementById('error_message').style.display = 'none';
@@ -334,6 +331,9 @@
                 console.error("Fetch Error:", error);
                 document.getElementById('success_message').style.display = 'none';
                 document.getElementById('error_message').style.display = 'block';
+            }).finally(() => {
+                submitButton.value = "Submit Form";
+                submitButton.disabled = false;
             });
         };
     </script>    

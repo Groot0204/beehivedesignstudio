@@ -2,7 +2,7 @@
 @import url("https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,600,600i,700,700i,800,800i");
 @import url("https://fonts.googleapis.com/css?family=Dosis:400,200,300,500,600,700,800");
 @import url("https://fonts.googleapis.com/css?family=Allura");
-@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css");
 
 * {
 	--bg-dark-1: #18191b;
@@ -6782,7 +6782,8 @@ svg.svg-white {
 
 .de_light .accordion-button::after,
 .de_light .accordion-button:not(.collapsed)::after {
-	background: url(../images/ui/arrow-down-invert.png) center no-repeat;
+	background: url(../images/ui/arrow-down.png) center no-repeat;
+	filter: invert(1);
 }
 
 
@@ -12772,7 +12773,8 @@ header.force-header-mobile #mainmenu>li>span {
 }
 
 header.force-header-mobile.header-light #mainmenu>li>span {
-	background: url(../images/ui/arrow-down-invert.png) center no-repeat;
+	background: url(../images/ui/arrow-down.png) center no-repeat;
+	filter: invert(1);
 }
 
 header.force-header-mobile #mainmenu li span.active {
@@ -12780,7 +12782,8 @@ header.force-header-mobile #mainmenu li span.active {
 }
 
 header.force-header-mobile.header-light #mainmenu li span.active {
-	background: url(../images/ui/arrow-up-invert.png) center no-repeat;
+	background: url(../images/ui/arrow-up.png) center no-repeat;
+	filter: invert(1);
 }
 
 header.force-header-mobile #mainmenu li>ul>li>span {
@@ -12795,7 +12798,8 @@ header.force-header-mobile #mainmenu li>ul>li>span {
 }
 
 header.force-header-mobile.header-light #mainmenu li>ul>li>span {
-	background: url(../images/ui/arrow-down-invert.png) center no-repeat;
+	background: url(../images/ui/arrow-down.png) center no-repeat;
+	filter: invert(1);
 }
 
 header.force-header-mobile #mainmenu>li>ul>li>span.active {
@@ -12803,7 +12807,8 @@ header.force-header-mobile #mainmenu>li>ul>li>span.active {
 }
 
 header.force-header-mobile.header-light #mainmenu>li>ul>li>span.active {
-	background: url(../images/ui/arrow-up-invert.png) center no-repeat;
+	background: url(../images/ui/arrow-up.png) center no-repeat;
+	filter: invert(1);
 }
 
 header.force-header-mobile #mainmenu li ul li a {
@@ -13447,7 +13452,8 @@ header.force-header-mobile #mainmenu li ul.mega li ul {
 	}
 
 	header.header-mobile.header-light #mainmenu>li>span {
-		background: url("/images/ui/arrow-down-invert.png") center no-repeat;
+		background: url("/images/ui/arrow-down.png") center no-repeat;
+		filter: invert(1);
 	}
 
 	header.header-mobile #mainmenu li span.active {
@@ -13455,7 +13461,8 @@ header.force-header-mobile #mainmenu li ul.mega li ul {
 	}
 
 	header.header-mobile.header-light #mainmenu li span.active {
-		background: url("/images/ui/arrow-up-invert.png") center no-repeat;
+		background: url("/images/ui/arrow-up.png") center no-repeat;
+		filter: invert(1);
 	}
 
 	header.header-mobile #mainmenu li>ul>li>span {
@@ -13470,7 +13477,8 @@ header.force-header-mobile #mainmenu li ul.mega li ul {
 	}
 
 	header.header-mobile.header-light #mainmenu li>ul>li>span {
-		background: url("/images/ui/arrow-down-invert.png") center no-repeat;
+		background: url("/images/ui/arrow-down.png") center no-repeat;
+		filter: invert(1);
 	}
 
 	header.header-mobile #mainmenu>li>ul>li>span.active {
@@ -13478,7 +13486,8 @@ header.force-header-mobile #mainmenu li ul.mega li ul {
 	}
 
 	header.header-mobile.header-light #mainmenu>li>ul>li>span.active {
-		background: url("/images/ui/arrow-up-invert.png") center no-repeat;
+		background: url("/images/ui/arrow-up.png") center no-repeat;
+		filter: invert(1);
 	}
 
 	header.header-mobile #mainmenu li ul li a {
@@ -14012,6 +14021,21 @@ iframe {
 	max-width: 100%;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+	outline: 3px solid #fab702;
+	outline-offset: 3px;
+}
+
+input:disabled,
+button:disabled {
+	cursor: wait;
+	opacity: .65;
+}
+
 header div#logo img.logo {
 	max-width: min(230px, 62vw);
 	height: auto !important;
@@ -14217,5 +14241,19 @@ header div#logo img.logo {
 
 	.de-card-room {
 		height: 230px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto !important;
+	}
+
+	*,
+	*::before,
+	*::after {
+		animation-duration: .01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: .01ms !important;
 	}
 }
