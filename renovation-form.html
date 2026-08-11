@@ -1,380 +1,358 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <link rel="icon" href="images/BEEHIVE PNG.png" type="image/png" sizes="16x16">
-    <title>BEEHIVE Design Studio - Interior Inspired By You</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="At BeeHive Design Studio We believe that interior design begins by thinking about how you live and what you love ">
-    <meta name="author" content="BEEHIVE DESIGN STUDIO">
-
-    <!-- CSS Files -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap" />
-    <link href="css/plugins.css" rel="stylesheet" type="text/css">
-    <link href="css/style.css" rel="stylesheet" type="text/css">
-    <link href="css/color.css" rel="stylesheet" type="text/css">
-
-    <!-- custom background -->
-    <link rel="stylesheet" href="css/bg.css" type="text/css">
-
-    <!-- color scheme -->
-    <link rel="stylesheet" href="css/colors/yellow.css" type="text/css" id="colors">
-
-    <!-- revolution slider -->
-    <link rel="stylesheet" href="rs-plugin/css/settings.css" type="text/css">
-    <link rel="stylesheet" href="css/rev-settings.css" type="text/css">
-
-    <!-- Vercel Web Analytics -->
-    <script>
-        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-    </script>
+    <title>Start Your Project – Bee Hive Design Studio</title>
+    <meta name="description" content="Fill in our renovation inquiry form and Bee Hive Design Studio will get back to you within 24 hours with a customised proposal.">
+    <meta name="author" content="Bee Hive Design Studio">
+    <link rel="icon" href="images/BEEHIVE PNG.png" type="image/png">
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
+    <link href="css/plugins.css"       rel="stylesheet" type="text/css">
+    <link href="css/new-design.css"    rel="stylesheet" type="text/css">
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
     <script defer src="/_vercel/insights/script.js"></script>
 </head>
+<body>
 
-<body class="page-contact">
-    <div id="wrapper">
-        <!-- header begin -->
-        <header>
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12">
-                        <div class="md-flex">
-                            <!-- logo begin -->
-                            <div id="logo">
-                                <a href="index.html">
-                                    <img class="logo" src="images/BEEHIVE Header LOGO.png" height="70px" weight="70px">
-                                </a>
-                            </div>
-                            <!-- logo close -->
-
-                            <!-- small button begin -->
-                            <span id="menu-btn"></span>
-                            <!-- small button close -->
-
-                            <!-- mainmenu begin -->
-                            <div class="md-flex-col">
-                                <nav class="md-flex">
-                                    <ul id="mainmenu">
-                                        <li>
-                                            <a href="index.html">Home</a>
-                                        </li>
-
-                                        <li>
-                                            <a href="#section-project">Projects</a>
-                                            <ul>
-												<li><a href="residential-project.html">Residential</a></li>
-												<li><a href="corporate-office-project.html">Corporate-Office</a></li>
-                                                <li><a href="retails-healthcare-project.html">Retail &amp; Healthcare</a></li>
-                                                <li><a href="restaurent-cafe-project.html">Restaurant &amp; Cafe</a></li>
-                                                <li><a href="3d-work.html">3D Work</a></li>
-											</ul>
-                                        </li>
-
-                                        <li>
-                                            <a href="contact.html">Contact</a>
-                                            <ul>
-                                                <li><a href="renovation-form.html">Renovation Form</a></li>
-                                            </ul>
-                                        </li>
-                                    </ul>
-                                </nav>
-                            </div>
-                            <!-- mainmenu close -->
-
-                            <div class="md-flex-col col-extra">
-                                <a href="renovation-form.html" class="btn-on-header btn-line">Get Quote</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </header>
-        <!-- header close -->
-
-        <!-- subheader -->
-        <section id="subheader" data-speed="8" data-type="background">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12">
-                        <h1>Renovation Budgeting</h1>
-                        <ul class="crumb">
-                            <li><a href="index.html">Home</a></li>
-                            <li class="sep">/</li>
-                            <li>Contact</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- subheader close -->
-
-        <!-- content begin -->
-        <div id="content">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-8 offset-md-2">
-                        <form name="contactForm" id="contact_form" action="https://api.web3forms.com/submit" method="POST">
-                            <input type="hidden" name="access_key" value="33eac8f7-d25d-4d63-a58a-5beaf0150107">
-                            
-                            <!-- Step 1: Property Type and Details -->
-                            <div id="step-1" class="row">
-                                <div class="col-md-12 mb30">
-                                    <h4><i class="fa fa-home id-color"></i>What is your property type?</h4>
-                                    <div class="de_form de_radio">
-                                        <div class="radio-img">
-                                            <input id="radio-1a" name="Property_Type" type="radio" value="Residential" checked="checked">
-                                            <label for="radio-1a"><img src="images/select-form/1.jpg">Residential</label>
-                                        </div>
-                                        <div class="radio-img">
-                                            <input id="radio-1b" name="Property_Type" type="radio" value="Office">
-                                            <label for="radio-1b"><img src="images/select-form/2.jpg">Office</label>
-                                        </div>
-                                        <div class="radio-img">
-                                            <input id="radio-1c" name="Property_Type" type="radio" value="Commercial">
-                                            <label for="radio-1c"><img src="images/select-form/3.jpg">Commercial</label>
-                                        </div>
-                                        <div class="radio-img">
-                                            <input id="radio-1d" name="Property_Type" type="radio" value="Retail">
-                                            <label for="radio-1d"><img src="images/select-form/4.jpg">Retail</label>
-                                        </div>
-                                        <div class="radio-img">
-                                            <input id="radio-1e" name="Property_Type" type="radio" value="Other">
-                                            <label for="radio-1e"><img src="images/select-form/5.jpg">Other</label>
-                                        </div>
-                                    </div>
-                                </div>
-                    
-                                <div class="col-md-6 mb10">
-                                    <h4><i class="fa fa-arrows-alt id-color"></i>Total area size you want to renovate</h4>
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <input type="number" name="area_size" id="area-size" class="form-control" placeholder="Area Size" aria-label="Area size" min="1" inputmode="decimal" required>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <select name="unit_size" id="unit_size" class="form-control">
-                                                <option value="sqft">Square Feet(sqft)</option>
-                                                <option value="m">meter(m)</option>
-                                                <option value="ft">Feet(ft)</option>
-                                            </select>
-                                        </div>
-                                    </div>
-                                </div>
-                    
-                                <div class="col-md-6 mb10">
-                                    <h4><i class="fa fa-tag id-color"></i>Select a renovation budget</h4>
-                                    <div class="row">
-                                        <div class="col-md-12">
-                                            <select name="budget" id="budget" class="form-control">
-                                                <option value="Budget Friendly">Budget Friendly</option>
-                                                <option value="Mid Range">Mid Range</option>
-                                                <option value="High End">High End</option>
-                                            </select>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                    
-                            <!-- Step 2: User Details -->
-                            <div id="step-2" class="row">
-                                <h4><i class="fa fa-user id-color"></i>Enter your details</h4>
-                                <div class="col-md-6">
-                                    <input type="text" name="name" id="name" class="form-control" placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
-                                    <input type="email" name="email" id="email" class="form-control" placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
-                                    <input type="tel" name="phone" id="phone" class="form-control" placeholder="Your Phone" aria-label="Your phone number" autocomplete="tel" required>
-                                </div>
-                                <div class="col-md-6">
-                                    <textarea name="message" id="message" class="form-control" placeholder="Your Message" aria-label="Your message"></textarea>
-                                </div>
-                    
-                                <!-- CAPTCHA -->
-                                <div class="g-recaptcha" data-sitekey="6LesutAsAAAAAJvCGTn_bais4HTUAmFQx5xHV0fc"></div>
-                                <div class="col-md-12">
-                                    <p id="submit" class="mt20">
-                                        <input type="submit" id="send_message" value="Submit Form" class="btn btn-line">
-                                    </p>
-                                </div>
-                            </div>
-                        </form>
-                    
-                        <!-- Success/Error Messages -->
-                        <div id="success_message" class="success" role="status" aria-live="polite" style="display: none;">
-                            Your message has been sent successfully. Refresh this page if you want to send more messages.
-                        </div>
-                        <div id="error_message" class="error" role="alert" style="display: none;">
-                            Sorry, there was an error sending your form.
-                        </div>
-                        <div id="captcha_error" class="error" style="display: none;">
-                            Invalid CAPTCHA. Please try again.
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- footer begin -->
-        <footer>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-3">
-                        <img src="images/BEEHIVE PNG.png" class="logo-small" alt="Bee Hive Design Studio" width="225" height="225" loading="lazy" decoding="async">
-                    </div>
-
-                    <div class="col-lg-3">
-                        <div class="widget widget_recent_post">
-                            <h3>We Think</h3>
-                            <span>
-                                We at BEE HIVE DESIGN STUDIO believe that interior design begins by thinking about how you live and what you love.
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3" style="background-size: cover;">
-                        <div class="widget widget_recent_post" style="background-size: cover;">
-                            <h3>Weekly Timing</h3>
-                            <ul>
-                                <li>Monday : 10:00 - 6:00</li>
-                                <li>Tuesday : 10:00 - 6:00</li>
-                                <li>Wednesday : 10:00 - 6:00</li>
-                                <li>Thursday : 10:00 - 6:00</li>
-                                <li>Friday : 10:00 - 6:00</li>
-                                <li>Saturday : 10:00 - 6:00</li>
-                                <li>Sunday : <span class="id-color">Close</span></li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3">
-                        <h3>Contact Us</h3>
-                        <div class="widget widget-address">
-                            <address>
-                                <span><strong>Address:</strong>Shop-04, Divya Stuti, A Wing, Gen A.K. Vaidya Marg, Gokuldham, Goregaon East, Mumbai 400063</span>
-                                <span><strong>Phone:</strong>022 4969 1149</span>
-                                <span><strong>Email:</strong><a href="mailto:info@bhivedesignstudio.com">info@bhivedesignstudio.com</a></span>
-                                <span><strong>Web:</strong><a href="https://www.bhivedesignstudio.com">www.bhivedesignstudio.com</a></span>
-                            </address>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="subfooter">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-md-6"> 
-                            &copy; 2026 <span class="id-color">BEE</span> HIVE DESIGN STUDIO
-                        </div>
-                        <div class="col-md-6 text-right">
-                            <div class="social-icons">
-                                <a href="https://www.facebook.com/beehivedesignstudio/?locale=en_GB"><i class="fa-brands fa-facebook-f"></i></a>
-                                <a href="https://x.com/BeehiveDesignST"><i class="fa-brands fa-x-twitter"></i></a>
-                                <a href="https://www.instagram.com/beehivedesignstudio?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fa-brands fa-instagram"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <a href="#" id="back-to-top"></a>
-        </footer>
-        <!-- footer close -->
-        <div id="purchase-now" style="background-size: cover;">
-            <a href="contact.html"><i class="fa-solid fa-phone"></i></a>
+<!-- ══ HEADER ══════════════════════════════════════════════ -->
+<header id="nd-header" class="solid">
+    <div class="nd-nav-container">
+        <a href="index.html" class="nd-logo" aria-label="Home">
+            <img src="images/BEEHIVE Header LOGO.png" alt="Bee Hive Design Studio" width="200" height="60">
+        </a>
+        <nav class="nd-main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html#nd-services">Services</a></li>
+                <li><a href="index.html#nd-process">Process</a></li>
+                <li><a href="index.html#nd-projects">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nd-nav-cta">
+            <a href="renovation-form.html" class="nd-btn-gold nd-active" style="pointer-events:none;opacity:0.85">Get a Quote</a>
+            <button class="nd-menu-toggle" id="nd-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </div>
+</header>
 
-    <!-- Javascript Files -->
-    <script src="js/plugins.js"></script>
-    <script src="js/designesia.js"></script>
+<!-- ══ MOBILE NAV ══════════════════════════════════════════ -->
+<div id="nd-mobile-nav" aria-hidden="true">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#nd-services">Services</a></li>
+        <li><a href="index.html#nd-projects">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="renovation-form.html" style="color:var(--gold)">Get a Quote →</a></li>
+    </ul>
+    <div class="nd-mobile-footer"><p>© 2026 Bee Hive Design Studio</p></div>
+</div>
 
-    <!-- SLIDER REVOLUTION SCRIPTS -->
-    <script src="rs-plugin/js/jquery.themepunch.plugins.min.js"></script>
-    <script src="rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+<!-- ══ PAGE SUBHEADER ══════════════════════════════════════ -->
+<div class="nd-subheader" role="banner">
+    <div class="nd-subheader-bg" style="background-image: url('images/background/our-process-bg.jpeg');" aria-hidden="true"></div>
+    <div class="nd-subheader-overlay" aria-hidden="true"></div>
+    <div class="nd-subheader-content">
+        <h1>Start Your Project</h1>
+        <nav class="nd-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span aria-current="page">Get a Quote</span>
+        </nav>
+    </div>
+</div>
 
-    <!-- reCAPTCHA -->
-    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-    <!-- Form Validation -->
-    <script>
-        function validateCaptcha() {
-            var response = grecaptcha.getResponse();
-            console.log("Captcha response:", response);  // Debugging CAPTCHA response
-            if (response.length === 0) {
-                document.getElementById('captcha_error').style.display = 'block';
-                return false;  // CAPTCHA not validated
-            } else {
-                document.getElementById('captcha_error').style.display = 'none';
-                return true;  // CAPTCHA validated
-            }
+<!-- ══ FORM SECTION ════════════════════════════════════════ -->
+<section class="nd-section-pad" aria-label="Renovation inquiry form">
+    <div class="nd-container" style="max-width:900px">
+
+        <div class="nd-section-header centered nd-reveal">
+            <span class="nd-label">Renovation Inquiry</span>
+            <h2>Tell Us About <em>Your Project</em></h2>
+            <div class="nd-divider centered"></div>
+            <p>Fill in the details below and we'll prepare a tailored proposal for you within 24 hours.</p>
+        </div>
+
+        <form id="renovation-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="33eac8f7-d25d-4d63-a58a-5beaf0150107">
+            <input type="hidden" name="subject"    value="New Renovation Inquiry – Bee Hive Design Studio">
+            <input type="hidden" name="from_name"  value="Bee Hive Design Studio Website">
+            <input type="hidden" name="redirect"   value="false">
+
+            <!-- Property Type -->
+            <div style="margin-bottom:40px">
+                <span class="nd-label" style="font-size:0.75rem;margin-bottom:6px">Step 1 &nbsp;—&nbsp; Property Type</span>
+                <h3 style="font-size:1.4rem;margin-bottom:20px">What type of space are we designing?</h3>
+                <div class="nd-radio-grid">
+
+                    <label class="nd-radio-card selected" id="prop-residential">
+                        <input type="radio" name="Property_Type" value="Residential" checked>
+                        <img src="images/background/Residential.jpg" alt="Residential" loading="lazy">
+                        <span>Residential</span>
+                    </label>
+
+                    <label class="nd-radio-card" id="prop-restaurant">
+                        <input type="radio" name="Property_Type" value="Restaurant & Cafe">
+                        <img src="images/background/Hospitality.jpg" alt="Restaurant & Cafe" loading="lazy">
+                        <span>Restaurant &amp; Cafe</span>
+                    </label>
+
+                    <label class="nd-radio-card" id="prop-office">
+                        <input type="radio" name="Property_Type" value="Office & Corporate">
+                        <img src="images/background/Office.jpg" alt="Office & Corporate" loading="lazy">
+                        <span>Office &amp; Corporate</span>
+                    </label>
+
+                    <label class="nd-radio-card" id="prop-retail">
+                        <input type="radio" name="Property_Type" value="Retail & Healthcare">
+                        <img src="images/project/Retalis-Healthcare.jpg" alt="Retail & Healthcare" loading="lazy">
+                        <span>Retail &amp; Healthcare</span>
+                    </label>
+
+                    <label class="nd-radio-card" id="prop-3d">
+                        <input type="radio" name="Property_Type" value="3D Visualisation">
+                        <img src="images/project/3D-Work.jpg" alt="3D Visualisation" loading="lazy">
+                        <span>3D Visualisation</span>
+                    </label>
+
+                </div>
+            </div>
+
+            <!-- Area & Budget -->
+            <div style="margin-bottom:40px">
+                <span class="nd-label" style="font-size:0.75rem;margin-bottom:6px">Step 2 &nbsp;—&nbsp; Space Details</span>
+                <h3 style="font-size:1.4rem;margin-bottom:24px">Size &amp; Budget</h3>
+                <div class="nd-form">
+                    <div class="nd-form-row">
+                        <div class="nd-field">
+                            <label for="area-size">Area Size</label>
+                            <input type="number" id="area-size" name="area_size" placeholder="e.g. 1200" min="1" inputmode="decimal">
+                        </div>
+                        <div class="nd-field">
+                            <label for="unit-size">Unit</label>
+                            <select id="unit-size" name="unit_size">
+                                <option value="sqft">Square Feet (sqft)</option>
+                                <option value="sqm">Square Metres (sqm)</option>
+                                <option value="ft">Feet (ft)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="nd-form-row">
+                        <div class="nd-field">
+                            <label for="budget">Renovation Budget</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select a budget range</option>
+                                <option value="Under 5 Lakh">Under ₹5 Lakh</option>
+                                <option value="5-10 Lakh">₹5 – 10 Lakh</option>
+                                <option value="10-20 Lakh">₹10 – 20 Lakh</option>
+                                <option value="20-50 Lakh">₹20 – 50 Lakh</option>
+                                <option value="Above 50 Lakh">Above ₹50 Lakh</option>
+                            </select>
+                        </div>
+                        <div class="nd-field">
+                            <label for="timeline">Preferred Timeline</label>
+                            <select id="timeline" name="timeline">
+                                <option value="">When do you need it done?</option>
+                                <option value="Within 1 Month">Within 1 Month</option>
+                                <option value="1-3 Months">1 – 3 Months</option>
+                                <option value="3-6 Months">3 – 6 Months</option>
+                                <option value="6+ Months">6+ Months / Flexible</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Personal Details -->
+            <div style="margin-bottom:40px">
+                <span class="nd-label" style="font-size:0.75rem;margin-bottom:6px">Step 3 &nbsp;—&nbsp; Your Details</span>
+                <h3 style="font-size:1.4rem;margin-bottom:24px">How can we reach you?</h3>
+                <div class="nd-form">
+                    <div class="nd-form-row">
+                        <div class="nd-field">
+                            <label for="reno-name">Full Name *</label>
+                            <input type="text" id="reno-name" name="name" placeholder="Your name" required autocomplete="name">
+                        </div>
+                        <div class="nd-field">
+                            <label for="reno-email">Email Address *</label>
+                            <input type="email" id="reno-email" name="email" placeholder="your@email.com" required autocomplete="email">
+                        </div>
+                    </div>
+                    <div class="nd-form-row">
+                        <div class="nd-field">
+                            <label for="reno-phone">Phone Number *</label>
+                            <input type="tel" id="reno-phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel">
+                        </div>
+                        <div class="nd-field">
+                            <label for="reno-city">City / Location</label>
+                            <input type="text" id="reno-city" name="city" placeholder="e.g. Mumbai">
+                        </div>
+                    </div>
+                    <div class="nd-field">
+                        <label for="reno-message">Tell us about your project</label>
+                        <textarea id="reno-message" name="message" rows="5" placeholder="Describe your space, style preferences, special requirements…"></textarea>
+                    </div>
+
+                    <!-- reCAPTCHA -->
+                    <div class="g-recaptcha" data-sitekey="6LesutAsAAAAAJvCGTn_bais4HTUAmFQx5xHV0fc"></div>
+
+                    <div>
+                        <button type="submit" id="reno-submit" class="nd-btn-gold">
+                            Submit Inquiry &nbsp;<i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div id="form-result" style="display:none"></div>
+                </div>
+            </div>
+
+        </form>
+    </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════ -->
+<footer id="nd-footer">
+    <div class="nd-container">
+        <div class="nd-footer-body">
+            <div class="nd-footer-brand">
+                <img src="images/BEEHIVE PNG.png" alt="Bee Hive Design Studio" loading="lazy">
+                <p>We believe that interior design begins by thinking about how you live and what you love.</p>
+                <div class="nd-social-links">
+                    <a href="https://www.facebook.com/beehivedesignstudio/?locale=en_GB" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://x.com/BeehiveDesignST" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/beehivedesignstudio?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="nd-footer-col">
+                <h4>Studio</h4>
+                <ul>
+                    <li><a href="index.html#nd-services">Services</a></li>
+                    <li><a href="index.html#nd-process">Our Process</a></li>
+                    <li><a href="index.html#nd-profile">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nd-footer-col">
+                <h4>Projects</h4>
+                <ul>
+                    <li><a href="residential-project.html">Residential</a></li>
+                    <li><a href="corporate-office-project.html">Corporate &amp; Office</a></li>
+                    <li><a href="retails-healthcare-project.html">Retail &amp; Healthcare</a></li>
+                    <li><a href="restaurent-cafe-project.html">Restaurant &amp; Cafe</a></li>
+                    <li><a href="3d-work.html">3D Work</a></li>
+                </ul>
+            </div>
+            <div class="nd-footer-col">
+                <h4>Get in Touch</h4>
+                <div class="nd-footer-contact-item">
+                    <span class="label">Address</span>
+                    <p>Shop-04, Divya Stuti, A Wing, Gen A.K. Vaidya Marg, Gokuldham, Goregaon East, Mumbai 400063</p>
+                </div>
+                <div class="nd-footer-contact-item">
+                    <span class="label">Phone</span>
+                    <a href="tel:02249691149">022 4969 1149</a>
+                </div>
+                <div class="nd-footer-contact-item">
+                    <span class="label">Email</span>
+                    <a href="mailto:info@bhivedesignstudio.com">info@bhivedesignstudio.com</a>
+                </div>
+            </div>
+        </div>
+        <div class="nd-footer-bottom">
+            <p>© 2026 <span>BEE</span>HIVE DESIGN STUDIO. All rights reserved.</p>
+            <a href="https://www.bhivedesignstudio.com" target="_blank" rel="noopener">www.bhivedesignstudio.com</a>
+        </div>
+    </div>
+</footer>
+
+<div id="nd-float-contact"><a href="contact.html" aria-label="Call us"><i class="fa-solid fa-phone"></i></a></div>
+<button id="nd-back-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<!-- ══ SCRIPTS ═════════════════════════════════════════════ -->
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script src="js/new-design.js"></script>
+<script>
+(function () {
+    // Radio card selection
+    document.querySelectorAll('.nd-radio-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+            document.querySelectorAll('.nd-radio-card').forEach(function (c) { c.classList.remove('selected'); });
+            card.classList.add('selected');
+            var radio = card.querySelector('input[type="radio"]');
+            if (radio) radio.checked = true;
+        });
+    });
+
+    // Form submission
+    var form   = document.getElementById('renovation-form');
+    var result = document.getElementById('form-result');
+    var btn    = document.getElementById('reno-submit');
+
+    if (!form) return;
+
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        var captchaResp = typeof grecaptcha !== 'undefined' ? grecaptcha.getResponse() : 'skip';
+        if (!captchaResp || captchaResp.length === 0) {
+            result.className = 'nd-form-msg error';
+            result.style.display = 'block';
+            result.textContent = 'Please complete the CAPTCHA verification.';
+            return;
         }
-    
-        function resetForm() {
-            document.getElementById("contact_form").reset();
-            grecaptcha.reset();  // Reset CAPTCHA
-        }
-    
-        document.getElementById("contact_form").onsubmit = function (event) {
-            event.preventDefault();
-            const form = event.target;
-    
-            // Simple validation
-            if (!form.name.value || !form.email.value || !form.phone.value || !form.area_size.value) {
-                alert("Please fill all the fields.");
-                return;
-            }
-    
-            // Check if CAPTCHA is valid before submitting the form
-            if (!validateCaptcha()) {
-                return;  // Stop form submission if CAPTCHA is not valid
-            }
-    
-            // Prepare form data
-            const formData = {
-                access_key: form.access_key.value,
-                Property_Type: form.Property_Type.value,
-                area_size: form.area_size.value,
-                unit_size: form.unit_size.value,
-                budget: form.budget.value,
-                name: form.name.value,
-                email: form.email.value,
-                phone: form.phone.value,
-                message: form.message.value
-            };
-    
-            // Show loading spinner
-            const submitButton = document.getElementById('send_message');
-            submitButton.value = "Sending...";
-            submitButton.disabled = true;
-    
-            fetch(form.action, {
-                method: form.method,
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify(formData)  // Send data as JSON
-            }).then(response => {
-                if (!response.ok) throw new Error("Form submission failed");
-                return response.json();
-            }).then(data => {
-                if (data.success) {
-                    document.getElementById('success_message').style.display = 'block';
-                    document.getElementById('error_message').style.display = 'none';
-                    resetForm();  // Reset form after successful submission
-                } else {
-                    document.getElementById('success_message').style.display = 'none';
-                    document.getElementById('error_message').style.display = 'block';
-                }
-            }).catch(error => {
-                console.error("Fetch Error:", error);
-                document.getElementById('success_message').style.display = 'none';
-                document.getElementById('error_message').style.display = 'block';
-            }).finally(() => {
-                submitButton.value = "Submit Form";
-                submitButton.disabled = false;
-            });
+
+        var originalText = btn.innerHTML;
+        btn.innerHTML = 'Submitting… <i class="fa-solid fa-spinner fa-spin"></i>';
+        btn.disabled  = true;
+        result.style.display = 'none';
+
+        var data = {
+            access_key:  form.access_key.value,
+            name:        form.reno_name ? form.reno_name.value : (form.name ? form.name.value : ''),
+            email:       form.reno_email ? form.reno_email.value : (form.email ? form.email.value : ''),
+            phone:       form.reno_phone ? form.reno_phone.value : '',
+            Property_Type: (function () { var r = form.querySelector('input[name="Property_Type"]:checked'); return r ? r.value : ''; })(),
+            area_size:   form.area_size ? form.area_size.value : '',
+            unit_size:   form.unit_size ? form.unit_size.value : '',
+            budget:      form.budget    ? form.budget.value    : '',
+            timeline:    form.timeline  ? form.timeline.value  : '',
+            city:        form.city      ? form.city.value      : '',
+            message:     form.message   ? form.message.value   : '',
+            'g-recaptcha-response': captchaResp
         };
-    </script>
-    <script>
-        window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-    </script>
-    <script defer src="/_vercel/speed-insights/script.js"></script>
+
+        fetch(form.action, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(data)
+        }).then(function (r) { return r.json(); })
+          .then(function (d) {
+            if (d.success) {
+                result.className = 'nd-form-msg success';
+                result.textContent = '✓ Thank you! We\'ve received your inquiry and will contact you within 24 hours.';
+                form.reset();
+                document.querySelectorAll('.nd-radio-card').forEach(function (c) { c.classList.remove('selected'); });
+                document.querySelector('.nd-radio-card').classList.add('selected');
+                if (typeof grecaptcha !== 'undefined') grecaptcha.reset();
+            } else {
+                result.className = 'nd-form-msg error';
+                result.textContent = 'Something went wrong. Please try again or call us at 022 4969 1149.';
+            }
+            result.style.display = 'block';
+        }).catch(function () {
+            result.className = 'nd-form-msg error';
+            result.textContent = 'Connection error. Please email info@bhivedesignstudio.com or call 022 4969 1149.';
+            result.style.display = 'block';
+        }).finally(function () {
+            btn.innerHTML = originalText;
+            btn.disabled  = false;
+        });
+    });
+})();
+</script>
+<script>window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
 </html>

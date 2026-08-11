@@ -1,345 +1,312 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <link rel="icon" href="images/BEEHIVE PNG.png" type="image/png" sizes="16x16">
-    <title>BEEHIVE Design Studio - Interior Inspired By You</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="At Bee Hive Design Studio We believe that interior design begins by thinking about how you live and what you love ">
-    <meta name="author" content="BEEHIVE DESIGN STUDIO">
-
-    <!-- CSS Files -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap" />
-    <link href="css/plugins.css" rel="stylesheet" type="text/css">
-    <link href="css/style.css" rel="stylesheet" type="text/css">
-    <link href="css/color.css" rel="stylesheet" type="text/css">
-
-    <!-- custom background -->
-    <link rel="stylesheet" href="css/bg.css" type="text/css">
-
-    <!-- color scheme -->
-    <link rel="stylesheet" href="css/colors/yellow.css" type="text/css" id="colors">
-
-    <!-- revolution slider -->
-    <link rel="stylesheet" href="rs-plugin/css/settings.css" type="text/css">
-    <link rel="stylesheet" href="css/rev-settings.css" type="text/css">
-
-    <!-- Vercel Web Analytics -->
-    <script>
-        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-    </script>
+    <title>Contact – Bee Hive Design Studio</title>
+    <meta name="description" content="Get in touch with Bee Hive Design Studio. Visit our studio in Goregaon East, Mumbai or send us a message to start your interior design project.">
+    <meta name="author" content="Bee Hive Design Studio">
+    <link rel="icon" href="images/BEEHIVE PNG.png" type="image/png">
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
+    <link href="css/plugins.css"       rel="stylesheet" type="text/css">
+    <link href="css/new-design.css"    rel="stylesheet" type="text/css">
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
     <script defer src="/_vercel/insights/script.js"></script>
 </head>
+<body>
 
-<body class="page-contact">
+<!-- ══ HEADER ══════════════════════════════════════════════ -->
+<header id="nd-header" class="solid">
+    <div class="nd-nav-container">
+        <a href="index.html" class="nd-logo" aria-label="Home">
+            <img src="images/BEEHIVE Header LOGO.png" alt="Bee Hive Design Studio" width="200" height="60">
+        </a>
+        <nav class="nd-main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html#nd-services">Services</a></li>
+                <li><a href="index.html#nd-process">Process</a></li>
+                <li><a href="index.html#nd-projects">Projects</a></li>
+                <li><a href="contact.html" class="nd-active">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nd-nav-cta">
+            <a href="renovation-form.html" class="nd-btn-gold">Get a Quote</a>
+            <button class="nd-menu-toggle" id="nd-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
 
-    <div id="wrapper">
-        <!-- header begin -->
-        <header>
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12">
-                        <div class="md-flex">
-                            <!-- logo begin -->
-                            <div id="logo">
-                                <a href="index.html">
-                                    <img class="logo" src="images/BEEHIVE Header LOGO.png" height="70px" weight="70px">
-                                </a>
-                            </div>
-                            <!-- logo close -->
+<!-- ══ MOBILE NAV ══════════════════════════════════════════ -->
+<div id="nd-mobile-nav" aria-hidden="true">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#nd-services">Services</a></li>
+        <li><a href="index.html#nd-projects">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="renovation-form.html" style="color:var(--gold)">Get a Quote →</a></li>
+    </ul>
+    <div class="nd-mobile-footer"><p>© 2026 Bee Hive Design Studio</p></div>
+</div>
 
-                            <!-- small button begin -->
-                            <span id="menu-btn"></span>
-                            <!-- small button close -->
+<!-- ══ PAGE SUBHEADER ══════════════════════════════════════ -->
+<div class="nd-subheader" role="banner">
+    <div class="nd-subheader-bg" style="background-image: url('images/background/subheader-contact.jpg');" aria-hidden="true"></div>
+    <div class="nd-subheader-overlay" aria-hidden="true"></div>
+    <div class="nd-subheader-content">
+        <h1>Get in Touch</h1>
+        <nav class="nd-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span aria-current="page">Contact</span>
+        </nav>
+    </div>
+</div>
 
-                            <!-- mainmenu begin -->
-                            <div class="md-flex-col">
-                                <nav class="md-flex">
-                                    <ul id="mainmenu">
-                                        <li><a href="index.html">Home</a></li>
-                                        <li><a href="#section-project">Projects</a>
-                                            <ul>
-                                                <li><a href="residential-project.html">Residential</a></li>
-                                                <li><a href="corporate-office-project.html">Corporate-Office</a></li>
-                                                <li><a href="retails-healthcare-project.html">Retails-Healthcare</a>
-                                                </li>
-                                                <li><a href="restaurent-cafe-project.html">Restaurant &amp; Cafe</a></li>
-                                                <li><a href="3d-work.html">3D Work</a></li>
-                                            </ul>
-                                        </li>
-                                        <li><a href="contact.html">Contact</a>
-                                            <ul>
-                                                <li><a href="renovation-form.html">Renovation Form</a></li>
-                                            </ul>
-                                        </li>
-                                    </ul>
-                                </nav>
-                            </div>
-                            <!-- mainmenu close -->
+<!-- ══ CONTACT BODY ════════════════════════════════════════ -->
+<section aria-label="Contact information and form">
+    <div class="nd-contact-layout">
 
-                            <div class="md-flex-col col-extra">
-                                <a href="renovation-form.html" class="btn-on-header btn-line">Get Quote</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- Left: Info Panel -->
+        <div class="nd-contact-info">
+            <div>
+                <span class="nd-label">Let's Talk</span>
+                <h2 style="font-size:clamp(1.6rem,3vw,2.4rem)">About Your<br><em>Project</em></h2>
+                <div class="nd-divider" style="margin-top:16px"></div>
+                <p style="margin-top:12px;font-size:0.9rem">We'd love to hear about your vision. Fill in the form or visit our studio in Mumbai — let's create something beautiful together.</p>
             </div>
-        </header>
-        <!-- header close -->
 
-        <!-- subheader -->
-        <section id="subheader" data-speed="8" data-type="background">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12">
-                        <h1>Contact</h1>
-                        <ul class="crumb">
-                            <li><a href="index.html">Home</a></li>
-                            <li class="sep">/</li>
-                            <li>Contact</li>
-                        </ul>
-                    </div>
-                </div>
+            <div class="nd-contact-detail">
+                <span class="label">Address</span>
+                <p>Shop-04, Divya Stuti, A Wing,<br>Gen A.K. Vaidya Marg, Gokuldham,<br>Goregaon East, Mumbai 400063</p>
             </div>
-        </section>
-        <!-- subheader close -->
 
-        <!-- content begin -->
-        <div id="content" class="no-top">
-            <section id="de-map" aria-label="map-container">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-md-12">
-                            <div class="map-container map-fullwidth">
-                                <iframe
-                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d280.09343028833587!2d72.87176527619282!3d19.174533079777827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b64af1d7a241%3A0x498ae9d0d1d13b20!2sBee%20Hive%20Design%20Studio!5e0!3m2!1sen!2sin!4v1721211101304!5m2!1sen!2sin"
-                                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            <div class="nd-contact-detail">
+                <span class="label">Phone</span>
+                <a href="tel:02249691149">022 4969 1149</a>
+            </div>
 
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-8">
-                        <form name="contactForm" id="contact_form" action="https://api.web3forms.com/submit"
-                            method="POST">
-                            <input type="hidden" name="access_key" value="33eac8f7-d25d-4d63-a58a-5beaf0150107">
-                            <div class="row">
-                                <div class="col-md-12 mb10">
-                                    <h3>Send Us Message</h3>
-                                </div>
-                                <div class="col-md-6">
-                                    <div id="name_error" class="error">Please enter your name.</div>
-                                    <div>
-                                        <input type="text" name="name" id="name" class="form-control"
-                                            placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
-                                    </div>
+            <div class="nd-contact-detail">
+                <span class="label">Email</span>
+                <a href="mailto:info@bhivedesignstudio.com">info@bhivedesignstudio.com</a>
+            </div>
 
-                                    <div id="email_error" class="error">Please enter your valid E-mail ID.</div>
-                                    <div>
-                                        <input type="email" name="email" id="email" class="form-control"
-                                            placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
-                                    </div>
+            <div class="nd-contact-detail">
+                <span class="label">Website</span>
+                <a href="https://www.bhivedesignstudio.com" target="_blank" rel="noopener">www.bhivedesignstudio.com</a>
+            </div>
 
-                                    <div id="phone_error" class="error">Please enter your phone number.</div>
-                                    <div>
-                                        <input type="tel" name="phone" id="phone" class="form-control"
-                                            placeholder="Your Phone" aria-label="Your phone number" autocomplete="tel" required>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div id="message_error" class="error">Please enter your message.</div>
-                                    <div>
-                                        <textarea name="message" id="message" class="form-control"
-                                            placeholder="Your Message" aria-label="Your message" required></textarea>
-                                    </div>
-                                </div>
+            <div>
+                <span class="nd-label" style="margin-bottom:12px">Office Hours</span>
+                <ul class="nd-hours-list">
+                    <li><span>Monday</span><span>10:00 AM – 6:00 PM</span></li>
+                    <li><span>Tuesday</span><span>10:00 AM – 6:00 PM</span></li>
+                    <li><span>Wednesday</span><span>10:00 AM – 6:00 PM</span></li>
+                    <li><span>Thursday</span><span>10:00 AM – 6:00 PM</span></li>
+                    <li><span>Friday</span><span>10:00 AM – 6:00 PM</span></li>
+                    <li><span>Saturday</span><span>10:00 AM – 6:00 PM</span></li>
+                    <li><span>Sunday</span><span style="color:var(--muted-dark)">Closed</span></li>
+                </ul>
+            </div>
 
-                                <!-- reCAPTCHA widget -->
-                                <div class="g-recaptcha" data-sitekey="6LesutAsAAAAAJvCGTn_bais4HTUAmFQx5xHV0fc"></div>
-                                <div class="col-md-12">
-                                    <p id="submit" class="mt20">
-                                        <input type="submit" id="send_message" value="Submit Form" class="btn btn-line">
-                                    </p>
-                                </div>
-                            </div>
-                        </form>
-
-                        <!-- Success/Error Messages -->
-                        <div id="success_message" class='success' role="status" aria-live="polite" style="display: none;">
-                            Your message has been sent successfully. Refresh this page if you want to send more
-                            messages.
-                        </div>
-                        <div id="error_message" class='error' role="alert" style="display: none;">
-                            Sorry, there was an error sending your form.
-                        </div>
-                        <div id="captcha_error" class="error" style="display: none;">
-                            Invalid CAPTCHA. Please try again.
-                        </div>
-                    </div>
+            <div>
+                <span class="nd-label" style="margin-bottom:12px">Follow Us</span>
+                <div class="nd-social-links">
+                    <a href="https://www.facebook.com/beehivedesignstudio/?locale=en_GB" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://x.com/BeehiveDesignST" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/beehivedesignstudio?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                 </div>
             </div>
         </div>
-        <!-- footer begin -->
-        <footer>
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-3">
-                        <img src="images/BEEHIVE PNG.png" class="logo-small" alt="Bee Hive Design Studio" width="225" height="225" loading="lazy" decoding="async">
-                    </div>
 
-                    <div class="col-lg-3">
-                        <div class="widget widget_recent_post">
-                            <h3>We Think</h3>
-                            <span>
-                                We at BEE HIVE DESIGN STUDIO believe that interior design begins by thinking about how you live and what you love.
-                            </span>
-                        </div>
-                    </div>
+        <!-- Right: Form Panel -->
+        <div class="nd-contact-form-wrap">
+            <span class="nd-label">Send a Message</span>
+            <h2 style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:32px">We'll Respond<br><em>Within 24 Hours</em></h2>
 
-                    <div class="col-lg-3" style="background-size: cover;">
-                        <div class="widget widget_recent_post" style="background-size: cover;">
-                            <h3>Weekly Timing</h3>
-                            <ul>
-                                <li>Monday : 10:00 - 6:00</li>
-                                <li>Tuesday : 10:00 - 6:00</li>
-                                <li>Wednesday : 10:00 - 6:00</li>
-                                <li>Thursday : 10:00 - 6:00</li>
-                                <li>Friday : 10:00 - 6:00</li>
-                                <li>Saturday : 10:00 - 6:00</li>
-                                <li>Sunday : <span class="id-color">Close</span></li>
-                            </ul>
-                        </div>
-                    </div>
+            <form id="contact-form" class="nd-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                <input type="hidden" name="access_key" value="33eac8f7-d25d-4d63-a58a-5beaf0150107">
+                <input type="hidden" name="subject"    value="New Contact – Bee Hive Design Studio">
+                <input type="hidden" name="from_name"  value="Bee Hive Design Studio Website">
+                <input type="hidden" name="redirect"   value="false">
 
-                    <div class="col-lg-3">
-                        <h3>Contact Us</h3>
-                        <div class="widget widget-address">
-                            <address>
-                                <span><strong>Address:</strong>Shop-04, Divya Stuti, A Wing, Gen A.K. Vaidya Marg, Gokuldham, Goregaon East, Mumbai 400063</span>
-                                <span><strong>Phone:</strong>022 4969 1149</span>
-                                <span><strong>Email:</strong><a href="mailto:info@bhivedesignstudio.com">info@bhivedesignstudio.com</a></span>
-                                <span><strong>Web:</strong><a href="https://www.bhivedesignstudio.com">www.bhivedesignstudio.com</a></span>
-                            </address>
-                        </div>
+                <div class="nd-form-row">
+                    <div class="nd-field">
+                        <label for="contact-name">Full Name *</label>
+                        <input type="text" id="contact-name" name="name" placeholder="Your name" required autocomplete="name">
+                    </div>
+                    <div class="nd-field">
+                        <label for="contact-email">Email Address *</label>
+                        <input type="email" id="contact-email" name="email" placeholder="your@email.com" required autocomplete="email">
                     </div>
                 </div>
-            </div>
 
-            <div class="subfooter">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-md-6"> 
-                            &copy; 2026 <span class="id-color">BEE</span> HIVE DESIGN STUDIO
-                        </div>
-                        <div class="col-md-6 text-right">
-                            <div class="social-icons">
-                                <a href="https://www.facebook.com/beehivedesignstudio/?locale=en_GB"><i class="fa-brands fa-facebook-f"></i></a>
-                                <a href="https://x.com/BeehiveDesignST"><i class="fa-brands fa-x-twitter"></i></a>
-                                <a href="https://www.instagram.com/beehivedesignstudio?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fa-brands fa-instagram"></i></a>
-                            </div>
-                        </div>
+                <div class="nd-form-row">
+                    <div class="nd-field">
+                        <label for="contact-phone">Phone Number</label>
+                        <input type="tel" id="contact-phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+                    </div>
+                    <div class="nd-field">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject" name="subject_line" placeholder="How can we help?">
                     </div>
                 </div>
-            </div>
-            <a href="#" id="back-to-top"></a>
-        </footer>
-        <!-- footer close -->
+
+                <div class="nd-field">
+                    <label for="contact-message">Message *</label>
+                    <textarea id="contact-message" name="message" rows="5" placeholder="Tell us about your project, space, or any questions you have…" required></textarea>
+                </div>
+
+                <!-- reCAPTCHA -->
+                <div class="g-recaptcha" data-sitekey="6LesutAsAAAAAJvCGTn_bais4HTUAmFQx5xHV0fc"></div>
+
+                <div>
+                    <button type="submit" id="contact-submit" class="nd-btn-gold">
+                        Send Message &nbsp;<i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+
+                <div id="form-result" style="display:none"></div>
+            </form>
+        </div>
+
     </div>
+</section>
 
-    <!-- Javascript Files -->
-    <script src="js/plugins.js"></script>
-    <script src="js/designesia.js"></script>
+<!-- ══ MAP ═════════════════════════════════════════════════ -->
+<div class="nd-map-wrap">
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d280.09343028833587!2d72.87176527619282!3d19.174533079777827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b64af1d7a241%3A0x498ae9d0d1d13b20!2sBee%20Hive%20Design%20Studio!5e0!3m2!1sen!2sin!4v1721211101304!5m2!1sen!2sin"
+        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Bee Hive Design Studio location">
+    </iframe>
+</div>
 
-    <!-- SLIDER REVOLUTION SCRIPTS  -->
-    <script src="rs-plugin/js/jquery.themepunch.plugins.min.js"></script>
-    <script src="rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+<!-- ══ FOOTER ══════════════════════════════════════════════ -->
+<footer id="nd-footer">
+    <div class="nd-container">
+        <div class="nd-footer-body">
+            <div class="nd-footer-brand">
+                <img src="images/BEEHIVE PNG.png" alt="Bee Hive Design Studio" loading="lazy">
+                <p>We believe that interior design begins by thinking about how you live and what you love.</p>
+                <div class="nd-social-links">
+                    <a href="https://www.facebook.com/beehivedesignstudio/?locale=en_GB" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://x.com/BeehiveDesignST" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/beehivedesignstudio?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="nd-footer-col">
+                <h4>Studio</h4>
+                <ul>
+                    <li><a href="index.html#nd-services">Services</a></li>
+                    <li><a href="index.html#nd-process">Our Process</a></li>
+                    <li><a href="index.html#nd-profile">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="renovation-form.html">Get a Quote</a></li>
+                </ul>
+            </div>
+            <div class="nd-footer-col">
+                <h4>Projects</h4>
+                <ul>
+                    <li><a href="residential-project.html">Residential</a></li>
+                    <li><a href="corporate-office-project.html">Corporate &amp; Office</a></li>
+                    <li><a href="retails-healthcare-project.html">Retail &amp; Healthcare</a></li>
+                    <li><a href="restaurent-cafe-project.html">Restaurant &amp; Cafe</a></li>
+                    <li><a href="3d-work.html">3D Work</a></li>
+                </ul>
+            </div>
+            <div class="nd-footer-col">
+                <h4>Get in Touch</h4>
+                <div class="nd-footer-contact-item">
+                    <span class="label">Address</span>
+                    <p>Shop-04, Divya Stuti, A Wing, Gen A.K. Vaidya Marg, Gokuldham, Goregaon East, Mumbai 400063</p>
+                </div>
+                <div class="nd-footer-contact-item">
+                    <span class="label">Phone</span>
+                    <a href="tel:02249691149">022 4969 1149</a>
+                </div>
+                <div class="nd-footer-contact-item">
+                    <span class="label">Email</span>
+                    <a href="mailto:info@bhivedesignstudio.com">info@bhivedesignstudio.com</a>
+                </div>
+            </div>
+        </div>
+        <div class="nd-footer-bottom">
+            <p>© 2026 <span>BEE</span>HIVE DESIGN STUDIO. All rights reserved.</p>
+            <a href="https://www.bhivedesignstudio.com" target="_blank" rel="noopener">www.bhivedesignstudio.com</a>
+        </div>
+    </div>
+</footer>
 
-    <!-- reCAPTCHA -->
-    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-    <script>
-        function validateCaptcha() {
-            var response = grecaptcha.getResponse();
-            console.log("Captcha response:", response);  // Debugging CAPTCHA response
-            if (response.length === 0) {
-                document.getElementById('captcha_error').style.display = 'block';
-                return false;  // CAPTCHA not validated
-            } else {
-                document.getElementById('captcha_error').style.display = 'none';
-                return true;  // CAPTCHA validated
-            }
+<div id="nd-float-contact"><a href="contact.html" aria-label="Call us"><i class="fa-solid fa-phone"></i></a></div>
+<button id="nd-back-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<!-- ══ SCRIPTS ═════════════════════════════════════════════ -->
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script src="js/new-design.js"></script>
+<script>
+(function () {
+    var form   = document.getElementById('contact-form');
+    var result = document.getElementById('form-result');
+    var btn    = document.getElementById('contact-submit');
+
+    if (!form) return;
+
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        var captchaResp = typeof grecaptcha !== 'undefined' ? grecaptcha.getResponse() : 'skip';
+        if (!captchaResp || captchaResp.length === 0) {
+            result.className = 'nd-form-msg error';
+            result.style.display = 'block';
+            result.textContent = 'Please complete the CAPTCHA verification.';
+            return;
         }
-    
-        function resetForm() {
-            document.getElementById("contact_form").reset();
-            grecaptcha.reset();  // Reset CAPTCHA
-        }
-    
-        document.getElementById("contact_form").onsubmit = function (event) {
-            event.preventDefault();
-            const form = event.target;
-    
-            // Simple validation
-            if (!form.name.value || !form.email.value || !form.phone.value || !form.message.value) {
-                alert("Please fill all the fields.");
-                return;
-            }
-    
-            // Check if CAPTCHA is valid before submitting the form
-            if (!validateCaptcha()) {
-                return;  // Stop form submission if CAPTCHA is not valid
-            }
-    
-            // Prepare form data
-            const formData = {
-                access_key: form.access_key.value,
-                name: form.name.value,
-                email: form.email.value,
-                phone: form.phone.value,
-                message: form.message.value
-            };
-    
-            // Show loading spinner
-            const submitButton = document.getElementById('send_message');
-            submitButton.value = "Sending...";
-            submitButton.disabled = true;
-    
-            fetch(form.action, {
-                method: form.method,
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify(formData)  // Send data as JSON
-            }).then(response => {
-                if (!response.ok) throw new Error("Form submission failed");
-                return response.json();
-            }).then(data => {
-                if (data.success) {
-                    document.getElementById('success_message').style.display = 'block';
-                    document.getElementById('error_message').style.display = 'none';
-                    resetForm();  // Reset form after successful submission
-                } else {
-                    document.getElementById('success_message').style.display = 'none';
-                    document.getElementById('error_message').style.display = 'block';
-                }
-            }).catch(error => {
-                console.error("Fetch Error:", error);
-                document.getElementById('success_message').style.display = 'none';
-                document.getElementById('error_message').style.display = 'block';
-            }).finally(() => {
-                submitButton.value = "Submit Form";
-                submitButton.disabled = false;
-            });
+
+        var originalText = btn.innerHTML;
+        btn.innerHTML = 'Sending… <i class="fa-solid fa-spinner fa-spin"></i>';
+        btn.disabled  = true;
+        result.style.display = 'none';
+
+        var data = {
+            access_key:  form.access_key.value,
+            name:        form.name.value,
+            email:       form.email.value,
+            phone:       form.phone ? form.phone.value : '',
+            subject:     form.subject_line ? form.subject_line.value : '',
+            message:     form.message.value,
+            'g-recaptcha-response': captchaResp
         };
-    </script>    
-    <script>
-        window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-    </script>
-    <script defer src="/_vercel/speed-insights/script.js"></script>
+
+        fetch(form.action, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(data)
+        }).then(function (r) { return r.json(); })
+          .then(function (d) {
+            if (d.success) {
+                result.className = 'nd-form-msg success';
+                result.textContent = '✓ Your message has been sent! We\'ll be in touch within 24 hours.';
+                form.reset();
+                if (typeof grecaptcha !== 'undefined') grecaptcha.reset();
+            } else {
+                result.className = 'nd-form-msg error';
+                result.textContent = 'Something went wrong. Please try again or email us directly.';
+            }
+            result.style.display = 'block';
+        }).catch(function () {
+            result.className = 'nd-form-msg error';
+            result.textContent = 'Connection error. Please email us at info@bhivedesignstudio.com';
+            result.style.display = 'block';
+        }).finally(function () {
+            btn.innerHTML = originalText;
+            btn.disabled  = false;
+        });
+    });
+})();
+</script>
+<script>window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
 </html>

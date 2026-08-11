@@ -1,527 +1,642 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
-    <link rel="icon" href="images/BEEHIVE PNG.png" type="image/png" sizes="16x16">
-    <title>BEEHIVE Design Studio - Interior Inspired By You</title>
+    <link rel="icon" href="images/BEEHIVE PNG.png" type="image/png" sizes="32x32">
+    <title>Bee Hive Design Studio – Interior Design Crafted for You</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="At Bee Hive Design Studio We believe that interior design begins by thinking about how you live and what you love ">
-    <meta name="author" content="BEEHIVE DESIGN STUDIO">
+    <meta name="description"
+        content="Bee Hive Design Studio – luxury interior design for residential, corporate, retail & hospitality spaces. Based in Mumbai. Crafted around how you live and what you love.">
+    <meta name="author" content="Bee Hive Design Studio">
+    <meta property="og:title" content="Bee Hive Design Studio – Interior Design Crafted for You">
+    <meta property="og:description"
+        content="Premium interior design services in Mumbai – residential, corporate, retail & hospitality.">
+    <meta property="og:image" content="images/slider/slider-1.jpg">
+    <meta property="og:type" content="website">
 
-    <!-- CSS Files -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap" />
+    <!-- CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
     <link href="css/plugins.css" rel="stylesheet" type="text/css">
-    <link href="css/style.css" rel="stylesheet" type="text/css">
-    <link href="css/color.css" rel="stylesheet" type="text/css">
-
-    <!-- custom background --> 
-    <link rel="stylesheet" href="css/bg.css" type="text/css">
-
-    <!-- color scheme -->
-    <link rel="stylesheet" href="css/colors/yellow.css" type="text/css" id="colors">
-
-    <!-- revolution slider -->
-    <link rel="stylesheet" href="rs-plugin/css/settings.css" type="text/css">
-    <link rel="stylesheet" href="css/rev-settings.css" type="text/css">
-
-    <!-- Sections -->
-    <link rel="stylesheet" href="/css/logo.css">
-    <link rel="stylesheet" href="/css/poster.css">
-    <link rel="stylesheet" href="/css/project.css">
+    <link href="css/new-design.css" rel="stylesheet" type="text/css">
 
     <!-- Vercel Web Analytics -->
-    <script>
-        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-    </script>
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
     <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body id="homepage">
-    <div id="wrapper">
-        <!-- header begin -->
-        <header>
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12">
-                        <div class="md-flex">
-                            <!-- logo begin -->
-                            <div id="logo">
-                                <a href="index.html">
-                                    <img class="logo" src="images/BEEHIVE Header LOGO.png" alt="Bee Hive Design Studio" width="230" height="70">
-                                </a>
-                            </div>
-                            <!-- logo close -->
 
-                            <!-- small button begin -->
-                            <span id="menu-btn"></span>
-                            <!-- small button close -->
+<body>
 
-                            <!-- mainmenu begin -->
-                            <div class="md-flex-col">
-                                <nav class="md-flex">
-                                    <ul id="mainmenu">
-                                        <li>
-                                            <a href="index.html">Home</a>
-                                            <ul>
-												<li><a href="#section-service">What We Do </a></li>
-												<li><a href="#section-steps">Our Process</a></li>
-                                                <li><a href="#section-project">Our Projects</a></li>
-                                                <li><a href="#section-clints">Our Clients</a></li>
-                                                <li><a href="#section-profile">About Us</a></li>
-											</ul>
-                                        </li>
+    <!-- ══ PRELOADER ══════════════════════════════════════════ -->
+    <div id="nd-preloader">
+        <div class="nd-preloader-inner">
+            <img class="nd-preloader-logo" src="images/BEEHIVE PNG.png" alt="Bee Hive Design Studio">
+            <div class="nd-preloader-bar"></div>
+        </div>
+    </div>
 
-                                        <li>
-                                            <a href="#section-project">Projects</a>
-                                            <ul>
-												<li><a href="residential-project.html">Residential</a></li>
-												<li><a href="corporate-office-project.html">Corporate &amp; Office</a></li>
-                                                <li><a href="retails-healthcare-project.html">Retail &amp; Healthcare</a></li>
-                                                <li><a href="restaurent-cafe-project.html">Restaurant &amp; Cafe</a></li>
-                                                <li><a href="3d-work.html">3D Work</a></li>
-											</ul>
-                                        </li>
+    <!-- ══ HEADER ═════════════════════════════════════════════ -->
+    <header id="nd-header">
+        <div class="nd-nav-container">
+            <a href="index.html" class="nd-logo" aria-label="Bee Hive Design Studio Home">
+                <img src="images/BEEHIVE Header LOGO.png" alt="Bee Hive Design Studio" width="200" height="60">
+            </a>
 
-                                        <li>
-                                            <a href="contact.html">Contact</a>
-                                            <ul>
-                                                <li><a href="renovation-form.html">Renovation Form</a></li>
-                                            </ul>
-                                        </li>
-                                    </ul>
-                                </nav>
-                            </div>
-                            <!-- mainmenu close -->
+            <nav class="nd-main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#nd-services">Services</a></li>
+                    <li><a href="#nd-process">Process</a></li>
+                    <li><a href="#nd-projects">Projects</a></li>
+                    <li><a href="#nd-clients">Clients</a></li>
+                    <li><a href="#nd-profile">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
 
-                            <div class="md-flex-col col-extra">
-                                <a href="renovation-form.html" class="btn-on-header btn-line">Get Quote</a>
-                            </div>
+            <div class="nd-nav-cta">
+                <a href="renovation-form.html" class="nd-btn-gold">Get a Quote</a>
+                <button class="nd-menu-toggle" id="nd-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ══ MOBILE NAV ═════════════════════════════════════════ -->
+    <div id="nd-mobile-nav" aria-hidden="true">
+        <ul>
+            <li><a href="#nd-services">Services</a></li>
+            <li><a href="#nd-process">Process</a></li>
+            <li><a href="#nd-projects">Projects</a></li>
+            <li><a href="#nd-clients">Clients</a></li>
+            <li><a href="#nd-profile">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="renovation-form.html" style="color:var(--gold)">Get a Quote →</a></li>
+        </ul>
+        <div class="nd-mobile-footer">
+            <p>© 2026 Bee Hive Design Studio</p>
+        </div>
+    </div>
+
+    <!-- ══ HERO ═══════════════════════════════════════════════ -->
+    <section id="nd-hero" aria-label="Hero">
+        <div class="nd-hero-slides" aria-hidden="true">
+            <div class="nd-hero-slide active" style="background-image: url('images/slider/slider-1.jpg')"></div>
+            <div class="nd-hero-slide" style="background-image: url('images/slider/slider-2.jpg')"></div>
+            <div class="nd-hero-slide" style="background-image: url('images/slider/slider-3.jpg')"></div>
+        </div>
+        <div class="nd-hero-overlay"></div>
+
+        <div class="nd-hero-content">
+            <span class="nd-hero-eyebrow">Bee Hive Design Studio &nbsp;·&nbsp; Mumbai</span>
+            <h1>Interior Design<br><em>Crafted for You.</em></h1>
+            <p class="nd-hero-desc">We believe interior design begins by thinking about how you live and what you love —
+                every detail set for your life to unfold beautifully.</p>
+            <div class="nd-hero-actions">
+                <a href="#nd-projects" class="nd-btn-gold" id="hero-cta-projects">Explore Our Work</a>
+                <a href="contact.html" class="nd-btn-outline" id="hero-cta-contact">Get in Touch</a>
+            </div>
+        </div>
+
+        <!-- Slide dots -->
+        <div class="nd-hero-dots" aria-hidden="true">
+            <div class="nd-hero-dot active"></div>
+            <div class="nd-hero-dot"></div>
+            <div class="nd-hero-dot"></div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="nd-hero-scroll" aria-hidden="true">
+            <span>Scroll</span>
+            <div class="nd-scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ══ STATS ══════════════════════════════════════════════ -->
+    <section id="nd-stats" aria-label="Studio statistics">
+        <div class="nd-container">
+            <div class="nd-stats-grid">
+                <div class="nd-stat-item nd-reveal nd-d1">
+                    <div class="nd-stat-num-wrap">
+                        <span class="nd-stat-num" data-target="15">0</span><span class="nd-stat-suffix">+</span>
+                    </div>
+                    <span class="nd-stat-label">Years of Practice</span>
+                </div>
+                <div class="nd-stat-item nd-reveal nd-d2">
+                    <div class="nd-stat-num-wrap">
+                        <span class="nd-stat-num" data-target="200">0</span><span class="nd-stat-suffix">+</span>
+                    </div>
+                    <span class="nd-stat-label">Projects Delivered</span>
+                </div>
+                <div class="nd-stat-item nd-reveal nd-d3">
+                    <div class="nd-stat-num-wrap">
+                        <span class="nd-stat-num" data-target="50">0</span><span class="nd-stat-suffix">+</span>
+                    </div>
+                    <span class="nd-stat-label">Happy Clients</span>
+                </div>
+                <div class="nd-stat-item nd-reveal nd-d4">
+                    <div class="nd-stat-num-wrap">
+                        <span class="nd-stat-num" data-target="98">0</span><span class="nd-stat-suffix">%</span>
+                    </div>
+                    <span class="nd-stat-label">Client Satisfaction</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ SERVICES / WHAT WE DO ══════════════════════════════ -->
+    <section id="nd-services" class="nd-section-pad" aria-labelledby="services-heading">
+        <div class="nd-container">
+            <div class="nd-services-layout">
+
+                <!-- Sticky Intro -->
+                <div class="nd-services-intro nd-reveal-left">
+                    <span class="nd-label">What We Do</span>
+                    <h2 id="services-heading">Design Spaces<br><em>Worth Living In</em></h2>
+                    <div class="nd-divider"></div>
+                    <p>From intimate residences to dynamic commercial environments, we craft interiors that reflect your
+                        personality and serve your lifestyle — using light, colour, texture, and form in perfect
+                        harmony.</p>
+                    <a href="contact.html" class="nd-btn-link" style="margin-top:28px">
+                        Start a Project &nbsp;<i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service Cards -->
+                <div class="nd-service-list">
+                    <div class="nd-service-item nd-reveal nd-d1">
+                        <div class="nd-service-img-wrap">
+                            <img src="images/background/Residential.jpg" alt="Residential Interior Design"
+                                loading="lazy" decoding="async">
+                            <div class="nd-service-overlay"></div>
                         </div>
+                        <div class="nd-service-info">
+                            <span class="nd-service-num">01</span>
+                            <h3>Residential</h3>
+                            <p class="nd-service-desc">Comfortable, personalised living spaces that reflect your
+                                lifestyle — blending functionality with timeless aesthetic appeal.</p>
+                            <a href="residential-project.html" class="nd-btn-link" style="margin-top:14px">
+                                View Projects <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="nd-service-item nd-reveal nd-d2">
+                        <div class="nd-service-img-wrap">
+                            <img src="images/background/Office.jpg" alt="Corporate Office Interior Design"
+                                loading="lazy" decoding="async">
+                            <div class="nd-service-overlay"></div>
+                        </div>
+                        <div class="nd-service-info">
+                            <span class="nd-service-num">02</span>
+                            <h3>Corporate &amp; Office</h3>
+                            <p class="nd-service-desc">Spaces that optimise productivity and employee well-being through
+                                ergonomic layouts and a polished professional atmosphere.</p>
+                            <a href="corporate-office-project.html" class="nd-btn-link" style="margin-top:14px">
+                                View Projects <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="nd-service-item nd-reveal nd-d3">
+                        <div class="nd-service-img-wrap">
+                            <img src="images/background/Hospitality.jpg" alt="Hospitality and Retail Interior Design"
+                                loading="lazy" decoding="async">
+                            <div class="nd-service-overlay"></div>
+                        </div>
+                        <div class="nd-service-info">
+                            <span class="nd-service-num">03</span>
+                            <h3>Hospitality &amp; Retail</h3>
+                            <p class="nd-service-desc">Enhancing customer experience and brand identity in hospitality,
+                                retail, and healthcare spaces — where function meets visual impact.</p>
+                            <a href="restaurent-cafe-project.html" class="nd-btn-link" style="margin-top:14px">
+                                View Projects <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ OUR PROCESS ════════════════════════════════════════ -->
+    <section id="nd-process" class="nd-section-pad" aria-labelledby="process-heading">
+        <div class="nd-container">
+            <div class="nd-section-header centered nd-reveal">
+                <span class="nd-label">How We Work</span>
+                <h2 id="process-heading">Our <em>Process</em></h2>
+                <div class="nd-divider centered"></div>
+                <p>A transparent, collaborative journey from first conversation to final reveal — always on time, always
+                    on vision.</p>
+            </div>
+
+            <div class="nd-process-grid">
+                <div class="nd-process-step nd-reveal nd-d1">
+                    <span class="nd-step-num">01</span>
+                    <div class="nd-step-icon" aria-hidden="true"><i class="fa-regular fa-comments"></i></div>
+                    <h3>Consult &amp; Plan</h3>
+                    <p>We begin with an in-depth discovery meeting — understanding your needs, preferences, budget, and
+                        timeline. Then we visit the space and formalise a project agreement.</p>
+                </div>
+
+                <div class="nd-process-step nd-reveal nd-d2">
+                    <span class="nd-step-num">02</span>
+                    <div class="nd-step-icon" aria-hidden="true"><i class="fa-regular fa-lightbulb"></i></div>
+                    <h3>Concept &amp; Design</h3>
+                    <p>Mood boards, spatial sketches, material palettes, and detailed 3D renderings — we refine every
+                        idea through collaborative feedback until the vision is perfect.</p>
+                </div>
+
+                <div class="nd-process-step nd-reveal nd-d3">
+                    <span class="nd-step-num">03</span>
+                    <div class="nd-step-icon" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></div>
+                    <h3>Execute &amp; Coordinate</h3>
+                    <p>We manage contractors, suppliers, and timelines — supervising every stage of construction and
+                        installation to ensure design precision throughout.</p>
+                </div>
+
+                <div class="nd-process-step nd-reveal nd-d4">
+                    <span class="nd-step-num">04</span>
+                    <div class="nd-step-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></div>
+                    <h3>Install &amp; Finalise</h3>
+                    <p>Furniture, fixtures, and accessories placed with care. A final walkthrough with you ensures every
+                        detail meets the highest standard before handover.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ PROJECTS ════════════════════════════════════════════ -->
+    <section id="nd-projects" class="nd-section-pad" aria-labelledby="projects-heading">
+        <div class="nd-container">
+            <div class="nd-projects-header">
+                <div class="nd-reveal-left">
+                    <span class="nd-label">Our Work</span>
+                    <h2 id="projects-heading">Selected <em>Projects</em></h2>
+                </div>
+                <a href="residential-project.html" class="nd-btn-link nd-reveal-right">
+                    View All Projects &nbsp;<i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="nd-projects-grid">
+                <a href="residential-project.html" class="nd-proj-card" id="proj-residential"
+                    aria-label="Residential Projects">
+                    <img src="images/project/Residential.jpg" alt="Residential Interior Projects" loading="lazy"
+                        decoding="async">
+                    <div class="nd-proj-overlay"></div>
+                    <div class="nd-proj-info">
+                        <p class="nd-proj-cat">Residential</p>
+                        <h3>Homes &amp; Apartments</h3>
+                    </div>
+                    <div class="nd-proj-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+                </a>
+
+                <a href="corporate-office-project.html" class="nd-proj-card" id="proj-corporate"
+                    aria-label="Corporate Office Projects">
+                    <img src="images/project/Office.jpg" alt="Corporate Office Interior Projects" loading="lazy"
+                        decoding="async">
+                    <div class="nd-proj-overlay"></div>
+                    <div class="nd-proj-info">
+                        <p class="nd-proj-cat">Corporate</p>
+                        <h3>Offices &amp; Workplaces</h3>
+                    </div>
+                    <div class="nd-proj-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+                </a>
+
+                <a href="retails-healthcare-project.html" class="nd-proj-card" id="proj-retail"
+                    aria-label="Retail & Healthcare Projects">
+                    <img src="images/project/Retalis-Healthcare.jpg" alt="Retail and Healthcare Interior Projects"
+                        loading="lazy" decoding="async">
+                    <div class="nd-proj-overlay"></div>
+                    <div class="nd-proj-info">
+                        <p class="nd-proj-cat">Retail &amp; Healthcare</p>
+                        <h3>Stores &amp; Clinics</h3>
+                    </div>
+                    <div class="nd-proj-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+                </a>
+
+                <a href="restaurent-cafe-project.html" class="nd-proj-card" id="proj-restaurant"
+                    aria-label="Restaurant & Cafe Projects">
+                    <img src="images/project/Restaurent-Cafe.jpg" alt="Restaurant and Cafe Interior Projects"
+                        loading="lazy" decoding="async">
+                    <div class="nd-proj-overlay"></div>
+                    <div class="nd-proj-info">
+                        <p class="nd-proj-cat">Restaurant &amp; Cafe</p>
+                        <h3>Dining Experiences</h3>
+                    </div>
+                    <div class="nd-proj-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+                </a>
+
+                <a href="3d-work.html" class="nd-proj-card" id="proj-3d" aria-label="3D Work Projects">
+                    <img src="images/project/3D-Work.jpg" alt="3D Design Visualization Work" loading="lazy"
+                        decoding="async">
+                    <div class="nd-proj-overlay"></div>
+                    <div class="nd-proj-info">
+                        <p class="nd-proj-cat">3D Visualisation</p>
+                        <h3>Renderings &amp; Concepts</h3>
+                    </div>
+                    <div class="nd-proj-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CLIENTS ════════════════════════════════════════════ -->
+    <section id="nd-clients" class="nd-section-pad" aria-labelledby="clients-heading">
+        <div class="nd-container">
+            <div class="nd-section-header centered nd-reveal">
+                <span class="nd-label">Trusted By</span>
+                <h2 id="clients-heading">Our <em>Clients</em></h2>
+                <div class="nd-divider centered"></div>
+                <p>From global corporations to beloved local businesses, we are proud to have designed for India's
+                    finest.</p>
+            </div>
+        </div>
+
+        <div class="nd-ticker-wrap">
+            <div class="nd-ticker" aria-hidden="true">
+                <div class="nd-client-logo">
+                    <img src="images/company logo/tcs.png" alt="Tata TCS" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/infosys.png" alt="Infosys" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/Tata Motors.png" alt="Tata Motors" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/mahindra.png" alt="Mahindra" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/godrej.png" alt="Godrej" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/wipro.png" alt="Wipro" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/LIC.png" alt="LIC" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/Saraswat Bank.png" alt="Saraswat Bank" loading="lazy"
+                        decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/Title Waves.png" alt="Title Waves" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/CBRE.png" alt="CBRE" loading="lazy" decoding="async">
+                </div>
+                <!-- Duplicated for seamless infinite scroll (JS also clones) -->
+                <div class="nd-client-logo">
+                    <img src="images/company logo/tcs.png" alt="Tata TCS" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/infosys.png" alt="Infosys" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/Tata Motors.png" alt="Tata Motors" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/mahindra.png" alt="Mahindra" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/godrej.png" alt="Godrej" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/wipro.png" alt="Wipro" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/LIC.png" alt="LIC" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/Saraswat Bank.png" alt="Saraswat Bank" loading="lazy"
+                        decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/Title Waves.png" alt="Title Waves" loading="lazy" decoding="async">
+                </div>
+                <div class="nd-client-logo">
+                    <img src="images/company logo/CBRE.png" alt="CBRE" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ ABOUT / PROFILE ════════════════════════════════════ -->
+    <section id="nd-profile" class="nd-section-pad" aria-labelledby="profile-heading">
+        <div class="nd-container">
+            <div class="nd-profile-grid">
+
+                <!-- Profile Image -->
+                <div class="nd-profile-img-wrap nd-reveal-left">
+                    <img class="nd-profile-img" src="images/Interior Designer.webp"
+                        alt="Sagar Sarvankar – Founder of Bee Hive Design Studio" loading="lazy" decoding="async">
+                    <div class="nd-profile-caption">
+                        <h4>Sagar Sarvankar</h4>
+                        <span>Founder &amp; Principal Designer</span>
+                    </div>
+                </div>
+
+                <!-- Profile Content -->
+                <div class="nd-profile-content nd-reveal-right">
+                    <span class="nd-label">About Us</span>
+                    <span class="nd-profile-accent"></span>
+                    <h2 id="profile-heading">Interior Designer<br><em>Planner. Consultant.</em></h2>
+
+                    <p>At Bee Hive Design Studio, we believe that interior design is a reflection of how you live and
+                        what you love. Our approach focuses on capturing the essence of our clients through thoughtful
+                        use of light, colour, shape, and texture — setting the perfect stage for their lives to unfold
+                        seamlessly.</p>
+
+                    <p>Founded by Sagar Sarvankar, a passionate interior designer with a strong background in the
+                        architectural product industry, Bee Hive Design Studio combines technical expertise with
+                        creative vision. Sagar's Interior Designing Diploma from L.S. Raheja College in Mumbai laid the
+                        foundation for his success.</p>
+
+                    <p>Before establishing the studio, Sagar contributed to prestigious projects for D B Realty, The
+                        Leela, The Lalit, ITC Grand Maratha, and high-profile individuals including Farhan Akhtar and
+                        Namrata Shirodkar.</p>
+
+                    <div class="nd-profile-stats">
+                        <div class="nd-profile-stat">
+                            <h4>15+</h4>
+                            <p>Years experience</p>
+                        </div>
+                        <div class="nd-profile-stat">
+                            <h4>200+</h4>
+                            <p>Projects completed</p>
+                        </div>
+                        <div class="nd-profile-stat">
+                            <h4>5★</h4>
+                            <p>Client satisfaction</p>
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="nd-btn-gold" style="align-self:flex-start;margin-top:10px"
+                        id="profile-cta">Work With Us</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ TESTIMONIALS ════════════════════════════════════════ -->
+    <section id="nd-testimonials" class="nd-section-pad" aria-labelledby="testimonials-heading">
+        <div class="nd-testimonials-bg" style="background-image: url('images/background/section-review-bg.jpeg');"
+            aria-hidden="true"></div>
+
+        <div class="nd-container">
+            <div class="nd-section-header centered nd-reveal" style="margin-bottom:50px">
+                <span class="nd-label">Kind Words</span>
+                <h2 id="testimonials-heading">Client <em>Reviews</em></h2>
+                <div class="nd-divider centered"></div>
+            </div>
+
+            <div class="nd-testimonial-slider">
+                <div class="nd-testimonial-slide active">
+                    <span class="nd-quote-mark">"</span>
+                    <p class="nd-testimonial-text">Creatively crafted designs to match the aura and demanding taste of
+                        clients, accompanied with in-depth supervision to maintain the precision and quality of the
+                        masterpiece created by them. Got my office completely renovated by Bee Hive Design Studio at
+                        Goregaon — they have done wonders. Keep the great work rocking.</p>
+                    <div class="nd-testimonial-author">
+                        <strong>Mr. Vikas Pandey</strong>
+                        <span>Corporate Client, Mumbai</span>
+                    </div>
+                </div>
+
+                <div class="nd-testimonial-slide">
+                    <span class="nd-quote-mark">"</span>
+                    <p class="nd-testimonial-text">BEE HIVE DESIGN STUDIO helped us design our kitchen, and we spend
+                        more time there than any room in the house! Not only does it look beautiful, but it's a
+                        comfortable space for our family and our guests. It has inspired us to redo other rooms — we'll
+                        definitely be calling this great company again.</p>
+                    <div class="nd-testimonial-author">
+                        <strong>Mr. Nitin Sawant</strong>
+                        <span>Residential Client, Mumbai</span>
+                    </div>
+                </div>
+
+                <div class="nd-testimonial-controls">
+                    <button class="nd-testimonial-btn prev" aria-label="Previous review"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <div class="nd-testimonial-dots">
+                        <div class="nd-testimonial-dot active" aria-label="Review 1"></div>
+                        <div class="nd-testimonial-dot" aria-label="Review 2"></div>
+                    </div>
+                    <button class="nd-testimonial-btn next" aria-label="Next review"><i
+                            class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CTA BAND ════════════════════════════════════════════ -->
+    <section id="nd-cta" aria-label="Call to action">
+        <div class="nd-container">
+            <div class="nd-cta-inner">
+                <div class="nd-cta-text">
+                    <h2>Ready to Transform Your Space?</h2>
+                    <p>Fill in our renovation form and we'll get back to you within 24 hours.</p>
+                </div>
+                <a href="renovation-form.html" class="nd-cta-btn" id="cta-renovation-link">
+                    Start Your Project &nbsp;<i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══════════════════════════════════════════════ -->
+    <footer id="nd-footer">
+        <div class="nd-container">
+            <div class="nd-footer-body">
+
+                <!-- Brand -->
+                <div class="nd-footer-brand">
+                    <img src="images/BEEHIVE PNG.png" alt="Bee Hive Design Studio" loading="lazy" decoding="async">
+                    <p>We believe that interior design begins by thinking about how you live and what you love — every
+                        space a canvas for your life.</p>
+                    <div class="nd-social-links">
+                        <a href="https://www.facebook.com/beehivedesignstudio/?locale=en_GB" target="_blank"
+                            rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://x.com/BeehiveDesignST" target="_blank" rel="noopener"
+                            aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://www.instagram.com/beehivedesignstudio?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                            target="_blank" rel="noopener" aria-label="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Studio Links -->
+                <div class="nd-footer-col">
+                    <h4>Studio</h4>
+                    <ul>
+                        <li><a href="#nd-services">Services</a></li>
+                        <li><a href="#nd-process">Our Process</a></li>
+                        <li><a href="#nd-profile">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="renovation-form.html">Get a Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Projects Links -->
+                <div class="nd-footer-col">
+                    <h4>Projects</h4>
+                    <ul>
+                        <li><a href="residential-project.html">Residential</a></li>
+                        <li><a href="corporate-office-project.html">Corporate &amp; Office</a></li>
+                        <li><a href="retails-healthcare-project.html">Retail &amp; Healthcare</a></li>
+                        <li><a href="restaurent-cafe-project.html">Restaurant &amp; Cafe</a></li>
+                        <li><a href="3d-work.html">3D Work</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="nd-footer-col">
+                    <h4>Get in Touch</h4>
+                    <div class="nd-footer-contact-item">
+                        <span class="label">Address</span>
+                        <p>Shop-04, Divya Stuti, A Wing, Gen A.K. Vaidya Marg, Gokuldham, Goregaon East, Mumbai 400063
+                        </p>
+                    </div>
+                    <div class="nd-footer-contact-item">
+                        <span class="label">Phone</span>
+                        <a href="tel:02249691149">022 4969 1149</a>
+                    </div>
+                    <div class="nd-footer-contact-item">
+                        <span class="label">Email</span>
+                        <a href="mailto:info@bhivedesignstudio.com">info@bhivedesignstudio.com</a>
+                    </div>
+                    <div class="nd-footer-contact-item">
+                        <span class="label">Web</span>
+                        <a href="https://www.bhivedesignstudio.com" target="_blank"
+                            rel="noopener">www.bhivedesignstudio.com</a>
                     </div>
                 </div>
             </div>
-        </header>
-        <!-- header close -->
 
-        <!-- content begin -->
-        <div id="content" class="no-bottom no-top">
-            <!-- revolution slider begin -->
-            <section id="section-slider" class="fullwidthbanner-container" aria-label="section-slider">
-                <div id="revolution-slider">
-                    <ul>
-                        <li data-transition="fade" data-slotamount="10" data-masterspeed="200" data-thumb="">
-                            <!--  BACKGROUND IMAGE -->
-                            <img src="/images/slider/slider-1.jpg" alt="" />
-                            <div class="tp-caption big-white sft" data-x="0" data-y="150" data-speed="800"
-                                data-start="400" data-easing="easeInOutExpo" data-endspeed="450">
-                                Our Expertise For
-                            </div>
-                            <div class="tp-caption ultra-big-white customin customout start" data-x="0" data-y="center"
-                                data-customin="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:2;scaleY:2;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
-                                data-customout="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:0.85;scaleY:0.85;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
-                                data-speed="800" data-start="400" data-easing="easeInOutExpo" data-endspeed="400">
-                                Interior Design
-                            </div>
-                        </li>
-
-                        <li data-transition="fade" data-slotamount="10" data-masterspeed="200" data-thumb="">
-                            <!--  BACKGROUND IMAGE -->
-                            <img src="/images/slider/slider-2.jpg" alt="" />
-                            <div class="tp-caption big-white sft" data-x="0" data-y="160" data-speed="800"
-                                data-start="400" data-easing="easeInOutExpo" data-endspeed="450">
-                                Featured Project
-                            </div>
-                            <div class="tp-caption ultra-big-white customin customout start" data-x="0" data-y="center"
-                                data-customin="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:2;scaleY:2;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
-                                data-customout="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:0.85;scaleY:0.85;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
-                                data-speed="800" data-start="400" data-easing="easeInOutExpo" data-endspeed="400">
-                                Green Interior
-                            </div>
-                        </li>
-
-                        <li data-transition="fade" data-slotamount="10" data-masterspeed="200" data-thumb="">
-                            <!--  BACKGROUND IMAGE -->
-                            <img src="images/slider/slider-3.jpg"
-                                alt="" />
-                            <div class="tp-caption big-white sft" data-x="0" data-y="160" data-speed="800"
-                                data-start="400" data-easing="easeInOutExpo" data-endspeed="450">
-                                Interior Remodeling To Makes
-                            </div>
-                            <div class="tp-caption ultra-big-white customin customout start" data-x="0" data-y="center"
-                                data-customin="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:2;scaleY:2;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
-                                data-customout="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:0.85;scaleY:0.85;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
-                                data-speed="800" data-start="400" data-easing="easeInOutExpo" data-endspeed="400">
-                                Your Life Easier
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <!-- revolution slider close -->
-
-            <!-- section begin -->
-            <section id="section-service" style="background-size: cover;">
-                <div class="container" style="background-size: cover;">
-                    <div class="row" style="background-size: cover;">
-                        <div class="col-md-6 offset-md-3 text-center wow fadeInUp animated" style="background-size: cover; visibility: visible; animation-name: fadeInUp;">
-                            <h1>What We Do</h1>
-                            <div class="separator" style="background-size: cover;"><span><i class="fa fa-circle"></i></span></div>
-                            <div class="spacer-single" style="background-size: cover;"></div>
-                        </div>
-
-                        <div class="wrapper">
-                            <div class="card wow fadeInLeft animated" data-wow-delay=".3s" style="background-size: cover; visibility: visible; animation-name: fadeInLeft;">
-                                <div class="poster">
-                                    <img src="/images/background/Residential.jpg" alt="Residential" loading="lazy" decoding="async">
-                                </div>
-                                <div class="details">
-                                    <h1><span class="id-color">Residential</span></h1>
-                                    <p class="desc">
-                                        Focuses on creating comfortable, personalized living spaces that reflect the client's lifestyle, blending functionality with aesthetic appeal.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="card wow fadeInUp animated" data-wow-delay=".3s" style="background-size: cover; visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
-                                <div class="poster">
-                                    <img src="/images/background/Office.jpg" alt="Office" loading="lazy" decoding="async">
-                                </div>
-                                <div class="details">
-                                    <h1><span class="id-color">Office</span></h1>
-                                    <p class="desc">
-                                        Aims to optimize productivity and employee well-being through efficient layouts, ergonomic furniture, and a professional atmosphere.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="card wow fadeInRight animated" data-wow-delay=".3s" style="background-size: cover; visibility: visible; animation-name: fadeInRight;">
-                                <div class="poster">
-                                    <img src="/images/background/Hospitality.jpg" alt="Hospitality" loading="lazy" decoding="async">
-                                </div>
-                                <div class="details">
-                                    <h1><span class="id-color">Hospitality</span></h1>
-                                    <p class="desc">
-                                        Enhances customer experience and brand identity in retail, hospitality, and other commercial spaces, combining functionality with impactful visual elements.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- section close -->
-
-            <!-- section begin -->
-            <section id="section-steps" class="jarallax text-light">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-md-6 offset-md-3 text-center wow fadeInUp">
-                            <h1>Our Process</h1>
-                            <div class="separator"><span><i class="fa fa-circle"></i></span></div>
-                            <div class="spacer-single"></div>
-                        </div>
-                        <div class="col-md-12">
-                            <div class="de_tab tab_steps">
-                                <ul class="de_nav">
-                                    <li class="active wow fadeInUp" data-wow-delay="0s"><span>Consult & Plan</span>
-                                        <div class="v-border"></div>
-                                    </li>
-                                    <li class="wow fadeInUp" data-wow-delay=".2s"><span>Concept & Design</span>
-                                        <div class="v-border"></div>
-                                    </li>
-                                    <li class="wow fadeInUp" data-wow-delay=".4s"><span>Execute & Coordinate</span>
-                                        <div class="v-border"></div>
-                                    </li>
-                                    <li class="wow fadeInUp" data-wow-delay=".6s"><span>Install & Finalize</span>
-                                        <div class="v-border"></div>
-                                    </li>
-                                </ul>
-
-                                <div class="de_tab_content">
-                                    <div id="tab1">
-                                        Meeting: Discuss the client's needs, preferences, budget, and timeline.
-                                        Site Assessment: Visit the space to understand its layout and limitations.
-                                        Agreement: Establish a formal contract outlining the project's scope, fees, and timeline.
-                                    </div>
-
-                                    <div id="tab2">
-                                        Conceptualization: Develop initial design concepts, including mood boards, sketches, and ideas.
-                                        Client Feedback: Present the concepts to the client, refine them based on feedback.
-                                        Design Development: Finalize detailed designs, including floor plans, material selection, and 3D renderings if needed.
-                                    </div>
-
-                                    <div id="tab3">
-                                        Project Management: Coordinate with contractors, suppliers, and other professionals to bring the design to life.
-                                        Supervision: Oversee the construction and installation process, ensuring everything aligns with the design.
-                                        Adjustments: Make any necessary tweaks during the execution phase to address unforeseen challenges.
-                                    </div>
-
-                                    <div id="tab4">
-                                        Installation: Complete the installation of furniture, fixtures, and accessories according to the design plan.
-                                        Final Touches: Style the space, add finishing details, and ensure everything is perfect.
-                                        Client Review: Conduct a final walkthrough with the client to ensure satisfaction, and address any last-minute concerns.
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- section close -->
-
-            <!-- section begin -->  
-            <section id="section-project" style="background-size: cover;">
-                <div class="container" style="background-size: cover;">
-                    <div class="row" style="background-size: cover;">
-                        <div class="col-md-6 offset-md-3 text-center wow fadeInUp animated"
-                            style="background-size: cover; visibility: visible; animation-name: fadeInUp;">
-                            <h1>Projects</h1>
-                            <div class="separator" style="background-size: cover;">
-                                <span><i class="fa fa-circle"></i></span>
-                            </div>
-                            <div class="spacer-single" style="background-size: cover;"></div>
-                        </div>
-
-                        <div class="project">
-                            <a href="residential-project.html">
-                                <div class="box box-1" style="--img: url(/images/project/Residential.jpg);"data-text="Residential"></div>
-                            </a>
-                            <a href="corporate-office-project.html">
-                                <div class="box box-2" style="--img: url(/images/project/Office.jpg);" data-text="Corporate-Office"></div>
-                            </a>
-                            
-                            <a href="retails-healthcare-project.html">
-                                <div class="box box-3" style="--img: url(/images/project/Retalis-Healthcare.jpg);" data-text="Retail & Health Care">
-                                </div>
-                            </a>
-                            
-                            <a href="restaurent-cafe-project.html">
-                                <div class="box box-4" style="--img: url(/images/project/Restaurent-Cafe.jpg);" data-text="Restaurant & Cafes"></div>
-                            </a>
-                
-                            <a href="3d-work.html">
-                                <div class="box box-5" style="--img: url(/images/project/3D-Work.jpg);" data-text="3D Work"></div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- section close -->
-
-            <!-- section begin -->
-            <section id="section-clints" style="background-size: cover;">
-                <div class="container" style="background-size: cover;">
-                    <div class="row" style="background-size: cover;">
-                        <div class="col-md-6 offset-md-3 text-center wow fadeInUp animated"
-                            style="background-size: cover; visibility: visible; animation-name: fadeInUp;">
-                            <h1>Our Clients</h1>
-                            <div class="separator" style="background-size: cover;"><span><i class="fa fa-circle"></i></span></div>
-                            <div class="spacer-single" style="background-size: cover;"></div>
-                        </div>
-                        <div class="slider">
-                            <div class="slider-items">
-                                <img src="/images/company logo/tcs.png" alt="Tata-TCS" loading="lazy" decoding="async">
-                                <img src="/images/company logo/infosys.png" alt="Infosys" loading="lazy" decoding="async">
-                                <img src="/images/company logo/Tata Motors.png" alt="Tata-Motors" loading="lazy" decoding="async">
-                                <img src="/images/company logo/mahindra.png" alt="Mahindra" loading="lazy" decoding="async">
-                                <img src="/images/company logo/godrej.png" alt="Godrej" loading="lazy" decoding="async">
-                                <img src="/images/company logo/wipro.png" alt="Wipro" loading="lazy" decoding="async">
-                                <img src="/images/company logo/LIC.png" alt="LIC" loading="lazy" decoding="async">
-                                <img src="/images/company logo/Saraswat Bank.png" alt="Saraswat-Bank" loading="lazy" decoding="async">
-                                <img src="/images/company logo/Title Waves.png" alt="Title Waves" loading="lazy" decoding="async">
-                                <img src="/images/company logo/CBRE.png" alt="CBRE" loading="lazy" decoding="async">
-                            </div>
-                        </div>
-                    </div>
-            </section>
-            <!-- section close -->
-
-            <!-- section begin -->
-            <section id="section-profile" data-scroll-index="1">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-md-6 offset-md-3 text-center wow fadeInUp animated" style="background-size: cover; visibility: visible; animation-name: fadeInUp;">
-                            <h1>About Us</h1>
-                            <div class="separator" style="background-size: cover;"><span><i class="fa fa-circle"></i></span></div>
-                            <div class="spacer-single" style="background-size: cover;"></div>
-                        </div>
-                        <div class="col-lg-5  wow fadeInLeft animated" data-wow-delay=".3s" style="background-size: cover; visibility: visible; animation-name: fadeInLeft;">
-                            <div class="hero-img mb-md50">
-                                <img src="/images/Interior Designer.webp" alt="Sagar-Sarvankar" loading="lazy" decoding="async">
-                                <h1 class="profile">Sagar Sarvankar</h1>
-                            </div>
-                        </div>
-                        <div class="col-lg-7 wow fadeInRight animated" data-wow-delay=".3s" style="background-size: cover; visibility: visible; animation-name: fadeInRight;">
-                            <div class="content">
-                                <h2 class="title title-left">INTERIOR DESIGNER | PLANNER | CONSULTANT</h2>
-                                <p>At Bee Hive Design Studio, we believe that interior design is a reflection of how you live and what you love. Our approach focuses on capturing the essence of our clients through thoughtful use of light, color, shape, and texture, setting the perfect stage for their lives to unfold seamlessly. We prioritize direct communication, transparency, and a deep understanding of our clients' needs.</p>
-                                <p>Founded by Sagar Sarvankar, a passionate interior designer with a strong background in the architectural product industry, Bee Hive Design Studio combines technical expertise with creative vision. Sagar's early career in client management, production, and installation, along with his Interior Designing Diploma from L.S. Raheja College in Mumbai, laid the foundation for his success.</p>
-                                <p>Before establishing Bee Hive Design Studio, Sagar contributed to numerous prestigious projects, including residential and commercial spaces for renowned clients such as D B Realty, The Leela, The Lalit, ITC Grand Maratha, and high-profile individuals like Farhan Akhtar and Namrata Shirodkar. His diverse experience in windows, glass facades, architectural hardware, and railings allows him to seamlessly blend design and execution.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- section close -->
-
-            <!-- section begin -->
-            <section id="section-testimonial" class="jarallax text-light">
-            	<div class="de-gradient-edge-top"></div>
-            	<img src="images/background/section-review-bg.jpeg" class="jarallax-img" alt="" loading="lazy" decoding="async">
-                <div class="container z-index1000">
-                    <div class="row">
-                        <div class="col-lg-8 offset-lg-2">
-                            <div id="testimonial-carousel-single" class="owl-carousel owl-theme wow fadeInUp">
-                                <blockquote class="testimonial-big text-white">
-                                    <span class="title">Creatively crafted designs to match the aura and demanding taste of clients accompanied with in depth supervision to maintain the precision and toughness of the masterpiece created by them. Got my office completely renovated by Bee Hive Design Studio at Goregaon and believe me they have done wonders. Best of luck guys, Keep the great work rocking.</span>
-									<span class="name">Mr. Vikas Pandey, Customer</span>
-								</blockquote>
-								
-								<blockquote class="testimonial-big text-white">
-									<span class="title">BEE HIVE DESIGN STUDIO helped us to design our kitchen, and  we spend more time there than any room in the house! Not only does it look beautiful, but it's a comfortable space for our family  and our guests. It's inspired us to redo the other rooms in our  home, and we'll definitely be calling this great company again.</span>
-									<span class="name">Mr. Nitin Sawant, Customer</span>
-								</blockquote>
-							</div>
-                        </div>
-                    </div>            
-                </div>
-            </section>
-            <!-- section close -->
-
-            <!-- footer begin -->
-            <footer>
-                <div class="container">
-                    <div class="row">
-                        <div class="col-lg-3">
-                            <img src="images/BEEHIVE PNG.png" class="logo-small" alt="Bee Hive Design Studio" width="225" height="225" loading="lazy" decoding="async">
-                        </div>
-
-                        <div class="col-lg-3">
-                            <div class="widget widget_recent_post">
-                                <h3>We Think</h3>
-                                <span>
-                                    We at BEE HIVE DESIGN STUDIO believe that interior design begins by thinking about how you live and what you love.
-                                </span>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-3" style="background-size: cover;">
-                            <div class="widget widget_recent_post" style="background-size: cover;">
-                                <h3>Weekly Timing</h3>
-                                <ul>
-                                    <li>Monday : 10:00 - 6:00</li>
-                                    <li>Tuesday : 10:00 - 6:00</li>
-                                    <li>Wednesday : 10:00 - 6:00</li>
-                                    <li>Thursday : 10:00 - 6:00</li>
-                                    <li>Friday : 10:00 - 6:00</li>
-                                    <li>Saturday : 10:00 - 6:00</li>
-                                    <li>Sunday : <span class="id-color">Close</span></li>
-                                </ul>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-3">
-                            <h3>Contact Us</h3>
-                            <div class="widget widget-address">
-                                <address>
-                                    <span><strong>Address:</strong>Shop-04, Divya Stuti, A Wing, Gen A.K. Vaidya Marg, Gokuldham, Goregaon East, Mumbai 400063</span>
-                                    <span><strong>Phone:</strong>022 4969 1149</span>
-                                    <span><strong>Email:</strong><a href="mailto:info@bhivedesignstudio.com">info@bhivedesignstudio.com</a></span>
-                                    <span><strong>Web:</strong><a href="https://www.bhivedesignstudio.com">www.bhivedesignstudio.com</a></span>
-                                </address>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="subfooter">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-md-6"> 
-                                &copy; 2026 <span class="id-color">BEE</span> HIVE DESIGN STUDIO
-                            </div>
-                            <div class="col-md-6 text-right">
-                                <div class="social-icons">
-                                    <a href="https://www.facebook.com/beehivedesignstudio/?locale=en_GB"><i class="fa-brands fa-facebook-f"></i></a>
-                                    <a href="https://x.com/BeehiveDesignST"><i class="fa-brands fa-x-twitter"></i></a>
-                                    <a href="https://www.instagram.com/beehivedesignstudio?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fa-brands fa-instagram"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <a href="#" id="back-to-top"></a>
-            </footer>
-            <!-- footer close -->
+            <div class="nd-footer-bottom">
+                <p>© 2026 <span>BEE</span>HIVE DESIGN STUDIO. All rights reserved.</p>
+                <a href="https://www.bhivedesignstudio.com" target="_blank" rel="noopener">www.bhivedesignstudio.com</a>
+            </div>
         </div>
-        <div id="purchase-now" style="background-size: cover;">
-            <a href="contact.html"><i class="fa-solid fa-phone"></i></a>
-        </div>
+    </footer>
+
+    <!-- ══ FLOATING BUTTONS ════════════════════════════════════ -->
+    <div id="nd-float-contact">
+        <a href="contact.html" aria-label="Call us"><i class="fa-solid fa-phone"></i></a>
     </div>
-    
-    <!-- Javascript Files -->
-    <script src="js/plugins.js"></script>
-    <script src="js/designesia.js"></script>
+    <button id="nd-back-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
 
-    <!-- SLIDER REVOLUTION SCRIPTS  -->
-    <script src="rs-plugin/js/jquery.themepunch.plugins.min.js"></script>
-    <script src="rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+    <!-- ══ JAVASCRIPT ══════════════════════════════════════════ -->
+    <script src="js/new-design.js"></script>
 
-    <!-- COOKIES PLUGIN  -->
-    <script>
-        $(document).ready(function () {
-            $.cookit({
-                backgroundColor: '#1c1c1c',
-                messageColor: '#fff',
-                linkColor: '#fad04c',
-                buttonColor: '#fad04c',
-                messageText: "This website uses <b>cookies</b> to ensure you get the best experience on our website.",
-                linkText: "Learn more",
-                linkUrl: "index.html",
-                buttonText: "I accept",
-            });
-        });
-    </script>
-
-    <script>
-        // revolution slider
-        (function ($) { })(jQuery);
-        var revapi;
-        revapi = jQuery('#revolution-slider').revolution({
-            delay: 5000,
-            startwidth: 1120,
-            startheight: 500,
-            hideThumbs: 10,
-            fullWidth: "on",
-            fullScreen: "on",
-            fullScreenOffsetContainer: "",
-            touchenabled: "on",
-            navigationType: "none",
-            dottedOverlay: ""
-        });
-    </script>
-    <script type="text/javascript">
-        jQuery(document).ready(function () {
-            'use strict';
-            jQuery("#logo-carousel-66a74617b977a").owlCarousel({
-                items: 6,
-                itemsDesktop: [1199, 4],
-                itemsDesktopSmall: [979, 3],
-                itemsTablet: [768, 3],
-                itemsTabletSmall: [767, 2],
-                itemsMobile: [479, 1],
-                navigation: false,
-                pagination: false,
-                autoPlay: true
-            });
-            // --------------------------------------------------	
-            //  logo carousel hover
-            jQuery("#logo-carousel-66a74617b977a img").on("mouseenter", function () {
-                jQuery(this).fadeTo(150, .5);
-            }).on("mouseleave", function () {
-                jQuery(this).fadeTo(150, 1);
-            })
-        });
-    </script>
-    <script>
-        window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-    </script>
+    <!-- Vercel Speed Insights -->
+    <script>window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };</script>
     <script defer src="/_vercel/speed-insights/script.js"></script>
+
 </body>
+
 </html>
