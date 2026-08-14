@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://beehivedesignstudio-groot.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-  <a href="https://github.com/Groot0204/Bee-Hive-Design-Studio"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" /></a>
+  <a href="https://github.com/Groot0204/beehivedesignstudio"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" /></a>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -138,7 +138,7 @@ To run and preview the website locally without any build step:
 ### Option 1: Python HTTP Server (Built-in)
 ```bash
 # Clone the repository
-git clone https://github.com/Groot0204/Interior-Designer-Portfolio.git
+git clone https://github.com/Groot0204/beehivedesignstudio.git
 
 # Navigate into the project directory
 cd Interior-Designer-Portfolio
@@ -173,7 +173,7 @@ The project is pre-configured for instant static hosting on **Vercel**:
 3. Keep default settings (`Build Command: empty`, `Output Directory: ./`).
 4. Click **Deploy**.
 
-Production URL: **[interior-designer-portfolio-groot.vercel.app](https://interior-designer-portfolio-groot.vercel.app)**
+Production URL: **[beehivedesignstudio-groot.vercel.app](https://beehivedesignstudio-groot.vercel.app/)**
 
 ---
 
@@ -183,7 +183,7 @@ Designed and developed for **Bee Hive Design Studio**.
 
 - **Developer**: Rupesh — *Web & Python Developer*
 - **GitHub**: [@Groot0204](https://github.com/Groot0204)
-- **Portfolio Live Site**: [interior-designer-portfolio-groot.vercel.app](https://interior-designer-portfolio-groot.vercel.app)
+- **Portfolio Live Site**: [beehivedesignstudio-groot.vercel.app](https://beehivedesignstudio-groot.vercel.app)
 
 ---
 
