@@ -156,8 +156,16 @@
                     <textarea id="contact-message" name="message" rows="5" placeholder="Tell us about your project, space, or any questions you have…" required></textarea>
                 </div>
 
-                <!-- reCAPTCHA -->
-                <div class="g-recaptcha" data-sitekey="6LdJTjouAAAAAKdl3Ir_XYMKGMEVLm6nLcaa61l_"></div>
+                <!-- reCAPTCHA Themed Wrapper -->
+                <div class="nd-recaptcha-wrapper">
+                    <div class="nd-recaptcha-label">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Security Verification</span>
+                    </div>
+                    <div class="nd-recaptcha-box">
+                        <div class="g-recaptcha" data-theme="dark" data-sitekey="6LdJTjouAAAAAKdl3Ir_XYMKGMEVLm6nLcaa61l_"></div>
+                    </div>
+                </div>
 
                 <div>
                     <button type="submit" id="contact-submit" class="nd-btn-gold">

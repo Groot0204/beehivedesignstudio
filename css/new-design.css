@@ -1438,6 +1438,56 @@ p { font-family: var(--font-sans); font-weight: 300; color: var(--muted); line-h
 .nd-form-msg.success { background: rgba(200,169,110,0.1); border: 1px solid rgba(200,169,110,0.3); color: var(--gold); }
 .nd-form-msg.error   { background: rgba(200,60,60,0.1);   border: 1px solid rgba(200,60,60,0.3);   color: #e07070; }
 
+/* reCAPTCHA Themed Wrapper */
+.nd-recaptcha-wrapper {
+  background: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  padding: 16px 20px;
+  border-radius: 4px;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.nd-recaptcha-wrapper:hover,
+.nd-recaptcha-wrapper:focus-within {
+  border-color: var(--gold);
+  box-shadow: 0 4px 20px rgba(200, 169, 110, 0.12);
+}
+
+.nd-recaptcha-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-family: var(--font-sans);
+  font-weight: 500;
+}
+
+.nd-recaptcha-label i {
+  font-size: 0.85rem;
+}
+
+.nd-recaptcha-box {
+  display: flex;
+  justify-content: flex-start;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+@media (max-width: 360px) {
+  .nd-recaptcha-box .g-recaptcha {
+    transform: scale(0.85);
+    transform-origin: 0 0;
+  }
+}
+
 /* Map */
 .nd-map-wrap { height: 400px; overflow: hidden; }
 .nd-map-wrap iframe {
