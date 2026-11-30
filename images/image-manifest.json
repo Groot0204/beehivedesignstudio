@@ -1,0 +1,1192 @@
+{
+  "images/slider/slider-1.jpg": {
+    "width": 1376,
+    "height": 768,
+    "aspect_ratio": 1.792,
+    "webp": "images/slider/slider-1.webp",
+    "avif": "images/slider/slider-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoUAAsAPzmEuVOvKKWisAgB4CcJQBdgAuR1x0P0qKugAADyTEBsASWxNLa5/c5VaB/QaQ8VACKTcCFUUxtPitG5e5Mbqueo2AHNbw8cHoIAAA=="
+  },
+  "images/slider/slider-2.jpg": {
+    "width": 1376,
+    "height": 768,
+    "aspect_ratio": 1.792,
+    "webp": "images/slider/slider-2.webp",
+    "avif": "images/slider/slider-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoUAAsAPzmGuVOvKSWisAgB4CcJZACdMoGv/gIPTuwpGWpXQAD+EH4ZU85u5gN2hE15inRaaLeDUa6iMqJEHVQNSS3mHjkadSrsYY88gByOOPbAAAA="
+  },
+  "images/slider/slider-3.jpg": {
+    "width": 1376,
+    "height": 768,
+    "aspect_ratio": 1.792,
+    "webp": "images/slider/slider-3.webp",
+    "avif": "images/slider/slider-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABwAwCdASoUAAsAPzmGuVOvKSWisAgB4CcJQBWAAnzQ/cPPpwAA/uQf+cvFCeKROYaPLUklysVpPjwP9+OfIFb8hoLhD8RFwoRWBjlm3BggAA=="
+  },
+  "images/background/Hospitality.jpg": {
+    "width": 1200,
+    "height": 896,
+    "aspect_ratio": 1.339,
+    "webp": "images/background/Hospitality.webp",
+    "avif": "images/background/Hospitality.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoUAA4APzmGuVOvKSWisAgB4CcJQBOgBDwJmEPlq73BSp8AAP7aYdLp3RyJj2OpJQ7LIHkMrEtm2ndVH/VBj6aAt6HhcCGXw8SG91nOFrHNR0CYAAA="
+  },
+  "images/background/Office.jpg": {
+    "width": 1200,
+    "height": 896,
+    "aspect_ratio": 1.339,
+    "webp": "images/background/Office.webp",
+    "avif": "images/background/Office.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoUAA4APzmGuVOvKSWisAgB4CcJYwDA7f/gN596vdQyscbpcAD+Mpn6sQE7pzxLDip9sUf9KgvMDN5p/SsSlWFgBcF/alykirin35lQdVsrE8efsZdDq+gyY6S6HqjWEDVdhNf9EAA="
+  },
+  "images/background/Residential.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/background/Residential.webp",
+    "avif": "images/background/Residential.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoUAA8APzmEuVOvKKWisAgB4CcJQBOgAhiMCvLyB75SkMAA/Ix8wKPMTiaUV1OXRVLNvmCHbG6oipAFj6j1Wz0NJPI0S6ilbyJb4lHB8d4kUrfVeh96VwNjboUgStgDUYCAJgAA"
+  },
+  "images/background/our-process-bg.jpeg": {
+    "width": 5332,
+    "height": 3146,
+    "aspect_ratio": 1.695,
+    "webp": "images/background/our-process-bg.webp",
+    "avif": "images/background/our-process-bg.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACQAwCdASoUAAsAPzmGuVOvKSWisAgB4CcJaQAAUrP5UtdeQhIAAP7bwXT73m+j8u2nieR2x72bAAAA"
+  },
+  "images/background/section-review-bg.jpeg": {
+    "width": 4500,
+    "height": 3000,
+    "aspect_ratio": 1.5,
+    "webp": "images/background/section-review-bg.webp",
+    "avif": "images/background/section-review-bg.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAwCdASoUAA0APzmGulOvKSWisAgB4CcJaQAAUrQmOyh4NYuxAAD+0DrrJ0q7EJmCKZAeGBZ7cUDa6g7YAA=="
+  },
+  "images/background/subheader-contact.jpg": {
+    "width": 1500,
+    "height": 391,
+    "aspect_ratio": 3.836,
+    "webp": "images/background/subheader-contact.webp",
+    "avif": "images/background/subheader-contact.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAgCdASoUAAUAPzmGu1QvKSYjMAgB4CcJaQAAelW4AAD+7eE/wWOrPrpecmSWAAAAAA=="
+  },
+  "images/project/3D-Work.jpg": {
+    "width": 1200,
+    "height": 896,
+    "aspect_ratio": 1.339,
+    "webp": "images/project/3D-Work.webp",
+    "avif": "images/project/3D-Work.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoUAA4APzmGuVOvKSWisAgB4CcJZQAASlwiaJyESSLIOgD+g6LyAgvTkSBzIhd8DiZQ4/Lq77t8q/PL+2RxYthKNAAAAA=="
+  },
+  "images/project/Office.jpg": {
+    "width": 1200,
+    "height": 896,
+    "aspect_ratio": 1.339,
+    "webp": "images/project/Office.webp",
+    "avif": "images/project/Office.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoUAA4APzmGuVOvKSWisAgB4CcJYwDA7f/gN596vdQyscbpcAD+Mpn6sQE7pzxLDip9sUf9KgvMDN5p/SsSlWFgBcF/alykirin35lQdVsrE8efsZdDq+gyY6S6HqjWEDVdhNf9EAA="
+  },
+  "images/project/Residential.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/project/Residential.webp",
+    "avif": "images/project/Residential.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoUAA8APzmEuVOvKKWisAgB4CcJQBOgAhiMCvLyB75SkMAA/Ix8wKPMTiaUV1OXRVLNvmCHbG6oipAFj6j1Wz0NJPI0S6ilbyJb4lHB8d4kUrfVeh96VwNjboUgStgDUYCAJgAA"
+  },
+  "images/project/Restaurent-Cafe.jpg": {
+    "width": 1200,
+    "height": 896,
+    "aspect_ratio": 1.339,
+    "webp": "images/project/Restaurent-Cafe.webp",
+    "avif": "images/project/Restaurent-Cafe.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoUAA4APzmGuVOvKSWisAgB4CcJQBOgBDwJmEPlq73BSp8AAP7aYdLp3RyJj2OpJQ7LIHkMrEtm2ndVH/VBj6aAt6HhcCGXw8SG91nOFrHNR0CYAAA="
+  },
+  "images/project/Retalis-Healthcare.jpg": {
+    "width": 1200,
+    "height": 896,
+    "aspect_ratio": 1.339,
+    "webp": "images/project/Retalis-Healthcare.webp",
+    "avif": "images/project/Retalis-Healthcare.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoUAA4APzmGuVOvKSWisAgB4CcJZQC3uB51aoiWFYIHAAD+5CKFujtLJSZ2L8lDlh3vcdxWFM77W3FBlUE4/jSLUmmt2MyDC5RGEgAA"
+  },
+  "images/projects_lux/3d-residential/cover.jpg": {
+    "width": 1200,
+    "height": 796,
+    "aspect_ratio": 1.508,
+    "webp": "images/projects_lux/3d-residential/cover.webp",
+    "avif": "images/projects_lux/3d-residential/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoUAA0APzmEuVOvKKWisAgB4CcJaACdIMgDFwQTAWLeAAD94DcdERNHpPxM/tirk5RQkV4WHRhy0pF5WwtqR50Hq+zAUb23kB8ERVqvSVcZXgTW0I+8AAAA"
+  },
+  "images/projects_lux/3d-residential/img-1.jpg": {
+    "width": 1200,
+    "height": 796,
+    "aspect_ratio": 1.508,
+    "webp": "images/projects_lux/3d-residential/img-1.webp",
+    "avif": "images/projects_lux/3d-residential/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoUAA0APzmEuVOvKKWisAgB4CcJaACdIMgDFwQTAWLeAAD94DcdERNHpPxM/tirk5RQkV4WHRhy0pF5WwtqR50Hq+zAUb23kB8ERVqvSVcZXgTW0I+8AAAA"
+  },
+  "images/projects_lux/3d-residential/img-2.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/3d-residential/img-2.webp",
+    "avif": "images/projects_lux/3d-residential/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZQDDNCKlYpMrwheBjXsgAOHnMnBNhTDFiCqz07MX8cw+y1VvpU3CMOHMW9QMP8zo2ReVTjspZ588z1Kym3ICAAA="
+  },
+  "images/projects_lux/3d-residential/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/3d-residential/img-3.webp",
+    "avif": "images/projects_lux/3d-residential/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJYwC7ABwbi6gXxmXEqEAA9E8+YmDs2AWhJv5InfZ971CNjS1vZ8PlaAVR38PxqzQKtIBEIFt6N6ws6ugmGOt8JUAAAA=="
+  },
+  "images/projects_lux/3d-residential/img-4.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/3d-residential/img-4.webp",
+    "avif": "images/projects_lux/3d-residential/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYwDG9B3h+Adt2V2ZSwAA/NEiel73WlxgoLcqWl/pYrlmSNeBpcb8x0TZGkWg98IxQcm/5MQhTklxH5TM/bvK4NAAAA=="
+  },
+  "images/projects_lux/3d-residential/img-5.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/projects_lux/3d-residential/img-5.webp",
+    "avif": "images/projects_lux/3d-residential/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoUAA8APzmGuVOvKSWisAgB4CcJQBOgAhiJl+0RXa22AAD8jHzAo8xOJpRXU5dFUs2+YIdsbqiKkAWPqPVbPU9aqhEHRjGsfvmNfT4nv/yWkSfevZu2S7BEwEArCwHzPdgVwAAA"
+  },
+  "images/projects_lux/3d-residential/img-6.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/3d-residential/img-6.webp",
+    "avif": "images/projects_lux/3d-residential/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoUAA0APzmGulQvKSWjMAgB4CcJZwAAUrLbHs4N2uJQK/AAAPyCUvdd6UYt6x09zbzwCKifTcauLVK+0YfA9xBp/CwCkjez//BhYZ/qUWoWoxwA"
+  },
+  "images/projects_lux/abloy/cover.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/abloy/cover.webp",
+    "avif": "images/projects_lux/abloy/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZQCsAA2oq3dziiAYAP38g+Mti5mWj+KN5mZmuLrpbDgso+n1yPfxCCl9KmfNH/HVTXuS4nMubPNcYSSBS80lb9/gCNcqGmcn6IwA"
+  },
+  "images/projects_lux/abloy/img-1.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/abloy/img-1.webp",
+    "avif": "images/projects_lux/abloy/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZQCsAA2oq3dziiAYAP38g+Mti5mWj+KN5mZmuLrpbDgso+n1yPfxCCl9KmfNH/HVTXuS4nMubPNcYSSBS80lb9/gCNcqGmcn6IwA"
+  },
+  "images/projects_lux/abloy/img-2.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/abloy/img-2.webp",
+    "avif": "images/projects_lux/abloy/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwAAFOjn46LvcAAA/tmN3rlI6yq8ST6CIN2NVknNLuR4rEBl/0lYQGjRx0zUlCizHJKQ7Yl0KZQUAAA="
+  },
+  "images/projects_lux/abloy/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/abloy/img-3.webp",
+    "avif": "images/projects_lux/abloy/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZQCsAA2oq3dziiAYAP38g+Mti5mWj+KN5mZmuLrpbDgso+n1yPfxCCl9KmfNH/HVTXuS4nMubPNcYSSBS80lb9/gCNcqGmcn6IwA"
+  },
+  "images/projects_lux/abloy/img-4.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/abloy/img-4.webp",
+    "avif": "images/projects_lux/abloy/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJZwAAUcQog0+HOoHzYAD+VGYYfV5wPTieZ8yaR2Hh7y6sill8LJoMd00/OMHU6H5/bXWAAAA="
+  },
+  "images/projects_lux/abloy/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/abloy/img-5.webp",
+    "avif": "images/projects_lux/abloy/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZwAAYYv4Mg29hm5IJxAA+4dHleWt4L8OWKXICqAce6a6kslxNFRafsYELsElok88+RkGWIDTDlw8cnwzA1dmGZttpZgA"
+  },
+  "images/projects_lux/abloy/img-6.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/abloy/img-6.webp",
+    "avif": "images/projects_lux/abloy/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGulQvKSWjMAgB4CcJZwC+SB5R/JITGIUwAPvR1ySOD2YLanEYm4qy2GrXprF3DZri5MXBqv3d/Ik/02shhxDtNZqCUsAA"
+  },
+  "images/projects_lux/brakefree/cover.jpg": {
+    "width": 1200,
+    "height": 823,
+    "aspect_ratio": 1.458,
+    "webp": "images/projects_lux/brakefree/cover.webp",
+    "avif": "images/projects_lux/brakefree/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYwAAJTkni/euhe4AANz19t12F12uWcQvOMsm87C6UcgZvV1EwXH/0767WsEdtgOJotiVDC8zAAAA"
+  },
+  "images/projects_lux/brakefree/img-1.jpg": {
+    "width": 1200,
+    "height": 823,
+    "aspect_ratio": 1.458,
+    "webp": "images/projects_lux/brakefree/img-1.webp",
+    "avif": "images/projects_lux/brakefree/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYwAAJTkni/euhe4AANz19t12F12uWcQvOMsm87C6UcgZvV1EwXH/0767WsEdtgOJotiVDC8zAAAA"
+  },
+  "images/projects_lux/brakefree/img-2.jpg": {
+    "width": 1200,
+    "height": 793,
+    "aspect_ratio": 1.513,
+    "webp": "images/projects_lux/brakefree/img-2.webp",
+    "avif": "images/projects_lux/brakefree/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQBdgAf102uf+jgAA/Run/rsMT/w3Mw5iBsd5YV3WXReYT/itN+kXOp1OCdvn+gEMAA=="
+  },
+  "images/projects_lux/brakefree/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/brakefree/img-3.webp",
+    "avif": "images/projects_lux/brakefree/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJQBOgAVbVGtsRgAD+0CTISO/PSRgk3LxJ1xk6AmI1J80JjYzBSK3iWKIabve5wQFFmXss37DYu3M5q3bAIWAJcNsLzDQv+wQAAA=="
+  },
+  "images/projects_lux/brakefree/img-4.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/brakefree/img-4.webp",
+    "avif": "images/projects_lux/brakefree/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoUAA0APzmEuVOvKKWisAgB4CcJYwDG9CFp6XGMroY+arMIAP7r4yGaBpYTao+yA/MYiojLnrGDev0KHX+XFzpMmT5sI9iqPjfr+dmv2W850OM1zAA="
+  },
+  "images/projects_lux/brakefree/img-5.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/projects_lux/brakefree/img-5.webp",
+    "avif": "images/projects_lux/brakefree/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoUAA8APzmEuVOvKKWisAgB4CcJZACdMoADAK8arI5NiMS7lqAA/kCRQmqVy3TTtSuBbsavaQh5kISWRxmr966ZP9+HagcUvHau8cU38RTIsK4cg6ItBk+B1agAAA=="
+  },
+  "images/projects_lux/brakefree/img-6.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/brakefree/img-6.webp",
+    "avif": "images/projects_lux/brakefree/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwDLLCEqIB7qJg08qNeAAP54/7Sq/O5kzDR8VMJo3ZTRkVioY1TXAehqtDPybvFC9VkZk1qfzpAzQA9cHVZnmgzEAA=="
+  },
+  "images/projects_lux/cafe-vile-parle/cover.jpg": {
+    "width": 1200,
+    "height": 793,
+    "aspect_ratio": 1.513,
+    "webp": "images/projects_lux/cafe-vile-parle/cover.webp",
+    "avif": "images/projects_lux/cafe-vile-parle/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQBdgAf102uf+jgAA/Run/rsMT/w3Mw5iBsd5YV3WXReYT/itN+kXOp1OCdvn+gEMAA=="
+  },
+  "images/projects_lux/cafe-vile-parle/img-1.jpg": {
+    "width": 1200,
+    "height": 793,
+    "aspect_ratio": 1.513,
+    "webp": "images/projects_lux/cafe-vile-parle/img-1.webp",
+    "avif": "images/projects_lux/cafe-vile-parle/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQBdgAf102uf+jgAA/Run/rsMT/w3Mw5iBsd5YV3WXReYT/itN+kXOp1OCdvn+gEMAA=="
+  },
+  "images/projects_lux/cafe-vile-parle/img-2.jpg": {
+    "width": 1200,
+    "height": 823,
+    "aspect_ratio": 1.458,
+    "webp": "images/projects_lux/cafe-vile-parle/img-2.webp",
+    "avif": "images/projects_lux/cafe-vile-parle/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYwAAJTkni/euhe4AANz19t12F12uWcQvOMsm87C6UcgZvV1EwXH/0767WsEdtgOJotiVDC8zAAAA"
+  },
+  "images/projects_lux/cafe-vile-parle/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/cafe-vile-parle/img-3.webp",
+    "avif": "images/projects_lux/cafe-vile-parle/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJQBOgAVbVGtsRgAD+0CTISO/PSRgk3LxJ1xk6AmI1J80JjYzBSK3iWKIabve5wQFFmXss37DYu3M5q3bAIWAJcNsLzDQv+wQAAA=="
+  },
+  "images/projects_lux/cafe-vile-parle/img-4.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/cafe-vile-parle/img-4.webp",
+    "avif": "images/projects_lux/cafe-vile-parle/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoUAA0APzmEuVOvKKWisAgB4CcJYwDG9CFp6XGMroY+arMIAP7r4yGaBpYTao+yA/MYiojLnrGDev0KHX+XFzpMmT5sI9iqPjfr+dmv2W850OM1zAA="
+  },
+  "images/projects_lux/cafe-vile-parle/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/cafe-vile-parle/img-5.webp",
+    "avif": "images/projects_lux/cafe-vile-parle/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwDLLCEqIB7qJg08qNeAAP54/7Sq/O5kzDR8VMJo3ZTRkVioY1TXAehqtDPybvFC9VkZk1qfzpAzQA9cHVZnmgzEAA=="
+  },
+  "images/projects_lux/cafe-vile-parle/img-6.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/projects_lux/cafe-vile-parle/img-6.webp",
+    "avif": "images/projects_lux/cafe-vile-parle/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoUAA8APzmEuVOvKKWisAgB4CcJZACdMoADAK8arI5NiMS7lqAA/kCRQmqVy3TTtSuBbsavaQh5kISWRxmr966ZP9+HagcUvHau8cU38RTIsK4cg6ItBk+B1agAAA=="
+  },
+  "images/projects_lux/corporate/cover.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/corporate/cover.webp",
+    "avif": "images/projects_lux/corporate/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGulQvKSWjMAgB4CcJZwC+SB5R/JITGIUwAPvR1ySOD2YLanEYm4qy2GrXprF3DZri5MXBqv3d/Ik/02shhxDtNZqCUsAA"
+  },
+  "images/projects_lux/corporate/img-1.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/corporate/img-1.webp",
+    "avif": "images/projects_lux/corporate/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGulQvKSWjMAgB4CcJZwC+SB5R/JITGIUwAPvR1ySOD2YLanEYm4qy2GrXprF3DZri5MXBqv3d/Ik/02shhxDtNZqCUsAA"
+  },
+  "images/projects_lux/corporate/img-2.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/corporate/img-2.webp",
+    "avif": "images/projects_lux/corporate/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJZQAAXjJWjHd/q8AA+ozg701dlWEp765tWtr/rxYuvmRR6WvMU9on2pj1/9TTF05rTwVdAAA="
+  },
+  "images/projects_lux/corporate/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/corporate/img-3.webp",
+    "avif": "images/projects_lux/corporate/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZwAAYYv4Mg29hm5IJxAA+4dHleWt4L8OWKXICqAce6a6kslxNFRafsYELsElok88+RkGWIDTDlw8cnwzA1dmGZttpZgA"
+  },
+  "images/projects_lux/corporate/img-4.jpg": {
+    "width": 1200,
+    "height": 960,
+    "aspect_ratio": 1.25,
+    "webp": "images/projects_lux/corporate/img-4.webp",
+    "avif": "images/projects_lux/corporate/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAwCdASoUABAAPzmGuVOvKSWisAgB4CcJZQCdAAMxqFfaoADNivT2h+jeFHubFKwRkgBimeSkb9iCIEbzthky/Uue/CjivKuEIr+p8pgBSCgbRPnV/SM7d0DUnckpW4ynelJv6YAAAA=="
+  },
+  "images/projects_lux/corporate/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/corporate/img-5.webp",
+    "avif": "images/projects_lux/corporate/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoUAA0APzmGuVOvKSWisAgB4CcJZQDA3CB/4o7RALw4tFBogAD99mRd87/YeUxo7/VF53lheLp9T2epKsN4eeXh+xOhOhpdLVdCeTTRAAA="
+  },
+  "images/projects_lux/corporate/img-6.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/corporate/img-6.webp",
+    "avif": "images/projects_lux/corporate/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwAAPnj4CqDOS/AAzgKbaersWA6dip3aTqlMm3onC4Yx1/49mPPlkkg/zfBSfjhk46K5tmLyN/jVYGT/NGBLPP8AAA=="
+  },
+  "images/projects_lux/dispensary/cover.jpg": {
+    "width": 1200,
+    "height": 802,
+    "aspect_ratio": 1.496,
+    "webp": "images/projects_lux/dispensary/cover.webp",
+    "avif": "images/projects_lux/dispensary/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZQC+SButs+gORjw7MAD40iWUlH0Pv3OecHjg1pShaErQH6OeXrj6a4DFZt+9p75UPG6pegAAAA=="
+  },
+  "images/projects_lux/dispensary/img-1.jpg": {
+    "width": 1200,
+    "height": 802,
+    "aspect_ratio": 1.496,
+    "webp": "images/projects_lux/dispensary/img-1.webp",
+    "avif": "images/projects_lux/dispensary/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZQC+SButs+gORjw7MAD40iWUlH0Pv3OecHjg1pShaErQH6OeXrj6a4DFZt+9p75UPG6pegAAAA=="
+  },
+  "images/projects_lux/dispensary/img-2.jpg": {
+    "width": 1200,
+    "height": 817,
+    "aspect_ratio": 1.469,
+    "webp": "images/projects_lux/dispensary/img-2.webp",
+    "avif": "images/projects_lux/dispensary/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZQAAW51rSp+k3nHWeoAA/lK62iAWF+qzU0sdwx58wwWKUtOkfmGaHgJJ4dwEAAA="
+  },
+  "images/projects_lux/dispensary/img-3.jpg": {
+    "width": 1200,
+    "height": 798,
+    "aspect_ratio": 1.504,
+    "webp": "images/projects_lux/dispensary/img-3.webp",
+    "avif": "images/projects_lux/dispensary/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQBbZBDb1Dvr/bT8G3kAA/ow1PA4Ei/JWQAt4Bv5XG55v83F9BYg/RDsQnQYwB9mbKtCgkGJGaQAgAAA="
+  },
+  "images/projects_lux/dispensary/img-4.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/dispensary/img-4.webp",
+    "avif": "images/projects_lux/dispensary/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZQAAWyb/rsXvM4AA4UCIbCmzyWac2xo0Lcx7zajyczXcXersRtpO0GVcyfRcN5F6IKPqS/gAAA=="
+  },
+  "images/projects_lux/dispensary/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/dispensary/img-5.webp",
+    "avif": "images/projects_lux/dispensary/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwAASWslBV+sgAD+um+BK6v1SudfVjPpYTcbKo8QfUTI98SHArqgWuU/hqTXzjysFERXif8cUAAA"
+  },
+  "images/projects_lux/dispensary/img-6.jpg": {
+    "width": 1200,
+    "height": 751,
+    "aspect_ratio": 1.598,
+    "webp": "images/projects_lux/dispensary/img-6.webp",
+    "avif": "images/projects_lux/dispensary/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAwCdASoUAAwAPzmGulOvKKWisAgB4CcJZwAAg8QVSAAA/ui6n0VblKKP0zVQPEb1iLTX3sSTmUF1WhwHphtCAAA="
+  },
+  "images/projects_lux/ness/cover.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ness/cover.webp",
+    "avif": "images/projects_lux/ness/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwAAPnj4CqDOS/AAzgKbaersWA6dip3aTqlMm3onC4Yx1/49mPPlkkg/zfBSfjhk46K5tmLyN/jVYGT/NGBLPP8AAA=="
+  },
+  "images/projects_lux/ness/img-1.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ness/img-1.webp",
+    "avif": "images/projects_lux/ness/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwAAPnj4CqDOS/AAzgKbaersWA6dip3aTqlMm3onC4Yx1/49mPPlkkg/zfBSfjhk46K5tmLyN/jVYGT/NGBLPP8AAA=="
+  },
+  "images/projects_lux/ness/img-2.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ness/img-2.webp",
+    "avif": "images/projects_lux/ness/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwDG9BVJ8/uSU6tzAIAA+o2Z7ZiVOiHAU3rRUSa9B4qqfUUJIaIJtmbJ6EvpGpPTBepmIUYbxS83kM0taxNYiJXrleAA"
+  },
+  "images/projects_lux/ness/img-3.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/ness/img-3.webp",
+    "avif": "images/projects_lux/ness/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZQAADd7btq/wAPhDqqcr8ROti5oNZ7u+blB+6tMHOaIq7lteDRj9QZS7mSoUOSAVCQkIAAA="
+  },
+  "images/projects_lux/ness/img-4.jpg": {
+    "width": 1200,
+    "height": 675,
+    "aspect_ratio": 1.778,
+    "webp": "images/projects_lux/ness/img-4.webp",
+    "avif": "images/projects_lux/ness/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoUAAsAPzmGuVOvKSWisAgB4CcJZgCdMoACPhBr+Gjm23QAAP62WKQnutxYhj7IPLmJN7v5OCIrJLCAHTzdJsjxHjaOeohEgcfea1X1zCMWx7WDsLB+0qdaQrriO5YnoplvWttEAAA="
+  },
+  "images/projects_lux/ness/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ness/img-5.webp",
+    "avif": "images/projects_lux/ness/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoUAA0APzmGuVOvKSWisAgB4CcJZQDA3CB/4o7RALw4tFBogAD99mRd87/YeUxo7/VF53lheLp9T2epKsN4eeXh+xOhOhpdLVdCeTTRAAA="
+  },
+  "images/projects_lux/ness/img-6.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ness/img-6.webp",
+    "avif": "images/projects_lux/ness/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoUAA0APzmGulOvKSWisAgB4CcJQBfJBH6nMfVPwTuwAADeO5HF88uvHC6YucwhJfQ+RLufE39YYF6bycZfqL6aPqJn/dHRTmwttw7hzb4AAA=="
+  },
+  "images/projects_lux/p4c/cover.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/projects_lux/p4c/cover.webp",
+    "avif": "images/projects_lux/p4c/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoUAA8APzmGuVOvKSWisAgB4CcJYgCdIJPCDBdPROvCH8umlBAA/dUctIhIQh4Kw//xB1NCdJyWrRMWziinFIzgwEqpNBIRsQuhY4anSDTrioeOPNFw5YoXkI9lDe+GnZiX2ow2UQAAAA=="
+  },
+  "images/projects_lux/p4c/img-1.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/projects_lux/p4c/img-1.webp",
+    "avif": "images/projects_lux/p4c/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoUAA8APzmGuVOvKSWisAgB4CcJYgCdIJPCDBdPROvCH8umlBAA/dUctIhIQh4Kw//xB1NCdJyWrRMWziinFIzgwEqpNBIRsQuhY4anSDTrioeOPNFw5YoXkI9lDe+GnZiX2ow2UQAAAA=="
+  },
+  "images/projects_lux/p4c/img-2.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/p4c/img-2.webp",
+    "avif": "images/projects_lux/p4c/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJZQAAXjJWjHd/q8AA+ozg701dlWEp765tWtr/rxYuvmRR6WvMU9on2pj1/9TTF05rTwVdAAA="
+  },
+  "images/projects_lux/p4c/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/p4c/img-3.webp",
+    "avif": "images/projects_lux/p4c/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoUAA0APzmGuVOvKSWisAgB4CcJZQDA3CB/4o7RALw4tFBogAD99mRd87/YeUxo7/VF53lheLp9T2epKsN4eeXh+xOhOhpdLVdCeTTRAAA="
+  },
+  "images/projects_lux/p4c/img-4.jpg": {
+    "width": 1200,
+    "height": 960,
+    "aspect_ratio": 1.25,
+    "webp": "images/projects_lux/p4c/img-4.webp",
+    "avif": "images/projects_lux/p4c/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAwCdASoUABAAPzmGuVOvKSWisAgB4CcJZQCdAAMxqFfaoADNivT2h+jeFHubFKwRkgBimeSkb9iCIEbzthky/Uue/CjivKuEIr+p8pgBSCgbRPnV/SM7d0DUnckpW4ynelJv6YAAAA=="
+  },
+  "images/projects_lux/p4c/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/p4c/img-5.webp",
+    "avif": "images/projects_lux/p4c/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoUAA0APzmGulOvKSWisAgB4CcJQBfJBH6nMfVPwTuwAADeO5HF88uvHC6YucwhJfQ+RLufE39YYF6bycZfqL6aPqJn/dHRTmwttw7hzb4AAA=="
+  },
+  "images/projects_lux/p4c/img-6.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/p4c/img-6.webp",
+    "avif": "images/projects_lux/p4c/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGulQvKSWjMAgB4CcJZwC+SB5R/JITGIUwAPvR1ySOD2YLanEYm4qy2GrXprF3DZri5MXBqv3d/Ik/02shhxDtNZqCUsAA"
+  },
+  "images/projects_lux/providence/cover.jpg": {
+    "width": 1200,
+    "height": 675,
+    "aspect_ratio": 1.778,
+    "webp": "images/projects_lux/providence/cover.webp",
+    "avif": "images/projects_lux/providence/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoUAAsAPzmGuVOvKSWisAgB4CcJQAAGEwOOUN1Fx1AAAP6zLS5/+WpjzVN82/wl4HUl+ORXPeNhc97fepBGFwx6PDcUqjUDAWAARXLAAAA="
+  },
+  "images/projects_lux/providence/img-1.jpg": {
+    "width": 1200,
+    "height": 1800,
+    "aspect_ratio": 0.667,
+    "webp": "images/projects_lux/providence/img-1.webp",
+    "avif": "images/projects_lux/providence/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBQCdASoUAB4APzmGuFOvKSUisAgB4CcJZgDE2BKjs8JkW9NNFMqyz4OIfqUTxjF5TQAA/iWE2XrazDYSFU/NY4DXf7I1pvVgjDXKq9SNT60FrCLCQcrL/RrISnU1tPSCqWdj4GHUztswqBLvt/ugI2E0Aglsi0qf9Jah71j6yZOyi2eis7woCCKbV9W51GwcaVpkrAyAAA=="
+  },
+  "images/projects_lux/providence/img-2.jpg": {
+    "width": 1200,
+    "height": 675,
+    "aspect_ratio": 1.778,
+    "webp": "images/projects_lux/providence/img-2.webp",
+    "avif": "images/projects_lux/providence/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoUAAsAPzmGuVOvKSWisAgB4CcJQAAGEwOOUN1Fx1AAAP6zLS5/+WpjzVN82/wl4HUl+ORXPeNhc97fepBGFwx6PDcUqjUDAWAARXLAAAA="
+  },
+  "images/projects_lux/providence/img-3.jpg": {
+    "width": 1200,
+    "height": 795,
+    "aspect_ratio": 1.509,
+    "webp": "images/projects_lux/providence/img-3.webp",
+    "avif": "images/projects_lux/providence/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJYwDCgBulTclmRrr3X1yAAP7D231c+olS1fwRjHbLZKpK9v+9y00Yd0iT7499QSQ8oiJ7UVr+dUUdwAA="
+  },
+  "images/projects_lux/providence/img-4.jpg": {
+    "width": 1200,
+    "height": 816,
+    "aspect_ratio": 1.471,
+    "webp": "images/projects_lux/providence/img-4.webp",
+    "avif": "images/projects_lux/providence/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYwAAHLqdLAzQgwAA2/mMJPCx38xbmkQ7rj9coGBQ3Y98/f4w09YVj0C3StZIbjY55FlfV891RBm5VtJMAxNdRcP8R8VJj3vBLtTr+P8BV2tVeYjQAA=="
+  },
+  "images/projects_lux/providence/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/providence/img-5.webp",
+    "avif": "images/projects_lux/providence/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoUAA0APzmGulQvKSWjMAgB4CcJZwAAW+0NTHoW8GsAAP6uPgihhHextx/cVT/mjDtd+WrxCaG/VSpMmzGzBSQwAAA="
+  },
+  "images/projects_lux/providence/img-6.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/providence/img-6.webp",
+    "avif": "images/projects_lux/providence/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJYwDG9B3h+Adt2V2ZSwAA/NEiel73WlxgoLcqWl/pYrlmSNeBpcb8x0TZGkWg98IxQcm/5MQhTklxo9Wm6aX+FCHAAA=="
+  },
+  "images/projects_lux/pune/cover.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/projects_lux/pune/cover.webp",
+    "avif": "images/projects_lux/pune/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoUAA8APzmEuVOvKKWisAgB4CcJQBOgAhiMCvLyB75SkMAA/Ix8wKPMTiaUV1OXRVLNvmCHbG6oipAFj6j1Wz0NJPI0S6ilbyJb4lHB8d4kUrfVeh96VwNjboUgStgDUYCAJgAA"
+  },
+  "images/projects_lux/pune/img-1.jpg": {
+    "width": 1200,
+    "height": 900,
+    "aspect_ratio": 1.333,
+    "webp": "images/projects_lux/pune/img-1.webp",
+    "avif": "images/projects_lux/pune/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoUAA8APzmEuVOvKKWisAgB4CcJQBOgAhiMCvLyB75SkMAA/Ix8wKPMTiaUV1OXRVLNvmCHbG6oipAFj6j1Wz0NJPI0S6ilbyJb4lHB8d4kUrfVeh96VwNjboUgStgDUYCAJgAA"
+  },
+  "images/projects_lux/pune/img-2.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "aspect_ratio": 1.0,
+    "webp": "images/projects_lux/pune/img-2.webp",
+    "avif": "images/projects_lux/pune/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwBACdASoUABQAPzmUwFmvKiajqAgB4CcJZwDLaBGDcSvpAa+KmoSIwgwOsuqL1FAAzaaFcGZQJQPdaMxkDROO3XuknMkIRjiicGrA0aJRGc5kj5N8BbpogJHezv1h23/jK4JiRo6TePgJpaO81W0Ec7sajCiRb4HuMZ8gEOUQAA=="
+  },
+  "images/projects_lux/pune/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/pune/img-3.webp",
+    "avif": "images/projects_lux/pune/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQBdgA9EvmtpluygA/o8IoDzSVO1SI2q1x61huPGvKFkqVm2w0+vWWkdE5nwma/xBkAAA"
+  },
+  "images/projects_lux/pune/img-4.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/pune/img-4.webp",
+    "avif": "images/projects_lux/pune/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQBACdASoUAA0APzmEuVOvKKWisAgB4CcJagCdEf/gPKF5P4pP2xmXvP8AAP6+2SWJeqezbay0B/M6M+dn6WXWWkOE39WZD43ncSOhDQXYj5SJtkaT9RAA"
+  },
+  "images/projects_lux/pune/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/pune/img-5.webp",
+    "avif": "images/projects_lux/pune/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJZQAu/8B5HKliAy26B/0AAP6vL+IPAUoFrbPF01peZQD9ynrjYUzqLrgoWbNC9qPG5Adt/n5SnRP/If39eJCSkPL9P5EnKYC9vxx8NufgAA=="
+  },
+  "images/projects_lux/pune/img-6.jpg": {
+    "width": 1200,
+    "height": 1800,
+    "aspect_ratio": 0.667,
+    "webp": "images/projects_lux/pune/img-6.webp",
+    "avif": "images/projects_lux/pune/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwBACdASoUAB4APzmKu1avKSWjsBgIAeAnCWIAygA0b+A2U9JgYzhFi9/XWI0AAP7nMU6szeRU/5eHXholI+YM0pWNcLokjameu8o9nDRIns1/d4EMjZnh3UsBAAAA"
+  },
+  "images/projects_lux/shipping/cover.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/shipping/cover.webp",
+    "avif": "images/projects_lux/shipping/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZwAAYYv4Mg29hm5IJxAA+4dHleWt4L8OWKXICqAce6a6kslxNFRafsYELsElok88+RkGWIDTDlw8cnwzA1dmGZttpZgA"
+  },
+  "images/projects_lux/shipping/img-1.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/shipping/img-1.webp",
+    "avif": "images/projects_lux/shipping/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZwAAYYv4Mg29hm5IJxAA+4dHleWt4L8OWKXICqAce6a6kslxNFRafsYELsElok88+RkGWIDTDlw8cnwzA1dmGZttpZgA"
+  },
+  "images/projects_lux/shipping/img-2.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/shipping/img-2.webp",
+    "avif": "images/projects_lux/shipping/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJZQAAXjJWjHd/q8AA+ozg701dlWEp765tWtr/rxYuvmRR6WvMU9on2pj1/9TTF05rTwVdAAA="
+  },
+  "images/projects_lux/shipping/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/shipping/img-3.webp",
+    "avif": "images/projects_lux/shipping/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZQCsAA2oq3dziiAYAP38g+Mti5mWj+KN5mZmuLrpbDgso+n1yPfxCCl9KmfNH/HVTXuS4nMubPNcYSSBS80lb9/gCNcqGmcn6IwA"
+  },
+  "images/projects_lux/shipping/img-4.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/shipping/img-4.webp",
+    "avif": "images/projects_lux/shipping/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZwAAYYv4Mg29hm5IJxAA+4dHleWt4L8OWKXICqAce6a6kslxNFRafsYELsElok88+RkGWIDTDlw8cnwzA1dmGZttpZgA"
+  },
+  "images/projects_lux/shipping/img-5.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/shipping/img-5.webp",
+    "avif": "images/projects_lux/shipping/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJZwAAUcQog0+HOoHzYAD+VGYYfV5wPTieZ8yaR2Hh7y6sill8LJoMd00/OMHU6H5/bXWAAAA="
+  },
+  "images/projects_lux/shipping/img-6.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/shipping/img-6.webp",
+    "avif": "images/projects_lux/shipping/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwAAFOjn46LvcAAA/tmN3rlI6yq8ST6CIN2NVknNLuR4rEBl/0lYQGjRx0zUlCizHJKQ7Yl0KZQUAAA="
+  },
+  "images/projects_lux/title-waves/cover.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/title-waves/cover.webp",
+    "avif": "images/projects_lux/title-waves/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYgCdAB9Bq6Qf+TXhpgAA/sCYYebI5nuvk2aPUcBno+pX35U1tGMvcBlcr3SluenhRackAPPb9gU9k5BE6j1/ouUQ5MHTRtzL3qMxYNCYAAAA"
+  },
+  "images/projects_lux/title-waves/img-1.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/title-waves/img-1.webp",
+    "avif": "images/projects_lux/title-waves/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYgCdAB9Bq6Qf+TXhpgAA/sCYYebI5nuvk2aPUcBno+pX35U1tGMvcBlcr3SluenhRackAPPb9gU9k5BE6j1/ouUQ5MHTRtzL3qMxYNCYAAAA"
+  },
+  "images/projects_lux/title-waves/img-2.jpg": {
+    "width": 1200,
+    "height": 704,
+    "aspect_ratio": 1.705,
+    "webp": "images/projects_lux/title-waves/img-2.webp",
+    "avif": "images/projects_lux/title-waves/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoUAAsAPzmEuVOvKKWisAgB4CcJQBOmUAAh8pw68cqKgAD+nsWFhTEjT2vFZh95vds3mSXhfS/1WbGqme1ytA36S6YDCUEAAAA="
+  },
+  "images/projects_lux/title-waves/img-3.jpg": {
+    "width": 1200,
+    "height": 1109,
+    "aspect_ratio": 1.082,
+    "webp": "images/projects_lux/title-waves/img-3.webp",
+    "avif": "images/projects_lux/title-waves/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoUABIAPzmGvFavKCYjsBgIAeAnCWUAwNwId9Ed0bJV0TAHboAA/nEE478iwyrmr55f2OfsFo+XbSOkviASyJLG6i9w9KWma2d57wAeNk7W1wvba0962KgAAAA="
+  },
+  "images/projects_lux/title-waves/img-4.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/title-waves/img-4.webp",
+    "avif": "images/projects_lux/title-waves/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQBOmUABqo5/osiZ7WloAAP3jXXYrDKux88XqwnzVLC4ZXrpAIhG4iLQtrj7NHuRV4awlY7nbs6zbQZ6s43Vxpjt3AAAA"
+  },
+  "images/projects_lux/title-waves/img-5.jpg": {
+    "width": 1200,
+    "height": 775,
+    "aspect_ratio": 1.548,
+    "webp": "images/projects_lux/title-waves/img-5.webp",
+    "avif": "images/projects_lux/title-waves/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoUAAwAPzmGuVOvKSWisAgB4CcJYgCo9CFV24Q6B5IpAJfOwgAA9dtJbNx+D3aIv21MbtGkJwGTAMguh75GUhF/sbDl4IwvCpiHvq9k25V9lxTNfIOujZ2oRpN/UAAA"
+  },
+  "images/projects_lux/title-waves/img-6.jpg": {
+    "width": 1200,
+    "height": 704,
+    "aspect_ratio": 1.705,
+    "webp": "images/projects_lux/title-waves/img-6.webp",
+    "avif": "images/projects_lux/title-waves/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoUAAsAPzmEuVOvKKWisAgB4CcJQBOmUAAh8pw68cqKgAD+nsWFhTEjT2vFZh95vds3mSXhfS/1WbGqme1ytA36S6YDCUEAAAA="
+  },
+  "images/projects_lux/ttec/cover.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ttec/cover.webp",
+    "avif": "images/projects_lux/ttec/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwDG9BVJ8/uSU6tzAIAA+o2Z7ZiVOiHAU3rRUSa9B4qqfUUJIaIJtmbJ6EvpGpPTBepmIUYbxS83kM0taxNYiJXrleAA"
+  },
+  "images/projects_lux/ttec/img-1.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ttec/img-1.webp",
+    "avif": "images/projects_lux/ttec/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwDG9BVJ8/uSU6tzAIAA+o2Z7ZiVOiHAU3rRUSa9B4qqfUUJIaIJtmbJ6EvpGpPTBepmIUYbxS83kM0taxNYiJXrleAA"
+  },
+  "images/projects_lux/ttec/img-2.jpg": {
+    "width": 1200,
+    "height": 675,
+    "aspect_ratio": 1.778,
+    "webp": "images/projects_lux/ttec/img-2.webp",
+    "avif": "images/projects_lux/ttec/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoUAAsAPzmGuVOvKSWisAgB4CcJZgCdMoACPhBr+Gjm23QAAP62WKQnutxYhj7IPLmJN7v5OCIrJLCAHTzdJsjxHjaOeohEgcfea1X1zCMWx7WDsLB+0qdaQrriO5YnoplvWttEAAA="
+  },
+  "images/projects_lux/ttec/img-3.jpg": {
+    "width": 1200,
+    "height": 960,
+    "aspect_ratio": 1.25,
+    "webp": "images/projects_lux/ttec/img-3.webp",
+    "avif": "images/projects_lux/ttec/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAwCdASoUABAAPzmGuVOvKSWisAgB4CcJZQCdAAMxqFfaoADNivT2h+jeFHubFKwRkgBimeSkb9iCIEbzthky/Uue/CjivKuEIr+p8pgBSCgbRPnV/SM7d0DUnckpW4ynelJv6YAAAA=="
+  },
+  "images/projects_lux/ttec/img-4.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ttec/img-4.webp",
+    "avif": "images/projects_lux/ttec/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwAAPnj4CqDOS/AAzgKbaersWA6dip3aTqlMm3onC4Yx1/49mPPlkkg/zfBSfjhk46K5tmLyN/jVYGT/NGBLPP8AAA=="
+  },
+  "images/projects_lux/ttec/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/ttec/img-5.webp",
+    "avif": "images/projects_lux/ttec/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoUAA0APzmGuVOvKSWisAgB4CcJZQDA3CB/4o7RALw4tFBogAD99mRd87/YeUxo7/VF53lheLp9T2epKsN4eeXh+xOhOhpdLVdCeTTRAAA="
+  },
+  "images/projects_lux/ttec/img-6.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/ttec/img-6.webp",
+    "avif": "images/projects_lux/ttec/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGulQvKSWjMAgB4CcJZwC+SB5R/JITGIUwAPvR1ySOD2YLanEYm4qy2GrXprF3DZri5MXBqv3d/Ik/02shhxDtNZqCUsAA"
+  },
+  "images/projects_lux/vanity/cover.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/vanity/cover.webp",
+    "avif": "images/projects_lux/vanity/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQAALSQOiJmpgAPiNZzqHoTi9HeABpeQxzIBpBsFQADXj5j0JSwRL/vP1ca/CE+VeRvlDDbHWQAAA"
+  },
+  "images/projects_lux/vanity/img-1.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/vanity/img-1.webp",
+    "avif": "images/projects_lux/vanity/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQAALSQOiJmpgAPiNZzqHoTi9HeABpeQxzIBpBsFQADXj5j0JSwRL/vP1ca/CE+VeRvlDDbHWQAAA"
+  },
+  "images/projects_lux/vanity/img-2.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/vanity/img-2.webp",
+    "avif": "images/projects_lux/vanity/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoUAA0APzmEuVOvKKWisAgB4CcJbACdIMgCtsnJkczuE0IAAPxan26qdAyoxkQRY+7v/6GlqkJFiuRAyeFTSxXQAHwc+iWVoyHFaH9tt+wPbwWS6h8nFMuCU5SmIgedtAOFeZFthXfAAA=="
+  },
+  "images/projects_lux/vanity/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/vanity/img-3.webp",
+    "avif": "images/projects_lux/vanity/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoUAA0APzmGulOvKSWisAgB4CcJZQBUgo/4DyOVLEa3LLUuOUwAAP6vL+IPAUoFrbPF01peZQD9ynrjYUzqLrgoYKRsl1qwV1P6j2Yabhb0C2OMioBIZqijsuq65vkuwKYuAAAA"
+  },
+  "images/projects_lux/vanity/img-4.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "aspect_ratio": 1.0,
+    "webp": "images/projects_lux/vanity/img-4.webp",
+    "avif": "images/projects_lux/vanity/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBQCdASoUABQAPzmUwFmvKiajqAgB4CcJZwDLaBGDcSvlkLQpYROVC1WX1d2qrEYAAM2mhXBmUCUD3WjMZA0Tjt17pFKn2Ut4Dv52Uc5cnRQFBqDH8DKBayxe27ZXBdbo4DtBsPcubTfTehqEH7ccAwy0lrqyGTUxQZeQAAA="
+  },
+  "images/projects_lux/vanity/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/vanity/img-5.webp",
+    "avif": "images/projects_lux/vanity/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJQBdgA9EvmtpluygA/o8IoDzSVO1SI2q1x61huPGvKFkqVm2w0+vWWkdE5nwma/xBkAAA"
+  },
+  "images/projects_lux/vanity/img-6.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/vanity/img-6.webp",
+    "avif": "images/projects_lux/vanity/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQBACdASoUAA0APzmGuVOvKSWisAgB4CcJagCdEf/gPKF5P4pP2xmXqxcAAP6+2SWJeqezbay0B/M6M+dn6WXWWkOE39WZD43ncNEwYKPIgRlMf87QFAAA"
+  },
+  "images/projects_lux/wipro/cover.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/wipro/cover.webp",
+    "avif": "images/projects_lux/wipro/cover.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJZQAAXjJWjHd/q8AA+ozg701dlWEp765tWtr/rxYuvmRR6WvMU9on2pj1/9TTF05rTwVdAAA="
+  },
+  "images/projects_lux/wipro/img-1.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/wipro/img-1.webp",
+    "avif": "images/projects_lux/wipro/img-1.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoUAA0APzmIulQvKSWjMAgB4CcJZQAAXjJWjHd/q8AA+ozg701dlWEp765tWtr/rxYuvmRR6WvMU9on2pj1/9TTF05rTwVdAAA="
+  },
+  "images/projects_lux/wipro/img-2.jpg": {
+    "width": 1200,
+    "height": 801,
+    "aspect_ratio": 1.498,
+    "webp": "images/projects_lux/wipro/img-2.webp",
+    "avif": "images/projects_lux/wipro/img-2.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APzmGulQvKSWjMAgB4CcJZwC+SB5R/JITGIUwAPvR1ySOD2YLanEYm4qy2GrXprF3DZri5MXBqv3d/Ik/02shhxDtNZqCUsAA"
+  },
+  "images/projects_lux/wipro/img-3.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/wipro/img-3.webp",
+    "avif": "images/projects_lux/wipro/img-3.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoUAA0APzmGuVOvKSWisAgB4CcJZQDA3CB/4o7RALw4tFBogAD99mRd87/YeUxo7/VF53lheLp9T2epKsN4eeXh+xOhOhpdLVdCeTTRAAA="
+  },
+  "images/projects_lux/wipro/img-4.jpg": {
+    "width": 1200,
+    "height": 960,
+    "aspect_ratio": 1.25,
+    "webp": "images/projects_lux/wipro/img-4.webp",
+    "avif": "images/projects_lux/wipro/img-4.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAwCdASoUABAAPzmGuVOvKSWisAgB4CcJZQCdAAMxqFfaoADNivT2h+jeFHubFKwRkgBimeSkb9iCIEbzthky/Uue/CjivKuEIr+p8pgBSCgbRPnV/SM7d0DUnckpW4ynelJv6YAAAA=="
+  },
+  "images/projects_lux/wipro/img-5.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/wipro/img-5.webp",
+    "avif": "images/projects_lux/wipro/img-5.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoUAA0APzmEuVOvKKWisAgB4CcJZwAAYYv4Mg29hm5IJxAA+4dHleWt4L8OWKXICqAce6a6kslxNFRafsYELsElok88+RkGWIDTDlw8cnwzA1dmGZttpZgA"
+  },
+  "images/projects_lux/wipro/img-6.jpg": {
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": 1.5,
+    "webp": "images/projects_lux/wipro/img-6.webp",
+    "avif": "images/projects_lux/wipro/img-6.avif",
+    "has_800w": true,
+    "has_400w": true,
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoUAA0APzmGuVOvKSWisAgB4CcJZwAAPnj4CqDOS/AAzgKbaersWA6dip3aTqlMm3onC4Yx1/49mPPlkkg/zfBSfjhk46K5tmLyN/jVYGT/NGBLPP8AAA=="
+  }
+}

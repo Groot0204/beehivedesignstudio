@@ -14,8 +14,6 @@
     <meta property="og:type" content="website">
 
     <!-- CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
-    <link href="css/plugins.css" rel="stylesheet" type="text/css">
     <link href="css/new-design.css" rel="stylesheet" type="text/css">
 
     <!-- Vercel Web Analytics -->
@@ -79,9 +77,9 @@
     <!-- ══ HERO ═══════════════════════════════════════════════ -->
     <section id="nd-hero" aria-label="Hero">
         <div class="nd-hero-slides" aria-hidden="true">
-            <div class="nd-hero-slide active" style="background-image: url('images/slider/slider-1.jpg')"></div>
-            <div class="nd-hero-slide" style="background-image: url('images/slider/slider-2.jpg')"></div>
-            <div class="nd-hero-slide" style="background-image: url('images/slider/slider-3.jpg')"></div>
+            <div class="nd-hero-slide active" style="background-image: url('images/slider/slider-1.webp')"></div>
+            <div class="nd-hero-slide" style="background-image: url('images/slider/slider-2.webp')"></div>
+            <div class="nd-hero-slide" style="background-image: url('images/slider/slider-3.webp')"></div>
         </div>
         <div class="nd-hero-overlay"></div>
 
@@ -164,8 +162,11 @@
                 <div class="nd-service-list">
                     <div class="nd-service-item nd-reveal nd-d1">
                         <div class="nd-service-img-wrap">
-                            <img src="images/background/Residential.jpg" alt="Residential Interior Design"
-                                loading="lazy" decoding="async">
+                            <picture class="nd-responsive-pic">
+                <source type="image/avif" srcset="images/background/Residential-400w.avif 400w, images/background/Residential-800w.avif 800w, images/background/Residential.avif 1200w" sizes="(max-width: 768px) 100vw, 33vw">
+                <source type="image/webp" srcset="images/background/Residential-400w.webp 400w, images/background/Residential-800w.webp 800w, images/background/Residential.webp 1200w" sizes="(max-width: 768px) 100vw, 33vw">
+                <img src="images/background/Residential.webp" srcset="images/background/Residential-400w.jpg 400w, images/background/Residential-800w.jpg 800w, images/background/Residential.jpg 1200w" sizes="(max-width: 768px) 100vw, 33vw" alt="Residential Interior Design" loading="lazy" decoding="async" width="1200" height="900" class="nd-blur-up">
+            </picture>
                             <div class="nd-service-overlay"></div>
                         </div>
                         <div class="nd-service-info">
@@ -181,8 +182,11 @@
 
                     <div class="nd-service-item nd-reveal nd-d2">
                         <div class="nd-service-img-wrap">
-                            <img src="images/background/Office.jpg" alt="Corporate Office Interior Design"
-                                loading="lazy" decoding="async">
+                            <picture class="nd-responsive-pic">
+                <source type="image/avif" srcset="images/background/Office-400w.avif 400w, images/background/Office-800w.avif 800w, images/background/Office.avif 1200w" sizes="(max-width: 768px) 100vw, 33vw">
+                <source type="image/webp" srcset="images/background/Office-400w.webp 400w, images/background/Office-800w.webp 800w, images/background/Office.webp 1200w" sizes="(max-width: 768px) 100vw, 33vw">
+                <img src="images/background/Office.webp" srcset="images/background/Office-400w.jpg 400w, images/background/Office-800w.jpg 800w, images/background/Office.jpg 1200w" sizes="(max-width: 768px) 100vw, 33vw" alt="Corporate Office Interior Design" loading="lazy" decoding="async" width="1200" height="896" class="nd-blur-up">
+            </picture>
                             <div class="nd-service-overlay"></div>
                         </div>
                         <div class="nd-service-info">
@@ -198,8 +202,11 @@
 
                     <div class="nd-service-item nd-reveal nd-d3">
                         <div class="nd-service-img-wrap">
-                            <img src="images/background/Hospitality.jpg" alt="Hospitality and Retail Interior Design"
-                                loading="lazy" decoding="async">
+                            <picture class="nd-responsive-pic">
+                <source type="image/avif" srcset="images/background/Hospitality-400w.avif 400w, images/background/Hospitality-800w.avif 800w, images/background/Hospitality.avif 1200w" sizes="(max-width: 768px) 100vw, 33vw">
+                <source type="image/webp" srcset="images/background/Hospitality-400w.webp 400w, images/background/Hospitality-800w.webp 800w, images/background/Hospitality.webp 1200w" sizes="(max-width: 768px) 100vw, 33vw">
+                <img src="images/background/Hospitality.webp" srcset="images/background/Hospitality-400w.jpg 400w, images/background/Hospitality-800w.jpg 800w, images/background/Hospitality.jpg 1200w" sizes="(max-width: 768px) 100vw, 33vw" alt="Hospitality and Retail Interior Design" loading="lazy" decoding="async" width="1200" height="896" class="nd-blur-up">
+            </picture>
                             <div class="nd-service-overlay"></div>
                         </div>
                         <div class="nd-service-info">
@@ -281,8 +288,11 @@
             <div class="nd-projects-grid">
                 <a href="residential-project.html" class="nd-proj-card" id="proj-residential"
                     aria-label="Residential Projects">
-                    <img src="images/project/Residential.jpg" alt="Residential Interior Projects" loading="lazy"
-                        decoding="async">
+                    <picture class="nd-responsive-pic">
+                <source type="image/avif" srcset="images/project/Residential-400w.avif 400w, images/project/Residential-800w.avif 800w, images/project/Residential.avif 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <source type="image/webp" srcset="images/project/Residential-400w.webp 400w, images/project/Residential-800w.webp 800w, images/project/Residential.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <img src="images/project/Residential.webp" srcset="images/project/Residential-400w.jpg 400w, images/project/Residential-800w.jpg 800w, images/project/Residential.jpg 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Residential Interior Projects" loading="lazy" decoding="async" width="1200" height="900" class="nd-blur-up">
+            </picture>
                     <div class="nd-proj-overlay"></div>
                     <div class="nd-proj-info">
                         <p class="nd-proj-cat">Residential</p>
@@ -293,8 +303,11 @@
 
                 <a href="corporate-office-project.html" class="nd-proj-card" id="proj-corporate"
                     aria-label="Corporate Office Projects">
-                    <img src="images/project/Office.jpg" alt="Corporate Office Interior Projects" loading="lazy"
-                        decoding="async">
+                    <picture class="nd-responsive-pic">
+                <source type="image/avif" srcset="images/project/Office-400w.avif 400w, images/project/Office-800w.avif 800w, images/project/Office.avif 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <source type="image/webp" srcset="images/project/Office-400w.webp 400w, images/project/Office-800w.webp 800w, images/project/Office.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <img src="images/project/Office.webp" srcset="images/project/Office-400w.jpg 400w, images/project/Office-800w.jpg 800w, images/project/Office.jpg 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Corporate Office Interior Projects" loading="lazy" decoding="async" width="1200" height="896" class="nd-blur-up">
+            </picture>
                     <div class="nd-proj-overlay"></div>
                     <div class="nd-proj-info">
                         <p class="nd-proj-cat">Corporate</p>
@@ -305,8 +318,11 @@
 
                 <a href="retails-healthcare-project.html" class="nd-proj-card" id="proj-retail"
                     aria-label="Retail & Healthcare Projects">
-                    <img src="images/project/Retalis-Healthcare.jpg" alt="Retail and Healthcare Interior Projects"
-                        loading="lazy" decoding="async">
+                    <picture class="nd-responsive-pic">
+                <source type="image/avif" srcset="images/project/Retalis-Healthcare-400w.avif 400w, images/project/Retalis-Healthcare-800w.avif 800w, images/project/Retalis-Healthcare.avif 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <source type="image/webp" srcset="images/project/Retalis-Healthcare-400w.webp 400w, images/project/Retalis-Healthcare-800w.webp 800w, images/project/Retalis-Healthcare.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <img src="images/project/Retalis-Healthcare.webp" srcset="images/project/Retalis-Healthcare-400w.jpg 400w, images/project/Retalis-Healthcare-800w.jpg 800w, images/project/Retalis-Healthcare.jpg 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Retail and Healthcare Interior Projects" loading="lazy" decoding="async" width="1200" height="896" class="nd-blur-up">
+            </picture>
                     <div class="nd-proj-overlay"></div>
                     <div class="nd-proj-info">
                         <p class="nd-proj-cat">Retail &amp; Healthcare</p>
@@ -317,8 +333,11 @@
 
                 <a href="restaurent-cafe-project.html" class="nd-proj-card" id="proj-restaurant"
                     aria-label="Restaurant & Cafe Projects">
-                    <img src="images/project/Restaurent-Cafe.jpg" alt="Restaurant and Cafe Interior Projects"
-                        loading="lazy" decoding="async">
+                    <picture class="nd-responsive-pic">
+                <source type="image/avif" srcset="images/project/Restaurent-Cafe-400w.avif 400w, images/project/Restaurent-Cafe-800w.avif 800w, images/project/Restaurent-Cafe.avif 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <source type="image/webp" srcset="images/project/Restaurent-Cafe-400w.webp 400w, images/project/Restaurent-Cafe-800w.webp 800w, images/project/Restaurent-Cafe.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <img src="images/project/Restaurent-Cafe.webp" srcset="images/project/Restaurent-Cafe-400w.jpg 400w, images/project/Restaurent-Cafe-800w.jpg 800w, images/project/Restaurent-Cafe.jpg 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="Restaurant and Cafe Interior Projects" loading="lazy" decoding="async" width="1200" height="896" class="nd-blur-up">
+            </picture>
                     <div class="nd-proj-overlay"></div>
                     <div class="nd-proj-info">
                         <p class="nd-proj-cat">Restaurant &amp; Cafe</p>
@@ -328,8 +347,11 @@
                 </a>
 
                 <a href="3d-work.html" class="nd-proj-card" id="proj-3d" aria-label="3D Work Projects">
-                    <img src="images/project/3D-Work.jpg" alt="3D Design Visualization Work" loading="lazy"
-                        decoding="async">
+                    <picture class="nd-responsive-pic">
+                <source type="image/avif" srcset="images/project/3D-Work-400w.avif 400w, images/project/3D-Work-800w.avif 800w, images/project/3D-Work.avif 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <source type="image/webp" srcset="images/project/3D-Work-400w.webp 400w, images/project/3D-Work-800w.webp 800w, images/project/3D-Work.webp 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw">
+                <img src="images/project/3D-Work.webp" srcset="images/project/3D-Work-400w.jpg 400w, images/project/3D-Work-800w.jpg 800w, images/project/3D-Work.jpg 1200w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" alt="3D Design Visualization Work" loading="lazy" decoding="async" width="1200" height="896" class="nd-blur-up">
+            </picture>
                     <div class="nd-proj-overlay"></div>
                     <div class="nd-proj-info">
                         <p class="nd-proj-cat">3D Visualisation</p>
@@ -377,8 +399,7 @@
                     <img src="images/company-logo/LIC.png" alt="LIC" loading="lazy" decoding="async">
                 </div>
                 <div class="nd-client-logo">
-                    <img src="images/company-logo/Saraswat-Bank.png" alt="Saraswat Bank" loading="lazy"
-                        decoding="async">
+                    <img src="images/company-logo/Saraswat-Bank.png" alt="Saraswat Bank" loading="lazy" decoding="async">
                 </div>
                 <div class="nd-client-logo">
                     <img src="images/company-logo/capgemini.png" alt="Capgemini" loading="lazy" decoding="async">
@@ -409,8 +430,7 @@
                     <img src="images/company-logo/LIC.png" alt="LIC" loading="lazy" decoding="async">
                 </div>
                 <div class="nd-client-logo">
-                    <img src="images/company-logo/Saraswat-Bank.png" alt="Saraswat Bank" loading="lazy"
-                        decoding="async">
+                    <img src="images/company-logo/Saraswat-Bank.png" alt="Saraswat Bank" loading="lazy" decoding="async">
                 </div>
                 <div class="nd-client-logo">
                     <img src="images/company-logo/capgemini.png" alt="Capgemini" loading="lazy" decoding="async">
@@ -482,7 +502,7 @@
 
     <!-- ══ TESTIMONIALS ════════════════════════════════════════ -->
     <section id="nd-testimonials" class="nd-section-pad" aria-labelledby="testimonials-heading">
-        <div class="nd-testimonials-bg" style="background-image: url('images/background/section-review-bg.jpeg');"
+        <div class="nd-testimonials-bg" style="background-image: url('images/background/section-review-bg.webp');"
             aria-hidden="true"></div>
 
         <div class="nd-container">
@@ -537,10 +557,10 @@
             <div class="nd-cta-inner">
                 <div class="nd-cta-text">
                     <h2>Ready to Transform Your Space?</h2>
-                    <p>Fill in our renovation form and we'll get back to you within 24 hours.</p>
+                    <p>Calculate your renovation investment in real time with our instant budget estimator.</p>
                 </div>
                 <a href="renovation-form.html" class="nd-cta-btn" id="cta-renovation-link">
-                    Start Your Project &nbsp;<i class="fa-solid fa-arrow-right"></i>
+                    Calculate Estimate &nbsp;<i class="fa-solid fa-calculator"></i>
                 </a>
             </div>
         </div>

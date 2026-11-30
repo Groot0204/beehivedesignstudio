@@ -3,13 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Start Your Project – Bee Hive Design Studio</title>
-    <meta name="description" content="Fill in our renovation inquiry form and Bee Hive Design Studio will get back to you within 24 hours with a customised proposal.">
+    <title>Instant Renovation Budget &amp; Cost Estimator – Bee Hive Design Studio</title>
+    <meta name="description" content="Calculate your interior renovation cost in Mumbai instantly with Bee Hive Design Studio's interactive budget estimator. Real-time pricing for residential, corporate & hospitality turnkey interiors.">
     <meta name="author" content="Bee Hive Design Studio">
     <link rel="icon" href="images/BEEHIVE PNG.png" type="image/png">
-    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
-    <link href="css/plugins.css"       rel="stylesheet" type="text/css">
-    <link href="css/new-design.css"    rel="stylesheet" type="text/css">
+    <link href="css/new-design.css" rel="stylesheet" type="text/css">
     <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
     <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -30,7 +28,7 @@
             </ul>
         </nav>
         <div class="nd-nav-cta">
-            <a href="renovation-form.html" class="nd-btn-gold nd-active" style="pointer-events:none;opacity:0.85">Get a Quote</a>
+            <a href="renovation-form.html" class="nd-btn-gold nd-active" style="pointer-events:none;opacity:0.85">Cost Estimator</a>
             <button class="nd-menu-toggle" id="nd-menu-btn" aria-label="Toggle menu" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
@@ -45,169 +43,356 @@
         <li><a href="index.html#nd-services">Services</a></li>
         <li><a href="index.html#nd-projects">Projects</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="renovation-form.html" style="color:var(--gold)">Get a Quote →</a></li>
+        <li><a href="renovation-form.html" style="color:var(--gold)">Cost Estimator →</a></li>
     </ul>
     <div class="nd-mobile-footer"><p>© 2026 Bee Hive Design Studio</p></div>
 </div>
 
 <!-- ══ PAGE SUBHEADER ══════════════════════════════════════ -->
 <div class="nd-subheader" role="banner">
-    <div class="nd-subheader-bg" style="background-image: url('images/background/our-process-bg.jpeg');" aria-hidden="true"></div>
+    <div class="nd-subheader-bg" style="background-image: url('images/background/our-process-bg.webp');" aria-hidden="true"></div>
     <div class="nd-subheader-overlay" aria-hidden="true"></div>
     <div class="nd-subheader-content">
-        <h1>Start Your Project</h1>
+        <h1>Renovation Cost Estimator</h1>
         <nav class="nd-breadcrumb" aria-label="Breadcrumb">
             <a href="index.html">Home</a>
             <span class="sep" aria-hidden="true">/</span>
-            <span aria-current="page">Get a Quote</span>
+            <span aria-current="page">Budget Calculator</span>
         </nav>
     </div>
 </div>
 
-<!-- ══ FORM SECTION ════════════════════════════════════════ -->
-<section class="nd-section-pad" aria-label="Renovation inquiry form">
-    <div class="nd-container" style="max-width:900px">
+<!-- ══ DYNAMIC ESTIMATOR SECTION ═════════════════════════════ -->
+<section class="nd-section-pad" aria-label="Renovation Budget Estimator" id="nd-renovation-calculator">
+    <div class="nd-container nd-calc-container">
 
         <div class="nd-section-header centered nd-reveal">
-            <span class="nd-label">Renovation Inquiry</span>
-            <h2>Tell Us About <em>Your Project</em></h2>
+            <span class="nd-label">Real-Time Estimator</span>
+            <h2>Instant Renovation <em>Cost Calculator</em></h2>
             <div class="nd-divider centered"></div>
-            <p>Fill in the details below and we'll prepare a tailored proposal for you within 24 hours.</p>
+            <p>Configure your space, finishing grade, and turnkey scope to calculate your estimated investment in real time based on prevailing Mumbai architectural benchmarks.</p>
         </div>
 
         <form id="renovation-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
             <input type="hidden" name="access_key" value="33eac8f7-d25d-4d63-a58a-5beaf0150107">
-            <input type="hidden" name="subject"    value="New Renovation Inquiry – Bee Hive Design Studio">
+            <input type="hidden" name="subject"    value="New Renovation Estimate Inquiry – Bee Hive Design Studio">
             <input type="hidden" name="from_name"  value="Bee Hive Design Studio Website">
             <input type="hidden" name="redirect"   value="false">
 
-            <!-- Property Type -->
-            <div style="margin-bottom:40px">
-                <span class="nd-label" style="font-size:0.75rem;margin-bottom:6px">Step 1 &nbsp;—&nbsp; Property Type</span>
-                <h3 style="font-size:1.4rem;margin-bottom:20px">What type of space are we designing?</h3>
-                <div class="nd-radio-grid">
+            <!-- Hidden Calculated Fields -->
+            <input type="hidden" name="Estimated_Investment_Range" id="calc-hidden-estimate" value="₹25.2 Lakhs – ₹33.6 Lakhs">
+            <input type="hidden" name="Finishing_Tier" id="calc-hidden-tier" value="Signature Luxury">
+            <input type="hidden" name="Turnkey_Scope" id="calc-hidden-scopes" value="woodwork, civil, ceiling, flooring, bath, automation, styling">
+            <input type="hidden" name="Estimated_Duration" id="calc-hidden-duration" value="60 – 75 Working Days">
 
-                    <label class="nd-radio-card selected" id="prop-residential">
-                        <input type="radio" name="Property_Type" value="Residential" checked>
-                        <img src="images/background/Residential.jpg" alt="Residential" loading="lazy">
-                        <span>Residential</span>
-                    </label>
+            <div class="nd-calc-layout">
 
-                    <label class="nd-radio-card" id="prop-restaurant">
-                        <input type="radio" name="Property_Type" value="Restaurant & Cafe">
-                        <img src="images/background/Hospitality.jpg" alt="Restaurant & Cafe" loading="lazy">
-                        <span>Restaurant &amp; Cafe</span>
-                    </label>
+                <!-- ══ LEFT COLUMN: CONFIGURATION ══ -->
+                <div class="nd-calc-config">
 
-                    <label class="nd-radio-card" id="prop-office">
-                        <input type="radio" name="Property_Type" value="Office & Corporate">
-                        <img src="images/background/Office.jpg" alt="Office & Corporate" loading="lazy">
-                        <span>Office &amp; Corporate</span>
-                    </label>
+                    <!-- Step 1: Space Typology -->
+                    <div class="nd-calc-section nd-reveal">
+                        <div class="nd-calc-sec-header">
+                            <div class="nd-calc-sec-title">
+                                <span class="nd-calc-step-badge">1</span>
+                                <h3>What Type of Space Are We Designing?</h3>
+                            </div>
+                        </div>
 
-                    <label class="nd-radio-card" id="prop-retail">
-                        <input type="radio" name="Property_Type" value="Retail & Healthcare">
-                        <img src="images/project/Retalis-Healthcare.jpg" alt="Retail & Healthcare" loading="lazy">
-                        <span>Retail &amp; Healthcare</span>
-                    </label>
+                        <div class="nd-radio-grid">
+                            <label class="nd-radio-card selected" id="prop-residential">
+                                <input type="radio" name="Property_Type" value="Residential" checked>
+                                <img src="images/background/Residential.webp" alt="Residential" loading="lazy" class="nd-blur-up">
+                                <span>Residential</span>
+                            </label>
 
-                    <label class="nd-radio-card" id="prop-3d">
-                        <input type="radio" name="Property_Type" value="3D Visualisation">
-                        <img src="images/project/3D-Work.jpg" alt="3D Visualisation" loading="lazy">
-                        <span>3D Visualisation</span>
-                    </label>
+                            <label class="nd-radio-card" id="prop-office">
+                                <input type="radio" name="Property_Type" value="Office & Corporate">
+                                <img src="images/background/Office.webp" alt="Office & Corporate" loading="lazy" class="nd-blur-up">
+                                <span>Office &amp; Corporate</span>
+                            </label>
+
+                            <label class="nd-radio-card" id="prop-restaurant">
+                                <input type="radio" name="Property_Type" value="Restaurant & Cafe">
+                                <img src="images/background/Hospitality.webp" alt="Restaurant & Cafe" loading="lazy" class="nd-blur-up">
+                                <span>Cafe &amp; Dining</span>
+                            </label>
+
+                            <label class="nd-radio-card" id="prop-retail">
+                                <input type="radio" name="Property_Type" value="Retail & Healthcare">
+                                <img src="images/project/Retalis-Healthcare.webp" alt="Retail & Healthcare" loading="lazy" class="nd-blur-up">
+                                <span>Retail / Clinic</span>
+                            </label>
+
+                            <label class="nd-radio-card" id="prop-3d">
+                                <input type="radio" name="Property_Type" value="3D Visualisation">
+                                <img src="images/project/3D-Work.webp" alt="3D Visualisation" loading="lazy" class="nd-blur-up">
+                                <span>3D Walkthrough</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Carpet Area -->
+                    <div class="nd-calc-section nd-reveal">
+                        <div class="nd-calc-sec-header">
+                            <div class="nd-calc-sec-title">
+                                <span class="nd-calc-step-badge">2</span>
+                                <h3>Carpet Area Scale</h3>
+                            </div>
+                            <span class="nd-label" style="font-size:0.7rem;margin:0">Interactive Slider</span>
+                        </div>
+
+                        <div class="nd-slider-box">
+                            <div class="nd-slider-display">
+                                <div class="num-wrap">
+                                    <span class="nd-slider-val" id="nd-slider-display-val">1,200</span>
+                                    <span class="nd-slider-unit">Sq. Ft.</span>
+                                </div>
+                                <div class="nd-slider-input-wrap">
+                                    <label for="nd-calc-num" style="font-size:0.68rem;color:var(--muted);text-transform:uppercase">Direct Input:</label>
+                                    <input type="number" id="nd-calc-num" name="area_size" value="1200" min="200" max="10000" step="25" aria-label="Area size in square feet">
+                                    <span style="font-size:0.8rem;color:var(--gold)">sqft</span>
+                                </div>
+                            </div>
+
+                            <input type="range" class="nd-range-slider" id="nd-calc-range" min="200" max="6000" step="25" value="1200" aria-label="Adjust carpet area slider">
+
+                            <div class="nd-preset-chips">
+                                <button type="button" class="nd-preset-btn" data-area="650">650 sqft (1-2 BHK)</button>
+                                <button type="button" class="nd-preset-btn active" data-area="1200">1,200 sqft (3 BHK)</button>
+                                <button type="button" class="nd-preset-btn" data-area="2000">2,000 sqft (4 BHK / Penthouse)</button>
+                                <button type="button" class="nd-preset-btn" data-area="3500">3,500 sqft (Bespoke Villa / HQ)</button>
+                                <button type="button" class="nd-preset-btn" data-area="5000">5,000+ sqft</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Finishing & Luxury Tier -->
+                    <div class="nd-calc-section nd-reveal">
+                        <div class="nd-calc-sec-header">
+                            <div class="nd-calc-sec-title">
+                                <span class="nd-calc-step-badge">3</span>
+                                <h3>Interior Finishing Tier</h3>
+                            </div>
+                        </div>
+
+                        <div class="nd-tier-grid">
+                            <!-- Tier 1: Essential -->
+                            <div class="nd-tier-card" data-tier="essential">
+                                <div class="nd-tier-header">
+                                    <div class="nd-tier-name">Essential Elegance</div>
+                                    <div class="nd-tier-rate">₹1,400 – ₹1,800 / sqft</div>
+                                </div>
+                                <div class="nd-tier-specs">
+                                    • High-grade anti-scratch acrylic &amp; laminates<br>
+                                    • Quartz kitchen counter &amp; splashback<br>
+                                    • Ambient cove &amp; profile LED lighting<br>
+                                    • Branded soft-close modular fittings
+                                </div>
+                            </div>
+
+                            <!-- Tier 2: Premium (Selected) -->
+                            <div class="nd-tier-card selected" data-tier="premium">
+                                <span class="nd-tier-badge">Most Popular</span>
+                                <div class="nd-tier-header">
+                                    <div class="nd-tier-name">Signature Luxury</div>
+                                    <div class="nd-tier-rate">₹2,100 – ₹2,800 / sqft</div>
+                                </div>
+                                <div class="nd-tier-specs">
+                                    • Natural fluted wood veneers &amp; PU lacquer<br>
+                                    • Architectural lighting &amp; magnetic tracks<br>
+                                    • Hafele / Blum premium drawer systems<br>
+                                    • Master suite custom walk-in wardrobe
+                                </div>
+                            </div>
+
+                            <!-- Tier 3: Ultra Luxe -->
+                            <div class="nd-tier-card" data-tier="luxury">
+                                <span class="nd-tier-badge">Ultra Luxe</span>
+                                <div class="nd-tier-header">
+                                    <div class="nd-tier-name">Bespoke Masterpiece</div>
+                                    <div class="nd-tier-rate">₹3,400 – ₹4,800 / sqft</div>
+                                </div>
+                                <div class="nd-tier-specs">
+                                    • Imported Italian Statuario marble floors<br>
+                                    • PVD gold brass accents &amp; acoustic walls<br>
+                                    • Full-home smart automation &amp; scene lighting<br>
+                                    • Tailored bespoke furniture &amp; art direction
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Renovation Scope Items -->
+                    <div class="nd-calc-section nd-reveal">
+                        <div class="nd-calc-sec-header">
+                            <div class="nd-calc-sec-title">
+                                <span class="nd-calc-step-badge">4</span>
+                                <h3>Turnkey Scope of Work</h3>
+                            </div>
+                            <span class="nd-label" style="font-size:0.7rem;margin:0">Click to Toggle</span>
+                        </div>
+
+                        <div class="nd-scope-grid">
+                            <div class="nd-scope-card selected" data-scope="woodwork">
+                                <div class="nd-scope-check"><i class="fa-solid fa-check"></i></div>
+                                <div class="nd-scope-info">
+                                    <h4>Modular Woodwork &amp; Cabinetry</h4>
+                                    <p>Kitchen island, tall units, bedroom wardrobes &amp; console</p>
+                                </div>
+                            </div>
+
+                            <div class="nd-scope-card selected" data-scope="civil">
+                                <div class="nd-scope-check"><i class="fa-solid fa-check"></i></div>
+                                <div class="nd-scope-info">
+                                    <h4>Civil Work &amp; Structural Planning</h4>
+                                    <p>Masonry alterations, wall demolition &amp; plastering</p>
+                                </div>
+                            </div>
+
+                            <div class="nd-scope-card selected" data-scope="ceiling">
+                                <div class="nd-scope-check"><i class="fa-solid fa-check"></i></div>
+                                <div class="nd-scope-info">
+                                    <h4>False Ceiling &amp; Lighting Design</h4>
+                                    <p>Gyproc designer ceiling, cove illumination &amp; spotlights</p>
+                                </div>
+                            </div>
+
+                            <div class="nd-scope-card selected" data-scope="flooring">
+                                <div class="nd-scope-check"><i class="fa-solid fa-check"></i></div>
+                                <div class="nd-scope-info">
+                                    <h4>Flooring &amp; Wall Cladding</h4>
+                                    <p>Italian marble polishing, wooden deck &amp; slab tiling</p>
+                                </div>
+                            </div>
+
+                            <div class="nd-scope-card selected" data-scope="bath">
+                                <div class="nd-scope-check"><i class="fa-solid fa-check"></i></div>
+                                <div class="nd-scope-info">
+                                    <h4>Luxury Bathroom Renovation</h4>
+                                    <p>Concealed diverters, frameless glass cubicles &amp; vanities</p>
+                                </div>
+                            </div>
+
+                            <div class="nd-scope-card selected" data-scope="automation">
+                                <div class="nd-scope-check"><i class="fa-solid fa-check"></i></div>
+                                <div class="nd-scope-info">
+                                    <h4>Smart Home &amp; Automation</h4>
+                                    <p>Motorized drapery, smart mood lighting &amp; keyless access</p>
+                                </div>
+                            </div>
+
+                            <div class="nd-scope-card selected" data-scope="styling" style="grid-column: 1 / -1">
+                                <div class="nd-scope-check"><i class="fa-solid fa-check"></i></div>
+                                <div class="nd-scope-info">
+                                    <h4>Soft Furnishings, Wallpaper &amp; Curatorial Styling</h4>
+                                    <p>Custom upholstery, sheer curtains, textured wallpaper &amp; bespoke accent styling</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 5: Personal Details & Booking -->
+                    <div class="nd-calc-section nd-reveal" id="step-details">
+                        <div class="nd-calc-sec-header">
+                            <div class="nd-calc-sec-title">
+                                <span class="nd-calc-step-badge">5</span>
+                                <h3>Finalize &amp; Book Site Consultation</h3>
+                            </div>
+                        </div>
+
+                        <div class="nd-form">
+                            <div class="nd-form-row">
+                                <div class="nd-field">
+                                    <label for="reno-name">Full Name *</label>
+                                    <input type="text" id="reno-name" name="name" placeholder="Your name" required autocomplete="name">
+                                </div>
+                                <div class="nd-field">
+                                    <label for="reno-email">Email Address *</label>
+                                    <input type="email" id="reno-email" name="email" placeholder="your@email.com" required autocomplete="email">
+                                </div>
+                            </div>
+                            <div class="nd-form-row">
+                                <div class="nd-field">
+                                    <label for="reno-phone">Phone Number *</label>
+                                    <input type="tel" id="reno-phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel">
+                                </div>
+                                <div class="nd-field">
+                                    <label for="reno-city">Project Location / City</label>
+                                    <input type="text" id="reno-city" name="city" placeholder="e.g. Bandra, Mumbai">
+                                </div>
+                            </div>
+                            <div class="nd-field">
+                                <label for="reno-message">Additional Notes or Design Preferences</label>
+                                <textarea id="reno-message" name="message" rows="4" placeholder="Tell us about your floor plan, possession timeline, preferred palette, or specific designer expectations…"></textarea>
+                            </div>
+
+                            <!-- reCAPTCHA -->
+                            <div class="g-recaptcha" data-sitekey="6LesutAsAAAAAJvCGTn_bais4HTUAmFQx5xHV0fc"></div>
+
+                            <div>
+                                <button type="submit" id="reno-submit" class="nd-btn-gold" style="width:100%;justify-content:center;padding:16px;">
+                                    Lock In My Estimate &amp; Book Site Visit &nbsp;<i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+
+                            <div id="form-result" style="display:none"></div>
+                        </div>
+                    </div>
 
                 </div>
-            </div>
 
-            <!-- Area & Budget -->
-            <div style="margin-bottom:40px">
-                <span class="nd-label" style="font-size:0.75rem;margin-bottom:6px">Step 2 &nbsp;—&nbsp; Space Details</span>
-                <h3 style="font-size:1.4rem;margin-bottom:24px">Size &amp; Budget</h3>
-                <div class="nd-form">
-                    <div class="nd-form-row">
-                        <div class="nd-field">
-                            <label for="area-size">Area Size</label>
-                            <input type="number" id="area-size" name="area_size" placeholder="e.g. 1200" min="1" inputmode="decimal">
+                <!-- ══ RIGHT COLUMN: STICKY HUD ══ -->
+                <div class="nd-calc-sidebar">
+                    <div class="nd-hud-card nd-reveal">
+                        <span class="nd-hud-label">ESTIMATED INVESTMENT RANGE</span>
+                        <div class="nd-hud-price-range" id="nd-hud-range">₹25.2 L – ₹33.6 L</div>
+                        <div class="nd-hud-price-exact" id="nd-hud-exact">Approx. ₹25,20,000 to ₹33,60,000</div>
+
+                        <div class="nd-hud-stats-row">
+                            <div class="nd-hud-stat-item">
+                                <span class="val" id="nd-hud-rate">₹2,450 / sqft</span>
+                                <span class="lbl">Avg Turnkey Rate</span>
+                            </div>
+                            <div class="nd-hud-stat-item">
+                                <span class="val" id="nd-hud-duration">60 – 75 Days</span>
+                                <span class="lbl">Estimated Delivery</span>
+                            </div>
                         </div>
-                        <div class="nd-field">
-                            <label for="unit-size">Unit</label>
-                            <select id="unit-size" name="unit_size">
-                                <option value="sqft">Square Feet (sqft)</option>
-                                <option value="sqm">Square Metres (sqm)</option>
-                                <option value="ft">Feet (ft)</option>
-                            </select>
+
+                        <span class="nd-hud-label" style="font-size:0.62rem;margin-bottom:10px">ESTIMATED COST DISTRIBUTION</span>
+                        <div class="nd-breakdown-bar">
+                            <div class="nd-bar-woodwork" style="width:40%"></div>
+                            <div class="nd-bar-civil" style="width:25%"></div>
+                            <div class="nd-bar-ceiling" style="width:18%"></div>
+                            <div class="nd-bar-finishes" style="width:17%"></div>
                         </div>
-                    </div>
-                    <div class="nd-form-row">
-                        <div class="nd-field">
-                            <label for="budget">Renovation Budget</label>
-                            <select id="budget" name="budget">
-                                <option value="">Select a budget range</option>
-                                <option value="Under 5 Lakh">Under ₹5 Lakh</option>
-                                <option value="5-10 Lakh">₹5 – 10 Lakh</option>
-                                <option value="10-20 Lakh">₹10 – 20 Lakh</option>
-                                <option value="20-50 Lakh">₹20 – 50 Lakh</option>
-                                <option value="Above 50 Lakh">Above ₹50 Lakh</option>
-                            </select>
+
+                        <div class="nd-breakdown-legend">
+                            <span><i class="nd-legend-dot" style="background:#c8a96e"></i> Woodwork (40%)</span>
+                            <span><i class="nd-legend-dot" style="background:#9c8454"></i> Civil / Floors (25%)</span>
+                            <span><i class="nd-legend-dot" style="background:#705f3c"></i> Ceiling/Light (18%)</span>
+                            <span><i class="nd-legend-dot" style="background:#4a3e26"></i> Styling/Paint (17%)</span>
                         </div>
-                        <div class="nd-field">
-                            <label for="timeline">Preferred Timeline</label>
-                            <select id="timeline" name="timeline">
-                                <option value="">When do you need it done?</option>
-                                <option value="Within 1 Month">Within 1 Month</option>
-                                <option value="1-3 Months">1 – 3 Months</option>
-                                <option value="3-6 Months">3 – 6 Months</option>
-                                <option value="6+ Months">6+ Months / Flexible</option>
-                            </select>
+
+                        <div class="nd-hud-actions">
+                            <button type="button" class="nd-btn-gold" id="nd-lock-quote-btn" style="width:100%;justify-content:center;">
+                                Proceed with this Estimate &nbsp;<i class="fa-solid fa-arrow-down"></i>
+                            </button>
+
+                            <a href="#" class="nd-whatsapp-btn" id="nd-calc-whatsapp-btn" target="_blank" rel="noopener">
+                                <i class="fa-brands fa-whatsapp" style="font-size:1.15rem"></i>
+                                Instant WhatsApp Quote
+                            </a>
                         </div>
+
+                        <p class="nd-hud-note">
+                            * Real-time calculation calibrated to Mumbai luxury standards. Final quotation formalized after architectural site audit.
+                        </p>
                     </div>
                 </div>
+
             </div>
-
-            <!-- Personal Details -->
-            <div style="margin-bottom:40px">
-                <span class="nd-label" style="font-size:0.75rem;margin-bottom:6px">Step 3 &nbsp;—&nbsp; Your Details</span>
-                <h3 style="font-size:1.4rem;margin-bottom:24px">How can we reach you?</h3>
-                <div class="nd-form">
-                    <div class="nd-form-row">
-                        <div class="nd-field">
-                            <label for="reno-name">Full Name *</label>
-                            <input type="text" id="reno-name" name="name" placeholder="Your name" required autocomplete="name">
-                        </div>
-                        <div class="nd-field">
-                            <label for="reno-email">Email Address *</label>
-                            <input type="email" id="reno-email" name="email" placeholder="your@email.com" required autocomplete="email">
-                        </div>
-                    </div>
-                    <div class="nd-form-row">
-                        <div class="nd-field">
-                            <label for="reno-phone">Phone Number *</label>
-                            <input type="tel" id="reno-phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel">
-                        </div>
-                        <div class="nd-field">
-                            <label for="reno-city">City / Location</label>
-                            <input type="text" id="reno-city" name="city" placeholder="e.g. Mumbai">
-                        </div>
-                    </div>
-                    <div class="nd-field">
-                        <label for="reno-message">Tell us about your project</label>
-                        <textarea id="reno-message" name="message" rows="5" placeholder="Describe your space, style preferences, special requirements…"></textarea>
-                    </div>
-
-                    <!-- reCAPTCHA -->
-                    <div class="g-recaptcha" data-sitekey="6LesutAsAAAAAJvCGTn_bais4HTUAmFQx5xHV0fc"></div>
-
-                    <div>
-                        <button type="submit" id="reno-submit" class="nd-btn-gold">
-                            Submit Inquiry &nbsp;<i class="fa-solid fa-arrow-right"></i>
-                        </button>
-                    </div>
-
-                    <div id="form-result" style="display:none"></div>
-                </div>
-            </div>
-
         </form>
     </div>
 </section>
@@ -275,15 +460,18 @@
 <script src="js/new-design.js"></script>
 <script>
 (function () {
-    // Radio card selection
-    document.querySelectorAll('.nd-radio-card').forEach(function (card) {
-        card.addEventListener('click', function () {
-            document.querySelectorAll('.nd-radio-card').forEach(function (c) { c.classList.remove('selected'); });
-            card.classList.add('selected');
-            var radio = card.querySelector('input[type="radio"]');
-            if (radio) radio.checked = true;
+    // Smooth scroll for proceed button
+    var lockBtn = document.getElementById('nd-lock-quote-btn');
+    if (lockBtn) {
+        lockBtn.addEventListener('click', function () {
+            var target = document.getElementById('step-details');
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                var nameInput = document.getElementById('reno-name');
+                if (nameInput) setTimeout(function () { nameInput.focus(); }, 400);
+            }
         });
-    });
+    }
 
     // Form submission
     var form   = document.getElementById('renovation-form');
@@ -304,22 +492,24 @@
         }
 
         var originalText = btn.innerHTML;
-        btn.innerHTML = 'Submitting… <i class="fa-solid fa-spinner fa-spin"></i>';
+        btn.innerHTML = 'Submitting Estimate… <i class="fa-solid fa-spinner fa-spin"></i>';
         btn.disabled  = true;
         result.style.display = 'none';
 
         var data = {
             access_key:  form.access_key.value,
-            name:        form.reno_name ? form.reno_name.value : (form.name ? form.name.value : ''),
-            email:       form.reno_email ? form.reno_email.value : (form.email ? form.email.value : ''),
-            phone:       form.reno_phone ? form.reno_phone.value : '',
+            subject:     'New Estimate Inquiry: ' + (form.querySelector('input[name="Property_Type"]:checked') ? form.querySelector('input[name="Property_Type"]:checked').value : 'Residential') + ' (' + (document.getElementById('nd-calc-num') ? document.getElementById('nd-calc-num').value : '') + ' sqft)',
+            name:        form.name ? form.name.value : '',
+            email:       form.email ? form.email.value : '',
+            phone:       form.phone ? form.phone.value : '',
+            city:        form.city ? form.city.value : '',
             Property_Type: (function () { var r = form.querySelector('input[name="Property_Type"]:checked'); return r ? r.value : ''; })(),
-            area_size:   form.area_size ? form.area_size.value : '',
-            unit_size:   form.unit_size ? form.unit_size.value : '',
-            budget:      form.budget    ? form.budget.value    : '',
-            timeline:    form.timeline  ? form.timeline.value  : '',
-            city:        form.city      ? form.city.value      : '',
-            message:     form.message   ? form.message.value   : '',
+            Carpet_Area_SqFt: document.getElementById('nd-calc-num') ? document.getElementById('nd-calc-num').value : '',
+            Estimated_Investment_Range: document.getElementById('calc-hidden-estimate') ? document.getElementById('calc-hidden-estimate').value : '',
+            Finishing_Tier: document.getElementById('calc-hidden-tier') ? document.getElementById('calc-hidden-tier').value : '',
+            Turnkey_Scope: document.getElementById('calc-hidden-scopes') ? document.getElementById('calc-hidden-scopes').value : '',
+            Estimated_Duration: document.getElementById('calc-hidden-duration') ? document.getElementById('calc-hidden-duration').value : '',
+            message:     form.message ? form.message.value : '',
             'g-recaptcha-response': captchaResp
         };
 
@@ -331,10 +521,8 @@
           .then(function (d) {
             if (d.success) {
                 result.className = 'nd-form-msg success';
-                result.textContent = '✓ Thank you! We\'ve received your inquiry and will contact you within 24 hours.';
+                result.textContent = '✓ Estimate locked! We\'ve received your detailed specification and will prepare a customized architectural presentation within 24 hours.';
                 form.reset();
-                document.querySelectorAll('.nd-radio-card').forEach(function (c) { c.classList.remove('selected'); });
-                document.querySelector('.nd-radio-card').classList.add('selected');
                 if (typeof grecaptcha !== 'undefined') grecaptcha.reset();
             } else {
                 result.className = 'nd-form-msg error';
@@ -343,7 +531,7 @@
             result.style.display = 'block';
         }).catch(function () {
             result.className = 'nd-form-msg error';
-            result.textContent = 'Connection error. Please email info@bhivedesignstudio.com or call 022 4969 1149.';
+            result.textContent = 'Connection error. Please call us directly at 022 4969 1149 or email info@bhivedesignstudio.com';
             result.style.display = 'block';
         }).finally(function () {
             btn.innerHTML = originalText;

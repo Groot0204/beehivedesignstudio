@@ -14,7 +14,6 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
 ---
@@ -32,11 +31,12 @@ Engineered with modern vanilla web technologies, the platform delivers a high-co
 - **🎨 Modern Luxury Aesthetics**: Signature dark-mode design system paired with warm gold accents (`#d4af37`), smooth preloader animations, glassmorphism UI overlays, and sleek micro-interactions.
 - **🖼️ Image-Led Project Galleries**: Comprehensive project case-studies with high-resolution image lightboxes and interactive sliders.
 - **🏢 Multi-Category Portfolio**: Organized galleries spanning corporate HQs, luxury master suites, boutique cafes, healthcare clinics, and 3D architectural renders.
-- **📝 Interactive Renovation Estimator**: Dedicated quote request engine (`renovation-form.html`) allowing prospective clients to submit room counts, scope, timeline, and budget preferences.
+- **💰 Instant Renovation Cost Calculator**: Real-time interactive budget estimator engine (`renovation-form.html`) featuring an interactive carpet area slider (sqft), luxury finishing tiers (Essential, Signature Luxury, Bespoke Masterpiece), turnkey scope toggles, live cost breakdown distribution, timeline estimation, and one-click WhatsApp quotation dispatch.
 - **✉️ Serverless Contact Form**: Integrated with **Web3Forms API** and **Google reCAPTCHA** for reliable, spam-protected lead delivery directly to the design team.
 - **📱 Fully Responsive Layout**: Fluid design engineered for mobile, tablet, desktop, and ultra-wide displays with an off-canvas mobile navigation overlay.
 - **📈 Performance & Web Analytics**: Integrated **Vercel Web Analytics** and **Speed Insights** for monitoring visitor engagement and performance metrics.
 - **⚡ Lightweight Execution**: Pure Vanilla JavaScript (v2.0) with zero heavy runtime framework overhead for near-instant page loads.
+- **🖼️ Next-Gen Image Optimization**: Automated AVIF/WebP pipeline with responsive `srcset` (1200w, 800w, 400w), blur-up placeholders (LQIP), and zero CLS layout dimensions. Saves 50–92% image bandwidth on mobile devices.
 
 ---
 
@@ -45,8 +45,9 @@ Engineered with modern vanilla web technologies, the platform delivers a high-co
 | Category | Technology / Tool | Description |
 | :--- | :--- | :--- |
 | **Markup & Semantics** | HTML5 | Accessible, SEO-optimized markup with OpenGraph social metadata |
-| **Styling & Layout** | CSS3, Bootstrap Grid | Custom CSS variables, responsive grid system, modern glassmorphism |
+| **Styling & Layout** | CSS3 (Pure Custom Design System) | Modern CSS variables, flexbox & grid system, glassmorphism |
 | **Scripting & Logic** | Vanilla JavaScript (ES6+) | Custom light-weight scripts (`js/new-design.js`) for sliders, counters & menus |
+| **Media & Optimization** | WebP, AVIF, Pillow Pipeline | Responsive picture elements (`srcset`), LQIP blur-up placeholders, automated pipeline (`scripts/`) |
 | **Forms & Security** | Web3Forms, Google reCAPTCHA | Serverless email form handling with reCAPTCHA anti-spam protection |
 | **Analytics** | Vercel Insights | Real-time performance tracking and Web Analytics |
 | **Deployment** | Vercel | Global CDN deployment with automatic SSL |
@@ -86,9 +87,7 @@ Bee Hive Design Studio/
 │   └── 📄 wipro.projects.html              # Wipro Corporate Office Gallery
 │
 ├── 📂 css/                            # Stylesheets
-│   ├── 📄 bootstrap.min.css           # Bootstrap Grid Utilities
-│   ├── 📄 plugins.css                 # Carousel & Lightbox Vendor Styles
-│   └── 📄 new-design.css              # Core Design Tokens, Utilities & Theme Styles
+│   └── 📄 new-design.css              # Core Design Tokens, Utilities & Theme Styles (Zero-bloat)
 │
 ├── 📂 js/                             # Frontend Logic
 │   └── 📄 new-design.js               # Main Application Script (Vanilla JS v2.0)

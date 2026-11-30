@@ -57,6 +57,19 @@ a { color: inherit; text-decoration: none; transition: color 0.3s ease; }
 img { max-width: 100%; height: auto; display: block; }
 ul { list-style: none; }
 
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
 ::selection { background: var(--gold); color: var(--dark); }
 
 /* ------------------------------------------------
@@ -1194,7 +1207,12 @@ p { font-family: var(--font-sans); font-weight: 300; color: var(--muted); line-h
 /* ------------------------------------------------
    20. PROJECT CATEGORY LIST
    ------------------------------------------------ */
-.nd-projects-list { background: var(--dark); }
+.nd-proj-list,
+.nd-projects-list {
+  background: var(--dark);
+  display: flex;
+  flex-direction: column;
+}
 
 .nd-proj-preview {
   display: grid;
@@ -1608,6 +1626,524 @@ p { font-family: var(--font-sans); font-weight: 300; color: var(--muted); line-h
   #nd-modal-img { max-width: 95vw; }
 }
 
+/* ------------------------------------------------
+   22. RESPONSIVE PICTURES & BLUR-UP PLACEHOLDERS
+   ------------------------------------------------ */
+picture.nd-responsive-pic,
+.nd-service-img-wrap picture,
+.nd-proj-card picture,
+.nd-preview-img-wrap picture,
+.nd-gallery-item picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+picture.nd-responsive-pic img,
+.nd-service-img-wrap picture img,
+.nd-proj-card picture img,
+.nd-preview-img-wrap picture img,
+.nd-gallery-item picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Luxury Editorial Blur-up Transition */
+.nd-blur-up {
+  opacity: 0;
+  filter: blur(14px);
+  transition: opacity 0.6s var(--ease), filter 0.6s var(--ease);
+  will-change: filter, opacity;
+}
+
+.nd-blur-up.loaded {
+  opacity: 1;
+  filter: blur(0);
+}
+
 @media (max-width: 480px) {
   .nd-radio-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ------------------------------------------------
+   25. DYNAMIC RENOVATION ESTIMATOR
+   ------------------------------------------------ */
+.nd-calc-container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.nd-calc-layout {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.nd-calc-section {
+  background: var(--dark-surface);
+  border: 1px solid var(--dark-border);
+  padding: clamp(24px, 4vw, 36px);
+  margin-bottom: 28px;
+  position: relative;
+  transition: border-color 0.3s ease;
+}
+
+.nd-calc-section:hover {
+  border-color: rgba(200, 169, 110, 0.4);
+}
+
+.nd-calc-sec-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--dark-border);
+  padding-bottom: 14px;
+}
+
+.nd-calc-sec-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nd-calc-step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 0.72rem;
+  font-weight: 600;
+  border-radius: 50%;
+}
+
+.nd-calc-sec-header h3 {
+  font-size: 1.25rem;
+  margin: 0;
+  color: var(--white);
+}
+
+/* Area Slider Styling */
+.nd-slider-box {
+  background: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  padding: 24px;
+  margin-top: 14px;
+}
+
+.nd-slider-display {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.nd-slider-display .num-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.nd-slider-val {
+  font-family: var(--font-serif);
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.nd-slider-unit {
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.nd-slider-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--dark-elevated);
+  border: 1px solid var(--dark-border);
+  padding: 4px 12px;
+}
+
+.nd-slider-input-wrap input {
+  width: 90px;
+  border: none;
+  background: transparent;
+  color: var(--white);
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: right;
+  outline: none;
+}
+
+/* Custom Gold Range Track */
+.nd-range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: var(--dark-border);
+  outline: none;
+  border-radius: 3px;
+  margin: 16px 0 20px 0;
+  cursor: pointer;
+}
+
+.nd-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--gold);
+  cursor: pointer;
+  border: 2px solid var(--dark);
+  box-shadow: 0 0 12px rgba(200, 169, 110, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nd-range-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+  box-shadow: 0 0 18px rgba(200, 169, 110, 0.9);
+}
+
+.nd-range-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--gold);
+  cursor: pointer;
+  border: 2px solid var(--dark);
+  box-shadow: 0 0 12px rgba(200, 169, 110, 0.6);
+}
+
+/* Quick Area Preset Buttons */
+.nd-preset-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.nd-preset-btn {
+  background: var(--dark-elevated);
+  border: 1px solid var(--dark-border);
+  color: var(--muted);
+  font-size: 0.76rem;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: var(--font-sans);
+  border-radius: 2px;
+}
+
+.nd-preset-btn:hover,
+.nd-preset-btn.active {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(200, 169, 110, 0.08);
+}
+
+/* Finishing Tiers Grid */
+.nd-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.nd-tier-card {
+  position: relative;
+  background: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  padding: 22px 18px;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nd-tier-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.nd-tier-card.selected {
+  border-color: var(--gold);
+  background: linear-gradient(180deg, rgba(200, 169, 110, 0.12) 0%, rgba(20, 20, 20, 0.95) 100%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.nd-tier-badge {
+  position: absolute;
+  top: -10px;
+  right: 14px;
+  background: var(--gold);
+  color: var(--dark);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 2px;
+}
+
+.nd-tier-header {
+  margin-bottom: 14px;
+}
+
+.nd-tier-name {
+  font-size: 1.05rem;
+  font-family: var(--font-serif);
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.nd-tier-rate {
+  font-size: 0.8rem;
+  color: var(--gold);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.nd-tier-specs {
+  font-size: 0.74rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Scope Items Grid */
+.nd-scope-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.nd-scope-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.nd-scope-card:hover {
+  border-color: rgba(200, 169, 110, 0.5);
+}
+
+.nd-scope-card.selected {
+  border-color: var(--gold);
+  background: rgba(200, 169, 110, 0.06);
+}
+
+.nd-scope-check {
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--dark-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: var(--transition);
+  font-size: 0.7rem;
+}
+
+.nd-scope-card.selected .nd-scope-check {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--dark);
+}
+
+.nd-scope-info h4 {
+  font-size: 0.86rem;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 2px;
+}
+
+.nd-scope-info p {
+  font-size: 0.74rem;
+  color: var(--muted);
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* ── STICKY ESTIMATE HUD / SIDEBAR ─────────── */
+.nd-calc-sidebar {
+  position: sticky;
+  top: 100px;
+}
+
+.nd-hud-card {
+  background: linear-gradient(160deg, #181818 0%, #111111 100%);
+  border: 1px solid var(--gold);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6), 0 0 30px rgba(200, 169, 110, 0.12);
+  padding: 32px 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.nd-hud-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold-light), var(--gold));
+}
+
+.nd-hud-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.nd-hud-price-range {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  color: var(--white);
+  font-weight: 600;
+  line-height: 1.1;
+  margin-bottom: 6px;
+  letter-spacing: -0.01em;
+}
+
+.nd-hud-price-exact {
+  font-size: 0.84rem;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+  margin-bottom: 20px;
+}
+
+.nd-hud-stats-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--dark-border);
+  border-bottom: 1px solid var(--dark-border);
+  margin-bottom: 22px;
+}
+
+.nd-hud-stat-item .val {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  display: block;
+}
+
+.nd-hud-stat-item .lbl {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+/* Cost Breakdown Progress Bar */
+.nd-breakdown-bar {
+  display: flex;
+  height: 8px;
+  width: 100%;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: var(--dark-elevated);
+}
+
+.nd-bar-woodwork { background: #c8a96e; transition: width 0.4s ease; }
+.nd-bar-civil    { background: #9c8454; transition: width 0.4s ease; }
+.nd-bar-ceiling  { background: #705f3c; transition: width 0.4s ease; }
+.nd-bar-finishes { background: #4a3e26; transition: width 0.4s ease; }
+
+.nd-breakdown-legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.nd-breakdown-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nd-legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Action Buttons in HUD */
+.nd-hud-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nd-whatsapp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 20px;
+  background: #25D366;
+  color: #0b2212 !important;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: var(--transition);
+  border: 1px solid #25D366;
+  text-decoration: none;
+}
+
+.nd-whatsapp-btn:hover {
+  background: transparent;
+  color: #25D366 !important;
+}
+
+.nd-hud-note {
+  font-size: 0.7rem;
+  color: var(--muted-dark);
+  text-align: center;
+  margin-top: 14px;
+  line-height: 1.4;
+}
+
+@media (max-width: 1024px) {
+  .nd-calc-layout { grid-template-columns: 1fr; }
+  .nd-calc-sidebar { position: static; order: -1; }
+  .nd-tier-grid { grid-template-columns: 1fr; }
+  .nd-scope-grid { grid-template-columns: 1fr; }
 }
