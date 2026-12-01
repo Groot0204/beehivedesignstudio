@@ -62,7 +62,7 @@ Bee Hive Design Studio/
 ├── 📄 contact.html                    # Contact Hub & Inquiry Form
 ├── 📄 renovation-form.html            # Multi-Step Renovation Budget & Quote Estimator
 │
-├── 📂 Category Hubs & Project Galleries
+├── 📂 category-hubs/                  # Category Hubs & Project Galleries
 │   ├── 📄 residential-project.html          # Residential Design Overview Hub
 │   ├── 📄 corporate.projects.html           # Corporate & Commercial Hub
 │   ├── 📄 corporate-office-project.html     # Corporate Office Showcase
@@ -70,7 +70,7 @@ Bee Hive Design Studio/
 │   ├── 📄 restaurent-cafe-project.html      # Restaurant & Cafe Design Hub
 │   └── 📄 3d-work.html                      # 3D Renders & Virtual Walkthroughs Hub
 │
-├── 📂 Case Study Pages
+├── 📂 case-studies/                   # Case Study Pages
 │   ├── 📄 3d-residential.projects.html     # 3D Residential Renderings Gallery
 │   ├── 📄 abloy.projects.html              # ASSA ABLOY Corporate Office
 │   ├── 📄 brakefree-cafe.html              # BrakeFree Automotive Cafe
@@ -92,14 +92,19 @@ Bee Hive Design Studio/
 ├── 📂 js/                             # Frontend Logic
 │   └── 📄 new-design.js               # Main Application Script (Vanilla JS v2.0)
 │
+├── 📂 scripts/                        # Build & Image Optimization Scripts
+│   ├── 📄 optimize_images.py          # Automated AVIF/WebP & responsive srcset generator
+│   └── 📄 update_html_images.py       # Responsive <picture> & blur-up HTML updater
+│
 └── 📂 images/                         # Project Imagery & Graphic Assets
     ├── 📄 BEEHIVE Header LOGO.png
     ├── 📄 BEEHIVE PNG.png
     ├── 📂 background/                 # Header & Subheader Backgrounds
-    ├── 📂 company logo/               # Client Corporate Logos
+    ├── 📂 company-logo/               # Client Corporate Logos
     ├── 📂 project/                    # Case Study Photographs & Renderings
     ├── 📂 projects_lux/               # High-Resolution Luxury Portfolio Media
-    └── 📂 slider/                     # Landing Page Hero Slider Images
+    ├── 📂 slider/                     # Landing Page Hero Slider Images
+    └── 📂 ui/                         # UI Icons & Controls
 ```
 
 ---
@@ -111,22 +116,22 @@ Bee Hive Design Studio/
 | **Home** | `index.html` | Studio philosophy, full services list, process overview, featured projects, and client testimonials |
 | **Contact** | `contact.html` | Interactive studio location map, contact details, and direct messaging form |
 | **Estimator** | `renovation-form.html` | Interactive budget, room requirement, and project estimation tool |
-| **Residential** | `residential-project.html` | Luxury home interiors, living room layouts, and master suite showcases |
-| | `pune.projects.html` | Pune private residence architectural design |
-| | `vanity.projects.html` | Bespoke master bedroom & luxury dressing room suite |
-| **Corporate** | `wipro.projects.html` | Wipro corporate workspace redesign |
-| | `abloy.projects.html` | ASSA ABLOY regional office interiors |
-| | `ness.projects.html` | Ness Digital Engineering tech workspace |
-| | `ttec.projects.html` | TTEC enterprise operations facility |
-| | `providence.projects.html` | Providence Global Center India office |
-| | `shipping.projects.html` | Maritime logistics corporate headquarters |
-| **Retail & Care** | `title-waves.projects.html` | Title Waves flagship bookstore interior |
-| | `p4c.projects.html` | P4C retail experience store |
-| | `dispensary.projects.html` | Modern medical dispensary & wellness clinic |
-| **Hospitality** | `cafe-vile-parle.html` | Boutique urban cafe in Vile Parle, Mumbai |
-| | `brakefree-cafe.html` | Industrial automotive-themed specialty cafe |
-| **3D Renders** | `3d-work.html` | Photorealistic 3D architectural renderings and spatial modeling |
-| | `3d-residential.projects.html` | 3D residential concept visualizations |
+| **Residential** | `category-hubs/residential-project.html` | Luxury home interiors, living room layouts, and master suite showcases |
+| | `case-studies/pune.projects.html` | Pune private residence architectural design |
+| | `case-studies/vanity.projects.html` | Bespoke master bedroom & luxury dressing room suite |
+| **Corporate** | `case-studies/wipro.projects.html` | Wipro corporate workspace redesign |
+| | `case-studies/abloy.projects.html` | ASSA ABLOY regional office interiors |
+| | `case-studies/ness.projects.html` | Ness Digital Engineering tech workspace |
+| | `case-studies/ttec.projects.html` | TTEC enterprise operations facility |
+| | `case-studies/providence.projects.html` | Providence Global Center India office |
+| | `case-studies/shipping.projects.html` | Maritime logistics corporate headquarters |
+| **Retail & Care** | `case-studies/title-waves.projects.html` | Title Waves flagship bookstore interior |
+| | `case-studies/p4c.projects.html` | P4C retail experience store |
+| | `case-studies/dispensary.projects.html` | Modern medical dispensary & wellness clinic |
+| **Hospitality** | `case-studies/cafe-vile-parle.html` | Boutique urban cafe in Vile Parle, Mumbai |
+| | `case-studies/brakefree-cafe.html` | Industrial automotive-themed specialty cafe |
+| **3D Renders** | `category-hubs/3d-work.html` | Photorealistic 3D architectural renderings and spatial modeling |
+| | `case-studies/3d-residential.projects.html` | 3D residential concept visualizations |
 
 ---
 

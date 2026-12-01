@@ -160,12 +160,16 @@ def process_html_file(file_path):
         return True
     return False
 
-# Run over all HTML files
+# Run over all HTML files across root, category-hubs, and case-studies
 updated = 0
-for f in sorted(os.listdir(".")):
-    if f.endswith(".html"):
-        if process_html_file(f):
-            print(f"Updated responsive images in: {f}")
-            updated += 1
+for html_dir in [".", "category-hubs", "case-studies"]:
+    if not os.path.isdir(html_dir):
+        continue
+    for f in sorted(os.listdir(html_dir)):
+        if f.endswith(".html"):
+            path = f if html_dir == "." else os.path.join(html_dir, f)
+            if process_html_file(path):
+                print(f"Updated responsive images in: {path}")
+                updated += 1
 
 print(f"\nDone! Updated {updated} HTML files with responsive <picture> & blur-up markup.")
