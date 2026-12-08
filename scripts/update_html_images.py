@@ -1,5 +1,5 @@
 """
-Updates HTML files to use responsive <picture> elements with AVIF, WebP,
+Updates HTML files to use WebP-only responsive <img> elements with
 responsive srcset, sizes, explicit width/height (CLS prevention), and blur-up loading.
 """
 
@@ -31,26 +31,50 @@ def build_picture_tag(orig_src, alt_text, sizes_attr, extra_img_classes="nd-blur
     w = info["width"]
     h = info["height"]
 
-    avif_srcset = build_srcset(base_no_ext, "avif", info)
     webp_srcset = build_srcset(base_no_ext, "webp", info)
-    orig_ext = os.path.splitext(norm_src)[1].lstrip(".")
-    fallback_srcset = build_srcset(base_no_ext, orig_ext, info)
 
-    picture_html = (
-        f'<picture class="nd-responsive-pic">\n'
-        f'                <source type="image/avif" srcset="{avif_srcset}" sizes="{sizes_attr}">\n'
-        f'                <source type="image/webp" srcset="{webp_srcset}" sizes="{sizes_attr}">\n'
-        f'                <img src="{base_no_ext}.webp" srcset="{fallback_srcset}" sizes="{sizes_attr}" '
-        f'alt="{alt_text}" loading="lazy" decoding="async" width="{w}" height="{h}" class="{extra_img_classes}">\n'
-        f'            </picture>'
+    return (
+        f'<img src="{base_no_ext}.webp" srcset="{webp_srcset}" sizes="{sizes_attr}" '
+        f'alt="{alt_text}" loading="lazy" decoding="async" width="{w}" height="{h}" class="{extra_img_classes}">'
     )
-    return picture_html
 
 def process_html_file(file_path):
     with open(file_path, "r", encoding="utf-8") as f:
         content = f.read()
 
     orig_content = content
+
+    # 0. Convert existing <picture class="nd-responsive-pic">...</picture> to WebP-only <img>
+    def replace_existing_picture(match):
+        block = match.group(0)
+        webp_match = re.search(r'<source\s+type="image/webp"\s+srcset="([^"]+)"\s+sizes="([^"]+)"', block)
+        img_match = re.search(r'<img\s+([^>]+)>', block)
+        if not webp_match or not img_match:
+            return block
+        webp_srcset = webp_match.group(1)
+        sizes = webp_match.group(2)
+        img_attrs = img_match.group(1)
+        src_m = re.search(r'src="([^"]+)"', img_attrs)
+        alt_m = re.search(r'alt="([^"]*)"', img_attrs)
+        w_m = re.search(r'width="([^"]+)"', img_attrs)
+        h_m = re.search(r'height="([^"]+)"', img_attrs)
+        cls_m = re.search(r'class="([^"]*)"', img_attrs)
+        src = src_m.group(1) if src_m else ""
+        alt = alt_m.group(1) if alt_m else ""
+        w_attr = f' width="{w_m.group(1)}"' if w_m else ""
+        h_attr = f' height="{h_m.group(1)}"' if h_m else ""
+        cls_attr = f' class="{cls_m.group(1)}"' if cls_m else ""
+        return (
+            f'<img src="{src}" srcset="{webp_srcset}" sizes="{sizes}" '
+            f'alt="{alt}" loading="lazy" decoding="async"{w_attr}{h_attr}{cls_attr}>'
+        )
+
+    content = re.sub(
+        r'<picture\s+class="nd-responsive-pic">.*?</picture>',
+        replace_existing_picture,
+        content,
+        flags=re.DOTALL
+    )
 
     # 1. Update style="background-image: url('images/...')" to .webp
     def replace_bg(match):
@@ -172,4 +196,4 @@ for html_dir in [".", "category-hubs", "case-studies"]:
                 print(f"Updated responsive images in: {path}")
                 updated += 1
 
-print(f"\nDone! Updated {updated} HTML files with responsive <picture> & blur-up markup.")
+print(f"\nDone! Updated {updated} HTML files with WebP-only responsive <img> & blur-up markup.")

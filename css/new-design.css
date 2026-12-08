@@ -1693,9 +1693,13 @@ picture.nd-responsive-pic,
 
 picture.nd-responsive-pic img,
 .nd-service-img-wrap picture img,
+.nd-service-img-wrap > img,
 .nd-proj-card picture img,
+.nd-proj-card > img,
 .nd-preview-img-wrap picture img,
-.nd-gallery-item picture img {
+.nd-preview-img-wrap > img,
+.nd-gallery-item picture img,
+.nd-gallery-item > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
